@@ -141,11 +141,6 @@ author_profile: false
         <p class="role" id="r-forero">Colombia Search Unit</p>
       </div>
       <div class="team-member">
-        <span class="team-avatar" aria-hidden="true">MP</span>
-        <p class="name">Martha Lidia Pérez</p>
-        <p class="role" id="r-martha">Mexico Search Commission</p>
-      </div>
-      <div class="team-member">
         <span class="team-avatar" aria-hidden="true">BE</span>
         <p class="name">Brad Evans</p>
         <p class="role" id="r-brad">Ethics Advisor · University of Bath</p>
@@ -247,7 +242,6 @@ author_profile: false
     'r-avila':           ['Jalisco Search Commission', 'Comisi\u00f3n de B\u00fasqueda de Jalisco'],
     'r-tunuary':         ['Jalisco Search Commission', 'Comisi\u00f3n de B\u00fasqueda de Jalisco'],
     'r-forero':          ['Colombia Search Unit', 'Unidad de B\u00fasqueda de Colombia'],
-    'r-martha':          ['Mexico Search Commission', 'Comisi\u00f3n Nacional de B\u00fasqueda de M\u00e9xico'],
     'r-brad':            ['Ethics Advisor \u00b7 University of Bath', 'Asesor\u00eda en \u00e9tica \u00b7 Universidad de Bath'],
     'r-karina':          ['UWE Bristol', 'UWE Bristol'],
       'r-ciaran':           ['Cyber and Technology Policy · University of Oxford', 'Política cibernética y tecnológica · Universidad de Oxford'],
