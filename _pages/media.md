@@ -404,6 +404,17 @@ author_profile: false
 
     <section class="media-grid">
 
+      <a class="media-card" href="/news/#bbc-newshour-2026">
+        <div class="card-img-wrap has-image">
+          <img class="card-img" src="/images/bbc_newshour_2026_card.jpg" alt="BBC Newshour, BBC World Service" loading="lazy">
+        </div>
+        <div class="media-card-inner">
+          <div class="media-outlet">BBC World Service</div>
+          <h3 class="media-title">Newshour: The Story of the Missing, an AI-assisted finding and technology built with searching families</h3>
+          <span class="media-tag" data-key="radio">Radio interview</span>
+        </div>
+      </a>
+
       <a class="media-card" href="https://www.museocasadelamemoria.gov.co/noticias/encontrar-a-las-personas-que-nos-hacen-falta-mision-de-alianza-entre-medellin-reino-unido-y-mexico/" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.museocasadelamemoria.gov.co/noticias/encontrar-a-las-personas-que-nos-hacen-falta-mision-de-alianza-entre-medellin-reino-unido-y-mexico/">
           <div class="card-img-fallback"><div class="card-img-fallback-initial">MM</div><span class="card-img-fallback-label">Museo Medellín</span></div>
@@ -626,8 +637,8 @@ author_profile: false
       es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios' }
     };
     const tagLabels = {
-      en:{ article:'Article', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion' },
-      es:{ article:'Artículo', tv:'Segmento TV', 'tv-social':'TV / Redes', opinion:'Opinión' }
+      en:{ article:'Article', radio:'Radio interview', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion' },
+      es:{ article:'Artículo', radio:'Entrevista de radio', tv:'Segmento TV', 'tv-social':'TV / Redes', opinion:'Opinión' }
     };
 
     /* ── verified OG image cache ──────────────────────────────────────────

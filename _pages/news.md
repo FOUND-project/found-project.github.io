@@ -137,6 +137,7 @@ author_profile: false
     .modal-hero.full-image { background: #0b1c16; text-align: center; }
     .modal-hero.full-image .modal-hero-img { max-height: 80vh; width: auto; max-width: 100%; object-fit: contain; margin: 0 auto; }
     .modal-hero.full-image::after { display: none; }
+.modal-hero.player .modal-player { display: block; margin: 0 auto; width: min(100%, 62vh); aspect-ratio: 1 / 1; background: #000; }
     .modal-hero-gradient { min-height: 160px; background: var(--hero-bg, linear-gradient(135deg, #1e4034 0%, #2d5f4d 60%, #4a8c73 100%)); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
     .modal-hero-gradient::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 15% -10%, rgba(212,175,55,.22) 0%, transparent 60%), radial-gradient(ellipse 60% 80% at 90% 110%, rgba(255,255,255,.07) 0%, transparent 60%); }
     .modal-hero-wm { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: .65rem; }
@@ -291,6 +292,26 @@ author_profile: false
       var LOGO = 'https://github.com/FOUND-project/found-project.github.io/blob/master/images/Found_logo.jpg?raw=true';
       var BASE_URL = 'https://found-project.org/news/';
       var newsCards = [
+{
+  id: 'bbc-newshour-2026',
+  date: '2026-12-13',
+  image: '/images/bbc_newshour_2026_card.jpg',
+  player: '/images/bbc_newshour_2026.mp4',
+  playerPoster: '/images/bbc_newshour_2026_poster.jpg',
+  logoBanner: false,
+  featured: true,
+  category: 'media',
+  en: {
+    badge: 'Media',
+    title: 'FOUND on BBC Newshour | BBC World Service',
+    body: '<p>Searching sister <strong>Indira Navarro</strong> and FOUND’s co-director <strong>Miguel Moctezuma</strong> spoke to the <strong>BBC World Service</strong> about <a href="#story-of-the-missing-bath-2026"><em>The Story of the Missing</em></a>, the new permanent exhibition at the <strong>University of Bath</strong>. It shows objects that belonged to disappeared loved ones in Mexico, donated by their families.</p><p>They also talked about FOUND’s recent finding using artificial intelligence, and about how FOUND builds technology together with searching families to support the search for disappeared persons in Mexico.</p>'
+  },
+  es: {
+    badge: 'Medios',
+    title: 'FOUND en BBC Newshour | BBC World Service',
+    body: '<p>La hermana buscadora <strong>Indira Navarro</strong> y el codirector de FOUND, <strong>Miguel Moctezuma</strong>, hablaron con el <strong>BBC World Service</strong> sobre <a href="#story-of-the-missing-bath-2026"><em>The Story of the Missing</em></a>, la nueva exposición permanente de la <strong>Universidad de Bath</strong>. La exposición muestra objetos que pertenecieron a personas desaparecidas en México, donados por sus familias.</p><p>También hablaron del hallazgo reciente de FOUND con inteligencia artificial y de cómo FOUND construye tecnología junto con las familias buscadoras para apoyar la búsqueda de personas desaparecidas en México.</p>'
+  }
+},
 {
   "id": "books-volumes-2-3-2026",
   "date": "2026-12-13",
@@ -673,6 +694,9 @@ author_profile: false
         if (card.image && card.logoBanner) {
           hero.className = 'modal-hero logo-contain ' + bannerClass(card.category);
           hero.innerHTML = '<img class="modal-hero-img" src="' + card.image + '" alt="' + t.title.replace(/<[^>]*>/g,'') + '">';
+        } else if (card.player) {
+          hero.className = 'modal-hero full-image player';
+          hero.innerHTML = '<video class="modal-player" controls preload="none" playsinline poster="' + (card.playerPoster || card.image) + '" aria-label="' + t.title.replace(/<[^>]*>/g,'') + '"><source src="' + card.player + '" type="video/mp4"></video>';
         } else if (card.video) {
           hero.className = 'modal-hero';
           hero.innerHTML = '<video class="modal-hero-img" poster="' + card.image + '" autoplay muted loop playsinline aria-label="' + t.title.replace(/<[^>]*>/g,'') + '"><source src="' + card.video + '.webm" type="video/webm"><source src="' + card.video + '.mp4" type="video/mp4"></video><img class="modal-img-wm" src="' + LOGO + '" alt="">';
@@ -711,6 +735,7 @@ author_profile: false
         document.getElementById('modal-close').focus();
       }
       function closeModal() {
+        panel.querySelectorAll('video').forEach(function(v) { try { v.pause(); } catch(e) {} });
         overlay.classList.remove('active');
         document.body.style.overflow = '';
         activeCardId = null;
