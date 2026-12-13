@@ -200,9 +200,9 @@ prologue (P) and introduction (I), vol. 3's with its prologue (Graciela Gudiño
 Cabrera), as `.bk-ch-front` items under their own part heading.
 
 Each volume card's meta line is only the year and the **CentroGeo ISBN** (`2026 · ISBN: …`;
-the owner dropped "Gobierno de Jalisco & CentroGeo" there in Dec 2026). That is the (vol. 1 978-607-59992-1-0,
+the owner dropped "Gobierno de Jalisco & CentroGeo" there in Dec 2026). The ISBNs: vol. 1 978-607-59992-1-0,
 vol. 2 978-607-59992-8-9, vol. 3 978-607-59992-9-6; the books also carry
-Gobierno de Jalisco ISBNs, which we do not show), the volume's own name as the
+Gobierno de Jalisco ISBNs, which we do not show. Each card also shows the volume's own name as the
 title, and its flat cover (`images/libro-vol1|2|3-cover-web.jpg`, rendered from
 page 1 of each PDF). Say "experimental sites" (not "research plots") for the
 polígonos, in English and Spanish ("sitios de experimentación").
