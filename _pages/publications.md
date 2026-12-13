@@ -585,8 +585,6 @@ author_profile: false
     .hl-signers li{margin:0;padding-left:.75rem;border-left:2px solid var(--primary-green-soft)}
     .hl-signers li strong{display:block;color:var(--gray-900)}
     .hl-signers li span{color:#5f6b66}
-    #books p.hl-source{margin:0;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a938e}
-    .archive .hl-source a,.archive .hl-source a:hover{color:var(--secondary-green);text-decoration:none;border-bottom:1px solid rgba(var(--primary-green-rgb),.3)}
     .hl-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;margin-top:.7rem}
     .hl-card .bk-how{margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
     .hl-card .bk-how[open]{flex:1 0 100%}
@@ -619,7 +617,6 @@ author_profile: false
       .hl-card .bk-acts{flex-wrap:nowrap;gap:.45rem}
       .hl-card .bk-acts .bk-btn{flex:1 1 0;justify-content:center;padding:.48rem .4rem;font-size:.76rem}
       .hl-meta{margin-top:.35rem}
-      #books p.hl-source{font-size:.66rem}
     }
   </style>
 </head>
@@ -663,7 +660,6 @@ author_profile: false
           </div>
           </div>
           <div class="hl-meta">
-          <p class="hl-source"><span data-en="Prologue" data-es="Prólogo">Prologue</span> · <a href="/publications/#volume-2" data-en="Volume 2" data-es="Volumen 2">Volume 2</a></p>
           <details class="bk-how hl-how">
             <summary class="bk-how-title">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3-4 6-2 9-6"/><path d="M9 9h6"/><path d="M9 13h4"/><path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 3V5a2 2 0 0 1 1-2z"/></svg>
@@ -704,7 +700,6 @@ author_profile: false
           </div>
           </div>
           <div class="hl-meta">
-          <p class="hl-source"><span data-en="Introduction" data-es="Introducción">Introduction</span> · <a href="/publications/#volume-2" data-en="Volume 2" data-es="Volumen 2">Volume 2</a></p>
           <details class="bk-how hl-how">
             <summary class="bk-how-title">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3-4 6-2 9-6"/><path d="M9 9h6"/><path d="M9 13h4"/><path d="M5 3h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 3V5a2 2 0 0 1 1-2z"/></svg>

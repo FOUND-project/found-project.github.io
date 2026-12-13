@@ -183,11 +183,10 @@ card names the nine institutions up front ("Signed by the heads of: UNAM, ...",
 `.hl-inst-list`); clicking them opens the list of the nine signatories.
 Measure the phone fit from the first card's top placed just under the 70px
 masthead (594px available on iPhone 13): the Spanish is longest. Each card has a
-pull quote, the byline, Download / Open buttons, and a footer row with a quiet
-"Prologue · Volume 2" / "Introduction · Volume 2" link (to
-`/publications/#volume-2`) and a "How to cite" disclosure. The owner asked for
-no book covers, no full-text reader and no `{…}` lede in this block, and for
-the "· Volume 2" source to stay out of the top of the card.
+pull quote, the byline, Download / Open buttons and a "How to cite" disclosure
+below them. The owner asked for no book covers, no full-text reader, no `{…}`
+lede and no "Prologue · Volume 2" source link in this block: the citation
+already names the volume, and that is enough.
 
 Every `.bk-vol` has the same markup as Volume 1 and carries `data-total` (all
 `.bk-ch` items, front matter included); the script wires search, expand-all,
