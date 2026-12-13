@@ -489,6 +489,11 @@ author_profile: false
     .bk-copy.is-done{background:var(--primary-green);color:#fff;border-color:var(--primary-green)}
     .bk-cite-text{margin:0;font-size:.78rem;line-height:1.6;color:var(--gray-700);word-break:break-word}
     .bk-empty{padding:2rem 1rem;text-align:center;color:#8a938e;font-size:.88rem}
+    .bk-full{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem;margin-top:1rem;padding:1rem 1.1rem;background:var(--white);border:1px solid var(--gray-200);border-left:4px solid var(--gold,#d4af37);border-radius:12px}
+    .bk-full-text{display:flex;flex-direction:column;gap:.15rem}
+    .bk-full-title{font-weight:800;color:var(--gray-900);font-size:1rem}
+    .bk-full-meta{font-size:.8rem;color:#5f6b66}
+    .bk-full .bk-acts{margin-top:0}
     .bk-how{margin-top:1.8rem;background:var(--white);border:1px solid var(--gray-200);border-radius:14px;
       padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm)}
     .bk-how-title{display:flex;align-items:center;gap:.55rem;font-size:1.02rem;font-weight:800;
@@ -734,7 +739,7 @@ author_profile: false
               </div>
               <h3 class="pub-item-title" data-en="Effects of burial on the landscape" data-es="Efectos de la inhumación en el paisaje">Effects of burial on the landscape</h3>
               <p class="bk-series-line" data-en="Interpreting Nature to Locate Those We Are Missing · Volume 3" data-es="Interpretar la naturaleza para encontrar a quienes nos faltan · Volumen 3">Interpreting Nature to Locate Those We Are Missing · Volume 3</p>
-              <p class="pub-meta" data-en="Gobierno de Jalisco &amp; CentroGeo · 2026 · ISBN: 978-607-59992-9-6" data-es="Gobierno de Jalisco y CentroGeo · 2026 · ISBN: 978-607-59992-9-6">Gobierno de Jalisco &amp; CentroGeo · 2026 · ISBN: 978-607-59992-9-6</p>
+              <p class="pub-meta" data-en="2026 · ISBN: 978-607-59992-9-6" data-es="2026 · ISBN: 978-607-59992-9-6">2026 · ISBN: 978-607-59992-9-6</p>
               <p class="pub-desc" data-en="The third volume asks what changes, and what remains, after a clandestine burial: geophysics, LiDAR, multispectral, hyperspectral and thermal imagery, soil science, botany, entomology and experimental taphonomy across five experimental sites in Jalisco." data-es="El tercer volumen pregunta qué cambia, y qué permanece, después de una inhumación clandestina: geofísica, LiDAR, imágenes multiespectrales, hiperespectrales y térmicas, ciencia del suelo, botánica, entomología y tafonomía experimental en cinco sitios de experimentación en Jalisco.">The third volume asks what changes, and what remains, after a clandestine burial: geophysics, LiDAR, multispectral, hyperspectral and thermal imagery, soil science, botany, entomology and experimental taphonomy across five experimental sites in Jalisco.</p>
             </div>
             <div class="pub-card-media bk-cover-flat">
@@ -1096,6 +1101,10 @@ author_profile: false
       </details>
         <div class="bk-empty" hidden data-en="No chapters match that search." data-es="Ningún capítulo coincide con esa búsqueda.">No chapters match that search.</div>
       </div>
+      <div class="bk-full">
+        <div class="bk-full-text"><span class="bk-full-title" data-en="The complete book" data-es="El libro completo">The complete book</span><span class="bk-full-meta" data-en="Volume 3 · PDF · 466 pp · 22 MB" data-es="Volumen 3 · PDF · 466 págs. · 22 MB">Volume 3 · PDF · 466 pp · 22 MB</span></div>
+        <div class="bk-acts"><a class="bk-btn bk-btn-dl" href="/files/libro-vol3/interpretar-la-naturaleza-vol3-completo.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="" data-en="Download PDF" data-es="Descargar PDF">Download PDF</span></a><a class="bk-btn bk-btn-ghost" href="/files/libro-vol3/interpretar-la-naturaleza-vol3-completo.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span class="" data-en="Open in browser" data-es="Abrir en el navegador">Open in browser</span></a></div>
+      </div>
         </div>
       </details>
       <details class="bk-how">
@@ -1127,7 +1136,7 @@ author_profile: false
               </div>
               <h3 class="pub-item-title" data-en="Territorial suitability for burial: landscapes before the grave" data-es="Aptitud territorial para inhumación, paisajes de antes de la fosa">Territorial suitability for burial: landscapes before the grave</h3>
               <p class="bk-series-line" data-en="Interpreting Nature to Locate Those We Are Missing · Volume 2" data-es="Interpretar la naturaleza para encontrar a quienes nos faltan · Volumen 2">Interpreting Nature to Locate Those We Are Missing · Volume 2</p>
-              <p class="pub-meta" data-en="Gobierno de Jalisco &amp; CentroGeo · 2026 · ISBN: 978-607-59992-8-9" data-es="Gobierno de Jalisco y CentroGeo · 2026 · ISBN: 978-607-59992-8-9">Gobierno de Jalisco &amp; CentroGeo · 2026 · ISBN: 978-607-59992-8-9</p>
+              <p class="pub-meta" data-en="2026 · ISBN: 978-607-59992-8-9" data-es="2026 · ISBN: 978-607-59992-8-9">2026 · ISBN: 978-607-59992-8-9</p>
               <p class="pub-desc" data-en="The second volume reads the land before the grave: landscapes, soils, relief and territorial suitability models that guide where to search, the cases where these methods helped find people, and what universities and public policy owe to the search." data-es="El segundo volumen lee el territorio antes de la fosa: paisajes, suelos, relieve y modelos de aptitud territorial que orientan dónde buscar, los casos en que estos métodos ayudaron a encontrar personas, y lo que la universidad y la política pública deben a la búsqueda.">The second volume reads the land before the grave: landscapes, soils, relief and territorial suitability models that guide where to search, the cases where these methods helped find people, and what universities and public policy owe to the search.</p>
             </div>
             <div class="pub-card-media bk-cover-flat">
@@ -1470,6 +1479,10 @@ author_profile: false
       </details>
         <div class="bk-empty" hidden data-en="No chapters match that search." data-es="Ningún capítulo coincide con esa búsqueda.">No chapters match that search.</div>
       </div>
+      <div class="bk-full">
+        <div class="bk-full-text"><span class="bk-full-title" data-en="The complete book" data-es="El libro completo">The complete book</span><span class="bk-full-meta" data-en="Volume 2 · PDF · 362 pp · 16 MB" data-es="Volumen 2 · PDF · 362 págs. · 16 MB">Volume 2 · PDF · 362 pp · 16 MB</span></div>
+        <div class="bk-acts"><a class="bk-btn bk-btn-dl" href="/files/libro-vol2/interpretar-la-naturaleza-vol2-completo.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="" data-en="Download PDF" data-es="Descargar PDF">Download PDF</span></a><a class="bk-btn bk-btn-ghost" href="/files/libro-vol2/interpretar-la-naturaleza-vol2-completo.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span class="" data-en="Open in browser" data-es="Abrir en el navegador">Open in browser</span></a></div>
+      </div>
         </div>
       </details>
       <details class="bk-how">
@@ -1505,7 +1518,7 @@ author_profile: false
               <p class="bk-series-line" id="book-series">Interpreting Nature to Locate Those We Are Missing · Volume 1</p>
 
               <p class="pub-meta" id="book-meta">
-                Gobierno de Jalisco &amp; CentroGeo · 2024 · ISBN: 978-607-59992-1-0
+                2024 · ISBN: 978-607-59992-1-0
               </p>
 
               <p class="pub-desc" id="book-desc">
@@ -1862,6 +1875,10 @@ author_profile: false
       </details>
         <div class="bk-empty" hidden data-en="No chapters match that search." data-es="Ningún capítulo coincide con esa búsqueda.">No chapters match that search.</div>
       </div>
+      <div class="bk-full">
+        <div class="bk-full-text"><span class="bk-full-title" data-en="The complete book" data-es="El libro completo">The complete book</span><span class="bk-full-meta" data-en="Volume 1 · PDF · 704 pp · 33 MB" data-es="Volumen 1 · PDF · 704 págs. · 33 MB">Volume 1 · PDF · 704 pp · 33 MB</span></div>
+        <div class="bk-acts"><a class="bk-btn bk-btn-dl" href="/files/libro-vol1/interpretar-la-naturaleza-vol1-completo.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="" data-en="Download PDF" data-es="Descargar PDF">Download PDF</span></a><a class="bk-btn bk-btn-ghost" href="/files/libro-vol1/interpretar-la-naturaleza-vol1-completo.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span class="" data-en="Open in browser" data-es="Abrir en el navegador">Open in browser</span></a></div>
+      </div>
         </div>
       </details>
 
@@ -2047,7 +2064,7 @@ author_profile: false
           'title-book': 'The Books',
           'book-title': 'Biological, physical and earth sciences applied to the detection of clandestine burials',
           'book-series': 'Interpreting Nature to Locate Those We Are Missing · Volume 1',
-          'book-meta': 'Gobierno de Jalisco &amp; CentroGeo · 2024 · ISBN: 978-607-59992-1-0',
+          'book-meta': '2024 · ISBN: 978-607-59992-1-0',
           'book-desc': 'This volume brings together biological, physical, and earth sciences to design and test methods for detecting clandestine graves.',
           'title-articles': 'Articles',
           'a0-badge': 'Interview',
@@ -2082,7 +2099,7 @@ author_profile: false
           'title-book': 'Los libros',
           'book-title': 'Ciencias biológicas, físicas y de la tierra aplicadas a la detección de inhumaciones clandestinas',
           'book-series': 'Interpretar la naturaleza para encontrar a quienes nos faltan · Volumen 1',
-          'book-meta': 'Gobierno de Jalisco y CentroGeo · 2024 · ISBN: 978-607-59992-1-0',
+          'book-meta': '2024 · ISBN: 978-607-59992-1-0',
           'book-desc': 'Este volumen reúne ciencias biológicas, físicas y de la Tierra para diseñar y probar métodos de detección de fosas clandestinas.',
           'title-articles': 'Artículos',
           'a0-badge': 'Entrevista',
