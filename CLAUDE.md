@@ -156,8 +156,29 @@ downloads with JavaScript switched off entirely; each translatable node carries
 that genuinely need JS (filter, expand-all, copy) are hidden by default and
 revealed by a `.bk-js` class the script adds to the section.
 
-Test it: Playwright with `javaScriptEnabled: false` must still show all 17
-chapters and 17 download links.
+Test it: Playwright with `javaScriptEnabled: false` must still show every
+chapter and download link (17 + 15 + 17 across the three volumes).
+
+### Publications page structure (Dec 2026: volumes 2 and 3)
+
+Top to bottom: header card → **Highlights** (`#highlights`: Luis Fondebrider's
+prologue to vol. 2 as the lead card, then the vol. 2 introduction, signed by
+nine heads of institution, and the vol. 3 prologue by Graciela Gudiño Cabrera,
+side by side; vol. 3 has no "Introducción", its prologue is the opening text)
+→ **The Books** (`#books`, holding `.bk-vol#volume-1|2|3` in order) → Articles
+→ Blogs. Each highlight shows its volume's flat cover, a pull quote, the full
+text in a `<details>` (EN and ES as separate `data-lang-block` blocks; the
+English is FOUND's own translation and says so) and the section PDF.
+
+Every `.bk-vol` has the same markup as Volume 1 and carries `data-total`; the
+script wires search, expand-all, count and cover-click per volume by class
+(no ids). `.bk-scope` marks the sections whose `data-en`/`data-es` the script
+swaps. Vols 2 and 3 were generated from the InDesign PDFs: each chapter PDF
+starts at its "Capítulo N" divider and stops before the closing ornament and
+part-divider pages, images recompressed to ~130 dpi JPEG (the 250/312MB books
+became 12MB and 19MB). Flat covers: `images/libro-vol2-cover-web.jpg`,
+`libro-vol3-cover-web.jpg`. Volume 1 still only has an angled photo of the
+book (`the-book-web.jpg`); swap in a flat cover when the owner supplies one.
 
 ### Phones and tablets: the section pages have real small-screen layouts
 
@@ -333,11 +354,12 @@ own words rather than paraphrasing them.
 
 `files/` is served as-is by Pages, so anything in it is downloadable at
 `found-project.org/files/...`. The book's chapters live in
-`files/libro-vol1/` (17 chapter PDFs plus the index, ~45MB). The publications
-page builds its index, download links and Harvard citations from a JS data
-array in `_pages/publications.md` — chapter titles, authors, page ranges and
-file sizes are all in that one array, so add or correct a chapter there rather
-than in the markup.
+`files/libro-vol1/` (17 chapter PDFs plus the index, ~45MB), `files/libro-vol2/`
+(15 chapters, the Fondebrider prologue and the introduction, 12MB) and
+`files/libro-vol3/` (17 chapters and the prologue, 19MB). Chapter titles,
+authors, page ranges and Harvard citations are plain HTML in
+`_pages/publications.md` (one `<details class="bk-ch">` per chapter, with
+`data-en` / `data-es` on each string), so correct a chapter there.
 
 ## Images
 
