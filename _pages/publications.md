@@ -576,7 +576,10 @@ author_profile: false
     .hl-signers>summary::marker{content:""}
     .hl-signers>summary:focus-visible{outline:2px solid var(--secondary-green);outline-offset:2px}
     .hl-signers{margin:-.35rem 0 .6rem}
-    .hl-signers>summary{padding:.2rem 0 .5rem;font-weight:800;color:var(--gray-900);font-size:.92rem}
+    .hl-signers>summary{padding:.2rem 0 .5rem;font-weight:400;color:var(--gray-900);font-size:.84rem;align-items:flex-start;line-height:1.45}
+    .hl-inst-lead{display:block;font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--secondary-green);margin-bottom:.15rem}
+    .hl-inst-list{color:#3d4743}
+    .hl-signers>summary .bk-chev{margin-top:1.1rem;flex:0 0 auto}
     .hl-signers[open] .bk-chev{transform:rotate(180deg)}
     .hl-signers ul{margin:0 0 .6rem;padding:0;list-style:none;display:grid;gap:.45rem;font-size:.8rem;line-height:1.4;animation:bkIn .22s ease}
     .hl-signers li{margin:0;padding-left:.75rem;border-left:2px solid var(--primary-green-soft)}
@@ -599,20 +602,23 @@ author_profile: false
     @media (max-width:760px){
       .hl-block{padding:1rem .8rem 1.05rem;border-radius:18px;margin-bottom:2rem}
       #books h3.hl-title{margin-bottom:.75rem;padding-left:.2rem}
-      .hl-duo{grid-template-columns:1fr;gap:.8rem}
-      .hl-card{padding:1.05rem .95rem .75rem;border-radius:14px}
+      .hl-duo{grid-template-columns:1fr;gap:.5rem}
+      .hl-card{padding:.85rem .9rem .45rem;border-radius:14px}
       .hl-card::before{font-size:3.4rem;top:-.4rem;left:auto;right:.7rem}
-      #books .hl-quote p{font-size:.97rem;line-height:1.4}
-      #books blockquote.hl-quote{margin-bottom:.55rem}
+      #books .hl-quote p{font-size:.9rem;line-height:1.38}
+      #books blockquote.hl-quote{margin-bottom:.45rem}
       #books p.hl-by{margin-bottom:.5rem;gap:.05rem}
       .hl-name{font-size:.9rem}
       .hl-role{font-size:.72rem;line-height:1.35}
       .hl-signers{margin:-.2rem 0 .45rem}
-      .hl-signers>summary{font-size:.84rem;padding:.1rem 0 .3rem}
-      .hl-foot{padding-top:.6rem}
+      .hl-signers>summary{font-size:.7rem;line-height:1.3;padding:.05rem 0 .2rem}
+      .hl-inst-lead{display:inline;font-size:.66rem;margin:0 .2rem 0 0}
+      .hl-signers>summary .bk-chev{margin-top:.05rem}
+      .hl-role{font-size:.68rem;line-height:1.3}
+      .hl-foot{padding-top:.45rem}
       .hl-card .bk-acts{flex-wrap:nowrap;gap:.45rem}
       .hl-card .bk-acts .bk-btn{flex:1 1 0;justify-content:center;padding:.48rem .4rem;font-size:.76rem}
-      .hl-meta{margin-top:.5rem}
+      .hl-meta{margin-top:.35rem}
       #books p.hl-source{font-size:.66rem}
     }
   </style>
@@ -648,7 +654,7 @@ author_profile: false
         <div class="hl-duo">
         <article class="hl-card">
           <blockquote class="hl-quote"><p data-en="“Nature can hold traces. Science can help interpret them. But the responsibility to search, identify and return remains an ethical and political obligation.”" data-es="«La naturaleza puede guardar rastros. La ciencia puede ayudar a interpretarlos. Pero la responsabilidad de buscar, identificar y restituir sigue siendo una obligación ética y política.»">“Nature can hold traces. Science can help interpret them. But the responsibility to search, identify and return remains an ethical and political obligation.”</p></blockquote>
-          <p class="hl-by"><a class="hl-name" href="/team/luis-fondebrider/">Luis Fondebrider</a><span class="hl-role" data-en="Founder of the Argentine Forensic Anthropology Team (EAAF) · FOUND advisor" data-es="Fundador del Equipo Argentino de Antropología Forense (EAAF) · asesor de FOUND">Founder of the Argentine Forensic Anthropology Team (EAAF) · FOUND advisor</span></p>
+          <p class="hl-by"><a class="hl-name" href="/team/luis-fondebrider/">Luis Fondebrider</a><span class="hl-role" data-en="Independent Forensic Anthropology Advisor, co-founder of the Argentine Forensic Anthropology Team (EAAF), nominated for the Nobel Peace Prize in 2020 · FOUND advisor" data-es="Asesor independiente en antropología forense, cofundador del Equipo Argentino de Antropología Forense (EAAF), nominado al Premio Nobel de la Paz en 2020 · asesor de FOUND">Independent Forensic Anthropology Advisor, co-founder of the Argentine Forensic Anthropology Team (EAAF), nominated for the Nobel Peace Prize in 2020 · FOUND advisor</span></p>
           <div class="hl-foot">
           <div class="hl-row">
           <div class="bk-acts">
@@ -677,7 +683,7 @@ author_profile: false
         <article class="hl-card">
           <blockquote class="hl-quote"><p data-en="“Even in the most adverse settings, nature keeps traces. And as long as there are traces, there remains the possibility of reconstructing what happened and finding answers that ease the pain of uncertainty.”" data-es="«Incluso en los escenarios más adversos, la naturaleza conserva huellas. Y mientras existan huellas, prevalece también la posibilidad de reconstruir trayectorias y encontrar respuestas que mitiguen el dolor de la incertidumbre.»">“Even in the most adverse settings, nature keeps traces. And as long as there are traces, there remains the possibility of reconstructing what happened and finding answers that ease the pain of uncertainty.”</p></blockquote>
           <details class="hl-signers">
-            <summary><span data-en="Nine heads of institutions in Mexico, Colombia and the UK" data-es="Nueve titulares de instituciones de México, Colombia y Reino Unido">Nine heads of institutions in Mexico, Colombia and the UK</span><svg class="bk-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+            <summary><span class="hl-inst"><span class="hl-inst-lead" data-en="Signed by the heads of" data-es="Firmada por titulares de">Signed by the heads of</span> <span class="hl-inst-list" data-en="UNAM, Universidad de Guadalajara, British Embassy in Mexico City, Colombia's Search Unit for Persons Deemed Disappeared (UBPD), Mexico's National Search Commission, Jalisco Search Commission, CentroGeo, University of Oxford, National Polytechnic Institute" data-es="UNAM, Universidad de Guadalajara, Embajada Británica en la Ciudad de México, Unidad de Búsqueda de Personas dadas por Desaparecidas de Colombia (UBPD), Comisión Nacional de Búsqueda de México, Comisión de Búsqueda de Personas del Estado de Jalisco, CentroGeo, Universidad de Oxford, Instituto Politécnico Nacional">UNAM, Universidad de Guadalajara, British Embassy in Mexico City, Colombia's Search Unit for Persons Deemed Disappeared (UBPD), Mexico's National Search Commission, Jalisco Search Commission, CentroGeo, University of Oxford, National Polytechnic Institute</span></span><svg class="bk-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
             <ul>
                 <li><strong>Leonardo Lomelí Vanegas</strong> <span data-en="Rector, National Autonomous University of Mexico (UNAM)" data-es="Rector de la Universidad Nacional Autónoma de México">Rector, National Autonomous University of Mexico (UNAM)</span></li>
                 <li><strong>Karla Alejandrina Planter Pérez</strong> <span data-en="Rector General, University of Guadalajara" data-es="Rectora general de la Universidad de Guadalajara">Rector General, University of Guadalajara</span></li>
@@ -2132,7 +2138,7 @@ author_profile: false
           }
         });
 
-        // the books and highlights swap their own strings (second script below)
+        /* the books and highlights swap their own strings (second script below) */
         document.querySelectorAll('.lang-btn').forEach(btn=>{
           btn.classList.toggle('active', btn.dataset.lang === lang);
         });
@@ -2221,7 +2227,7 @@ author_profile: false
         visible().forEach(function(e){ e.open = target; });
         sync();
       });
-      // the cover opens the same disclosure as the bar
+      /* the cover opens the same disclosure as the bar */
       if(wrap && cover){
         var flip = function(){
           wrap.open = !wrap.open;

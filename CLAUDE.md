@@ -121,6 +121,13 @@ Spanish where it already establishes a form.
 - Inline `<script>` blocks must be wrapped in `{% raw %}` / `{% endraw %}`;
   Liquid runs before kramdown and will otherwise eat `{{` and `{%`.
 - Avoid blank lines inside `<style>` and `<script>` blocks.
+- **Never use `//` line comments in inline scripts; use `/* */`.** The default
+  layout is `layout: compress`, which joins the whole page onto one line in the
+  real build, so a `//` comment swallows the rest of its script. That is what
+  broke the EN/ES toggle on Publications in Dec 2026 ("Unexpected end of
+  input" in the console; nothing switched). After building, extract every
+  inline `<script>` from `/tmp/_site/<page>/index.html` and run `node --check`
+  on it, and click ES in Playwright and confirm the text actually changes.
 - Check for stray `{{` before committing.
 
 ### The theme outranks your page CSS more often than you expect
@@ -169,7 +176,13 @@ a dark green band) and then the volumes **newest first: 3, 2, 1**
 Highlights holds exactly two cards, side by side on laptops and tablets and
 stacked but both on one phone screen (check on iPhone 13 that the second card
 ends inside the 664px viewport): Luis Fondebrider's prologue to vol. 2 and the
-vol. 2 introduction (nine signatories, in a list that opens). Each card has a
+vol. 2 introduction. Fondebrider's byline reads "Independent Forensic Anthropology
+Advisor, co-founder of the Argentine Forensic Anthropology Team (EAAF), nominated for
+the Nobel Peace Prize in 2020 · FOUND advisor" (owner's wording). The introduction
+card names the nine institutions up front ("Signed by the heads of: UNAM, ...",
+`.hl-inst-list`); clicking them opens the list of the nine signatories.
+Measure the phone fit from the first card's top placed just under the 70px
+masthead (594px available on iPhone 13): the Spanish is longest. Each card has a
 pull quote, the byline, Download / Open buttons, and a footer row with a quiet
 "Prologue · Volume 2" / "Introduction · Volume 2" link (to
 `/publications/#volume-2`) and a "How to cite" disclosure. The owner asked for
