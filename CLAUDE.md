@@ -370,6 +370,11 @@ cropped: `object-fit:contain`, `aspect-ratio:400/224`, height matched to the
 belt's 4:3 tiles) followed by the moving `data-belt` strip, whose left edge
 fades under it. On phones the video stacks full-width above the strip.
 
+The books card (`books-volumes-2-3-2026`, Dec 2026) announces volumes 2 and 3: its
+image `images/news_books_vol2_vol3_2026.jpg` sets both covers side by side on
+the site green (an overlap hid vol. 2's title), and its pop-up ends with a
+`register-btn` to `/publications/#books`. The owner wants news cards short.
+
 ### Instagram posts on News
 
 A News card can carry `instagram: '<post id>'` (the code in `instagram.com/p/<id>/`):
