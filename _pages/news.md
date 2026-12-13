@@ -292,6 +292,25 @@ author_profile: false
       var BASE_URL = 'https://found-project.org/news/';
       var newsCards = [
 {
+  "id": "books-volumes-2-3-2026",
+  "date": "2026-12-13",
+  "image": "/images/news_books_vol2_vol3_2026.jpg",
+  "logoBanner": false,
+  "fullImage": true,
+  "featured": true,
+  "category": "partnership",
+  "en": {
+    "badge": "Publication",
+    "title": "Volumes 2 and 3 of <em>Interpreting Nature to Locate Those We Are Missing</em> are out",
+    "body": "<p>Two new volumes of FOUND’s book series are now free to read and download, chapter by chapter.</p><p><strong>Volume 2, <em>Territorial suitability for burial: landscapes before the grave</em></strong>, reads the land before the grave: landscapes, soils, relief and territorial suitability models that guide where to search, the cases where these methods helped find people, and what universities and public policy owe to the search. Its prologue is by <a href=\"/team/luis-fondebrider/\">Luis Fondebrider</a>, co-founder of the Argentine Forensic Anthropology Team (EAAF) and FOUND advisor.</p><p><strong>Volume 3, <em>Effects of burial on the landscape</em></strong>, asks what changes, and what remains, after a clandestine burial: geophysics, LiDAR, multispectral, hyperspectral and thermal imagery, soil science, botany, entomology and experimental taphonomy across five experimental sites in Jalisco.</p><p>The volumes bring together members of search collectives and of UNAM, Universidad de Guadalajara, the British Embassy in Mexico City, Colombia’s Search Unit for Persons Deemed Disappeared (UBPD), Mexico’s National Search Commission, the Jalisco Search Commission, CentroGeo, the University of Oxford, the National Polytechnic Institute and UPZMG.</p><p><a class=\"register-btn\" href=\"/publications/#books\">Read the books →</a></p>"
+  },
+  "es": {
+    "badge": "Publicación",
+    "title": "Ya están disponibles los volúmenes 2 y 3 de <em>Interpretar la naturaleza para encontrar a quienes nos faltan</em>",
+    "body": "<p>Dos nuevos volúmenes de la serie de libros de FOUND ya pueden leerse y descargarse gratis, capítulo por capítulo.</p><p><strong>Volumen 2, <em>Aptitud territorial para inhumación, paisajes de antes de la fosa</em></strong>, lee el territorio antes de la fosa: paisajes, suelos, relieve y modelos de aptitud territorial que orientan dónde buscar, los casos en que estos métodos ayudaron a encontrar personas, y lo que la universidad y la política pública deben a la búsqueda. El prólogo es de <a href=\"/team/luis-fondebrider/\">Luis Fondebrider</a>, cofundador del Equipo Argentino de Antropología Forense (EAAF) y asesor de FOUND.</p><p><strong>Volumen 3, <em>Efectos de la inhumación en el paisaje</em></strong>, pregunta qué cambia, y qué permanece, después de una inhumación clandestina: geofísica, LiDAR, imágenes multiespectrales, hiperespectrales y térmicas, ciencia del suelo, botánica, entomología y tafonomía experimental en cinco sitios de experimentación en Jalisco.</p><p>Los volúmenes reúnen a integrantes de colectivos de búsqueda y de la UNAM, la Universidad de Guadalajara, la Embajada Británica en la Ciudad de México, la Unidad de Búsqueda de Personas dadas por Desaparecidas de Colombia (UBPD), la Comisión Nacional de Búsqueda de México, la Comisión de Búsqueda de Personas del Estado de Jalisco, CentroGeo, la Universidad de Oxford, el Instituto Politécnico Nacional y la UPZMG.</p><p><a class=\"register-btn\" href=\"/publications/#books\">Leer los libros →</a></p>"
+  }
+},
+{
   "id": "story-of-the-missing-bath-2026",
   "date": "2026-12-07",
   "image": "/images/story_missing_bath_2026_card.jpg",

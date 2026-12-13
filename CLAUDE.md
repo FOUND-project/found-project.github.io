@@ -178,9 +178,13 @@ stacked but both on one phone screen (check on iPhone 13 that the second card
 ends inside the 664px viewport): Luis Fondebrider's prologue to vol. 2 and the
 vol. 2 introduction. Fondebrider's byline reads "Independent Forensic Anthropology
 Advisor, co-founder of the Argentine Forensic Anthropology Team (EAAF), nominated for
-the Nobel Peace Prize in 2020 · FOUND advisor" (owner's wording). The introduction
-card names the nine institutions up front ("Signed by the heads of: UNAM, ...",
-`.hl-inst-list`); clicking them opens the list of the nine signatories.
+the Nobel Peace Prize in 2020 · FOUND advisor" (owner's wording), after a small
+green "Prologue –" / "Prólogo –" label (`.hl-kind`). The introduction card
+names the nine institutions up front under "Introduction – By the heads of" /
+"Introducción – Por titulares de", in the owner's short forms ("Embajada
+Británica en México", "Unidad de Búsqueda de Colombia (UBPD)", "Comisión de
+Búsqueda de Jalisco"; `.hl-inst-list`); clicking them opens the list of the
+nine signatories, whose full titles stay there.
 Measure the phone fit from the first card's top placed just under the 70px
 masthead (594px available on iPhone 13): the Spanish is longest. Each card has a
 pull quote, the byline, Download / Open buttons and a "How to cite" disclosure
@@ -365,6 +369,11 @@ the photo strip: `.buscadoras-belt-row` holds a still `figure.belt-still` (never
 cropped: `object-fit:contain`, `aspect-ratio:400/224`, height matched to the
 belt's 4:3 tiles) followed by the moving `data-belt` strip, whose left edge
 fades under it. On phones the video stacks full-width above the strip.
+
+The books card (`books-volumes-2-3-2026`, Dec 2026) announces volumes 2 and 3: its
+image `images/news_books_vol2_vol3_2026.jpg` sets both covers side by side on
+the site green (an overlap hid vol. 2's title), and its pop-up ends with a
+`register-btn` to `/publications/#books`. The owner wants news cards short.
 
 ### Instagram posts on News
 
