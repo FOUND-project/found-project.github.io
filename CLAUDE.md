@@ -179,7 +179,7 @@ ends inside the 664px viewport): Luis Fondebrider's prologue to vol. 2 and the
 vol. 2 introduction. Fondebrider's byline reads "Independent Forensic Anthropology
 Advisor, co-founder of the Argentine Forensic Anthropology Team (EAAF), nominated for
 the Nobel Peace Prize in 2020 · FOUND advisor" (owner's wording), after a small
-green "Prologue –" / "Prólogo –" label (`.hl-kind`). The introduction card
+green "Prologue –" / "Prólogo –" label (`.hl-kind`); the introduction card uses the same pair, green "Introduction –" label plus "By the heads of" in the name's dark bold (`.hl-inst-by`, no gold underline: that marks the link). The introduction card
 names the nine institutions up front under "Introduction – By the heads of" /
 "Introducción – Por titulares de", in the owner's short forms ("Embajada
 Británica en México", "Unidad de Búsqueda de Colombia (UBPD)", "Comisión de

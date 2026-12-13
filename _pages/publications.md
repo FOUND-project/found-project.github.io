@@ -582,7 +582,8 @@ author_profile: false
     .hl-signers>summary:focus-visible{outline:2px solid var(--secondary-green);outline-offset:2px}
     .hl-signers{margin:-.35rem 0 .6rem}
     .hl-signers>summary{padding:.2rem 0 .5rem;font-weight:400;color:var(--gray-900);font-size:.84rem;align-items:flex-start;line-height:1.45}
-    .hl-inst-lead{display:block;font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--secondary-green);margin-bottom:.15rem}
+    .hl-inst-lead{display:block;margin-bottom:.2rem}
+    .hl-inst-by{font-weight:800;color:var(--gray-900);font-size:1rem}
     .hl-inst-list{color:#3d4743}
     .hl-kind{font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--secondary-green);margin-right:.3rem}
     .hl-signers>summary .bk-chev{margin-top:1.1rem;flex:0 0 auto}
@@ -616,7 +617,8 @@ author_profile: false
       .hl-role{font-size:.72rem;line-height:1.35}
       .hl-signers{margin:-.2rem 0 .45rem}
       .hl-signers>summary{font-size:.7rem;line-height:1.3;padding:.05rem 0 .2rem}
-      .hl-inst-lead{display:inline;font-size:.66rem;margin:0 .2rem 0 0}
+      .hl-inst-lead{display:block;margin:0 0 .1rem}
+      .hl-inst-by{font-size:.9rem}
       .hl-kind{font-size:.66rem;margin-right:.2rem}
       .hl-signers>summary .bk-chev{margin-top:.05rem}
       .hl-role{font-size:.68rem;line-height:1.3}
@@ -686,7 +688,7 @@ author_profile: false
         <article class="hl-card">
           <blockquote class="hl-quote"><p data-en="“Even in the most adverse settings, nature keeps traces. And as long as there are traces, there remains the possibility of reconstructing what happened and finding answers that ease the pain of uncertainty.”" data-es="«Incluso en los escenarios más adversos, la naturaleza conserva huellas. Y mientras existan huellas, prevalece también la posibilidad de reconstruir trayectorias y encontrar respuestas que mitiguen el dolor de la incertidumbre.»">“Even in the most adverse settings, nature keeps traces. And as long as there are traces, there remains the possibility of reconstructing what happened and finding answers that ease the pain of uncertainty.”</p></blockquote>
           <details class="hl-signers">
-            <summary><span class="hl-inst"><span class="hl-inst-lead" data-en="Introduction – By the heads of" data-es="Introducción – Por titulares de">Introduction – By the heads of</span> <span class="hl-inst-list" data-en="UNAM, Universidad de Guadalajara, British Embassy in Mexico, Colombia's Search Unit (UBPD), Mexico's National Search Commission, Jalisco Search Commission, CentroGeo, University of Oxford, National Polytechnic Institute" data-es="UNAM, Universidad de Guadalajara, Embajada Británica en México, Unidad de Búsqueda de Colombia (UBPD), Comisión Nacional de Búsqueda de México, Comisión de Búsqueda de Jalisco, CentroGeo, Universidad de Oxford, Instituto Politécnico Nacional">UNAM, Universidad de Guadalajara, British Embassy in Mexico, Colombia's Search Unit (UBPD), Mexico's National Search Commission, Jalisco Search Commission, CentroGeo, University of Oxford, National Polytechnic Institute</span></span><svg class="bk-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+            <summary><span class="hl-inst"><span class="hl-inst-lead"><span class="hl-kind" data-en="Introduction –" data-es="Introducción –">Introduction –</span> <span class="hl-inst-by" data-en="By the heads of" data-es="Por titulares de">By the heads of</span></span> <span class="hl-inst-list" data-en="UNAM, Universidad de Guadalajara, British Embassy in Mexico, Colombia's Search Unit (UBPD), Mexico's National Search Commission, Jalisco Search Commission, CentroGeo, University of Oxford, National Polytechnic Institute" data-es="UNAM, Universidad de Guadalajara, Embajada Británica en México, Unidad de Búsqueda de Colombia (UBPD), Comisión Nacional de Búsqueda de México, Comisión de Búsqueda de Jalisco, CentroGeo, Universidad de Oxford, Instituto Politécnico Nacional">UNAM, Universidad de Guadalajara, British Embassy in Mexico, Colombia's Search Unit (UBPD), Mexico's National Search Commission, Jalisco Search Commission, CentroGeo, University of Oxford, National Polytechnic Institute</span></span><svg class="bk-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
             <ul>
                 <li><strong>Leonardo Lomelí Vanegas</strong> <span data-en="Rector, National Autonomous University of Mexico (UNAM)" data-es="Rector de la Universidad Nacional Autónoma de México">Rector, National Autonomous University of Mexico (UNAM)</span></li>
                 <li><strong>Karla Alejandrina Planter Pérez</strong> <span data-en="Rector General, University of Guadalajara" data-es="Rectora general de la Universidad de Guadalajara">Rector General, University of Guadalajara</span></li>
