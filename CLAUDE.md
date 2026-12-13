@@ -157,28 +157,43 @@ that genuinely need JS (filter, expand-all, copy) are hidden by default and
 revealed by a `.bk-js` class the script adds to the section.
 
 Test it: Playwright with `javaScriptEnabled: false` must still show every
-chapter and download link (17 + 15 + 17 across the three volumes).
+item and download link (18 + 17 + 17 for volumes 3, 2 and 1).
 
 ### Publications page structure (Dec 2026: volumes 2 and 3)
 
-Top to bottom: header card → **Highlights** (`#highlights`: Luis Fondebrider's
-prologue to vol. 2 as the lead card, then the vol. 2 introduction, signed by
-nine heads of institution, and the vol. 3 prologue by Graciela Gudiño Cabrera,
-side by side; vol. 3 has no "Introducción", its prologue is the opening text)
-→ **The Books** (`#books`, holding `.bk-vol#volume-1|2|3` in order) → Articles
-→ Blogs. Each highlight shows its volume's flat cover, a pull quote, the full
-text in a `<details>` (EN and ES as separate `data-lang-block` blocks; the
-English is FOUND's own translation and says so) and the section PDF.
+Top to bottom: header card → **The Books** (`#books`) → Articles → Blogs.
+Inside The Books, set by the owner: the **Highlights** block (`.hl-block#highlights`,
+a dark green band) and then the volumes **newest first: 3, 2, 1**
+(`.bk-vol#volume-3|2|1`).
 
-Every `.bk-vol` has the same markup as Volume 1 and carries `data-total`; the
-script wires search, expand-all, count and cover-click per volume by class
-(no ids). `.bk-scope` marks the sections whose `data-en`/`data-es` the script
-swaps. Vols 2 and 3 were generated from the InDesign PDFs: each chapter PDF
-starts at its "Capítulo N" divider and stops before the closing ornament and
+Highlights holds exactly two cards, side by side on laptops and tablets and
+stacked but both on one phone screen (check on iPhone 13 that the second card
+ends inside the 664px viewport): Luis Fondebrider's prologue to vol. 2 and the
+vol. 2 introduction (nine signatories, in a list that opens). Each card has a
+pull quote, the byline, Download / Open buttons, and a footer row with a quiet
+"Prologue · Volume 2" / "Introduction · Volume 2" link (to
+`/publications/#volume-2`) and a "How to cite" disclosure. The owner asked for
+no book covers, no full-text reader and no `{…}` lede in this block, and for
+the "· Volume 2" source to stay out of the top of the card.
+
+Every `.bk-vol` has the same markup as Volume 1 and carries `data-total` (all
+`.bk-ch` items, front matter included); the script wires search, expand-all,
+count and cover-click per volume by class (no ids). `.bk-scope` marks sections
+whose `data-en`/`data-es` the script swaps. Vol. 2's list opens with the
+prologue (P) and introduction (I), vol. 3's with its prologue (Graciela Gudiño
+Cabrera), as `.bk-ch-front` items under their own part heading.
+
+Each volume card shows only the **CentroGeo ISBN** (vol. 1 978-607-59992-1-0,
+vol. 2 978-607-59992-8-9, vol. 3 978-607-59992-9-6; the books also carry
+Gobierno de Jalisco ISBNs, which we do not show), the volume's own name as the
+title, and its flat cover (`images/libro-vol1|2|3-cover-web.jpg`, rendered from
+page 1 of each PDF). Say "experimental sites" (not "research plots") for the
+polígonos, in English and Spanish ("sitios de experimentación").
+
+Vols 2 and 3 were generated from the InDesign PDFs: each chapter PDF starts at
+its "Capítulo N" divider and stops before the closing ornament and
 part-divider pages, images recompressed to ~130 dpi JPEG (the 250/312MB books
-became 12MB and 19MB). Flat covers: `images/libro-vol2-cover-web.jpg`,
-`libro-vol3-cover-web.jpg`. Volume 1 still only has an angled photo of the
-book (`the-book-web.jpg`); swap in a flat cover when the owner supplies one.
+became 12MB and 19MB).
 
 ### Phones and tablets: the section pages have real small-screen layouts
 
