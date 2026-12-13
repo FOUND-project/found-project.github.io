@@ -364,7 +364,17 @@ a 1200x630 image (also its link preview), the partner logos in a
 `<div class="partner-logos">` row and a `<a class="register-btn">` to the
 registration page, in both `en` and `es`. Partner logos live in `images/logos/`
 (trimmed PNGs on white, 160px tall). Give it a share page at
-`news/cards/<id>/index.html` (copy an existing one). The homepage hero's
+`news/cards/<id>/index.html` (copy an existing one).
+
+**Share pages and LinkedIn.** A share page must never carry `<meta http-equiv="refresh">`
+and its `canonical` and `og:url` must be the share page itself
+(`https://found-project.org/news/cards/<id>/`). LinkedIn follows a refresh or a
+canonical pointing at `/news/#<id>` and then shows the News page's generic logo
+instead of the card image (fixed on every share page, Dec 2026). Visitors are
+sent on by the page's `location.href` script, which crawlers don't run.
+`og:image` must be an absolute found-project.org URL to the 1200x630 JPEG. After
+a change, LinkedIn keeps its old preview until the link is re-inspected at
+linkedin.com/post-inspector. The homepage hero's
 `.featured-row` (in `about.md`, inside `.hh-featured`) holds the featured item: a `.featured-pub-card`
 with ids `featured-pub-eyebrow|title|meta|link` in both dictionaries, linking to
 the News card (`/news/#<id>`); an event's image goes inside that card as
