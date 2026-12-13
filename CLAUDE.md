@@ -199,12 +199,21 @@ whose `data-en`/`data-es` the script swaps. Vol. 2's list opens with the
 prologue (P) and introduction (I), vol. 3's with its prologue (Graciela Gudiño
 Cabrera), as `.bk-ch-front` items under their own part heading.
 
-Each volume card shows only the **CentroGeo ISBN** (vol. 1 978-607-59992-1-0,
+Each volume card's meta line is only the year and the **CentroGeo ISBN** (`2026 · ISBN: …`;
+the owner dropped "Gobierno de Jalisco & CentroGeo" there in Dec 2026). The ISBNs: vol. 1 978-607-59992-1-0,
 vol. 2 978-607-59992-8-9, vol. 3 978-607-59992-9-6; the books also carry
-Gobierno de Jalisco ISBNs, which we do not show), the volume's own name as the
+Gobierno de Jalisco ISBNs, which we do not show. Each card also shows the volume's own name as the
 title, and its flat cover (`images/libro-vol1|2|3-cover-web.jpg`, rendered from
 page 1 of each PDF). Say "experimental sites" (not "research plots") for the
 polígonos, in English and Spanish ("sitios de experimentación").
+
+Each chapter list ends with a **complete book** row (`.bk-full`, outside `.bk-list`
+so search and expand-all leave it alone) linking
+`files/libro-volN/interpretar-la-naturaleza-volN-completo.pdf` (vol. 1 33MB / 704 pp,
+vol. 2 16MB / 362 pp, vol. 3 22MB / 466 pp). They were made with the same image
+recompression as the chapters; the covers of vols 2 and 3 carried ~15MB of shared
+vector art, so those two pages (first and last) were rasterised at 150 dpi, which
+halved the files. Update the MB figure in the row if a file is replaced.
 
 Vols 2 and 3 were generated from the InDesign PDFs: each chapter PDF starts at
 its "Capítulo N" divider and stops before the closing ornament and
