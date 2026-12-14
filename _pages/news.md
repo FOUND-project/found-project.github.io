@@ -110,6 +110,7 @@ author_profile: false
     .news-card:hover .card-banner.logo-contain img { transform: scale(1.03); }
     .card-banner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, rgba(10,24,18,.42) 100%); pointer-events: none; }
     .card-banner.logo-contain::after { display: none; }
+    .card-banner img[src*="bbc_newshour_2026_card"], .modal-hero-img[src*="bbc_newshour_2026_card"] { object-position: 50% 0; }
     .card-body { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; flex: 1; gap: .5rem; }
     .card-meta { display: flex; align-items: center; justify-content: space-between; gap: .35rem .5rem; flex-wrap: wrap; }
     .card-badge { display: inline-flex; align-items: center; gap: .3rem; padding: .16rem .6rem; border-radius: var(--radius-pill); font-size: .66rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; background: var(--badge-bg, rgba(30,64,52,.07)); color: var(--badge-color, var(--green-800)); border: 1px solid var(--badge-border, rgba(30,64,52,.16)); }
