@@ -249,6 +249,9 @@ author_profile: false
       transition: transform .3s var(--ease);
     }
 
+    /* Square artwork (BBC Newshour): show all of it, never crop the logo */
+    .card-img-wrap.card-img-wrap--square { background: #0b1c16; }
+    .card-img-wrap--square .card-img { object-fit: contain; }
     /* outlet-initial fallback shown when no image loads */
     .card-img-fallback {
       position: absolute;
@@ -405,8 +408,8 @@ author_profile: false
     <section class="media-grid">
 
       <a class="media-card" href="/news/#bbc-newshour-2026">
-        <div class="card-img-wrap has-image">
-          <img class="card-img" src="/images/bbc_newshour_2026_card.jpg" alt="BBC Newshour, BBC World Service" loading="lazy">
+        <div class="card-img-wrap has-image card-img-wrap--square">
+          <img class="card-img" src="/images/bbc_newshour_2026_thumb.jpg" alt="BBC Newshour, BBC World Service" loading="lazy">
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">BBC World Service</div>
