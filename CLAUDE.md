@@ -393,7 +393,10 @@ fades under it. On phones the video stacks full-width above the strip.
 The books card (`books-volumes-2-3-2026`, Dec 2026) announces volumes 2 and 3: its
 image `images/news_books_vol2_vol3_2026.jpg` sets both covers side by side on
 the site green (an overlap hid vol. 2's title), and its pop-up ends with a
-`register-btn` to `/publications/#books`. The owner wants news cards short.
+`register-btn` to `/publications/#books`. Just above the button sits Cami's photo
+(María del Carmen Meza Ponce, Manos Buscadoras de Jalisco, co-author of vol. 2 ch. 5
+with Miguel Moctezuma): a tall phone photo of her page in the book, kept narrow by
+`figure.fig-tall` (max 360px, centred); her own words on it stay untranslated. The owner wants news cards short.
 
 ### Instagram posts on News
 
