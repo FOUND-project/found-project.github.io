@@ -412,6 +412,9 @@ author_profile: false
     .bk-bar-main{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem}
     .bk-bar-title{color:var(--gold-accent);font-size:1.02rem;font-weight:800;letter-spacing:.01em}
     .bk-stats{color:#cfe3d6;font-size:.82rem;font-weight:600;letter-spacing:.02em}
+    .bk-stats-group{min-width:0;padding-left:1.2rem;text-indent:-1.2rem;text-wrap:balance}
+    .bk-stats-group>.fxb:first-child{display:inline-block;width:1.2rem;text-indent:0}
+    .bk-stats-group>.fxb:last-child{margin-left:.55rem}
     .bk-bar-chev{width:18px;height:18px;flex:0 0 18px;color:var(--gold-accent);margin-left:auto;
       transition:transform var(--transition-base)}
     .bk-wrap[open] .bk-bar-chev{transform:rotate(180deg)}
@@ -549,6 +552,7 @@ author_profile: false
     .bk-new{font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a6d12;
       background:rgba(212,175,55,.16);border:1px solid rgba(212,175,55,.45);border-radius:9999px;padding:.3rem .75rem}
     .bk-series-line{margin:-.25rem 0 .6rem;font-size:.82rem;font-weight:600;color:var(--secondary-green)}
+    #books .bk-coord{margin:-.3rem 0 .6rem;font-size:.8rem;line-height:1.45;color:var(--gray-700)}
     .pub-card-media.bk-cover-flat{aspect-ratio:1/1;width:330px;background:#fff}
     .pub-card-media.bk-cover-flat img,.pub-card-media.bk-cover-photo img{object-fit:contain}
     /* ===== Highlights (inside The Books): Fondebrider's prologue + the vol. 2 introduction, side by side ===== */
@@ -741,6 +745,7 @@ author_profile: false
               </div>
               <h3 class="pub-item-title" data-en="Effects of burial on the landscape" data-es="Efectos de la inhumación en el paisaje">Effects of burial on the landscape</h3>
               <p class="bk-series-line" data-en="Interpreting Nature to Locate Those We Are Missing · Volume 3" data-es="Interpretar la naturaleza para encontrar a quienes nos faltan · Volumen 3">Interpreting Nature to Locate Those We Are Missing · Volume 3</p>
+              <p class="bk-coord" data-en="Coordinated by Víctor Hugo Ávila Barrientos, José Luis Silván Cárdenas, Miguel Moctezuma, Eduardo Santana Castellón and Tunuari Roberto Chávez González" data-es="Coordinación: Víctor Hugo Ávila Barrientos, José Luis Silván Cárdenas, Miguel Moctezuma, Eduardo Santana Castellón y Tunuari Roberto Chávez González">Coordinated by Víctor Hugo Ávila Barrientos, José Luis Silván Cárdenas, Miguel Moctezuma, Eduardo Santana Castellón and Tunuari Roberto Chávez González</p>
               <p class="pub-meta" data-en="2026 · ISBN: 978-607-59992-9-6" data-es="2026 · ISBN: 978-607-59992-9-6">2026 · ISBN: 978-607-59992-9-6</p>
               <p class="pub-desc" data-en="The third volume asks what changes, and what remains, after a clandestine burial: geophysics, LiDAR, multispectral, hyperspectral and thermal imagery, soil science, botany, entomology and experimental taphonomy across five experimental sites in Jalisco." data-es="El tercer volumen pregunta qué cambia, y qué permanece, después de una inhumación clandestina: geofísica, LiDAR, imágenes multiespectrales, hiperespectrales y térmicas, ciencia del suelo, botánica, entomología y tafonomía experimental en cinco sitios de experimentación en Jalisco.">The third volume asks what changes, and what remains, after a clandestine burial: geophysics, LiDAR, multispectral, hyperspectral and thermal imagery, soil science, botany, entomology and experimental taphonomy across five experimental sites in Jalisco.</p>
             </div>
@@ -754,7 +759,7 @@ author_profile: false
           <span class="bk-bar-main">
             <span class="bk-bar-title" data-en="Chapter downloads" data-es="Descarga de capítulos">Chapter downloads</span>
             <span class="bk-bar-meta">
-              <span class="fxb">{</span><span class="bk-stats" data-en="Prologue and 17 chapters · free download" data-es="Prólogo y 17 capítulos · descarga gratuita">Prologue and 17 chapters · free download</span><span class="fxb">}</span>
+              <span class="bk-stats-group"><span class="fxb">{</span><span class="bk-stats" data-en="Prologue and 17 chapters · free download" data-es="Prólogo y 17 capítulos · descarga gratuita">Prologue and 17 chapters · free download</span><span class="fxb">}</span></span>
               <span class="bk-bar-cta" data-en="Click here" data-es="Haz clic aquí">Click here</span>
             </span>
             <svg class="bk-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1138,6 +1143,7 @@ author_profile: false
               </div>
               <h3 class="pub-item-title" data-en="Territorial suitability for burial: landscapes before the grave" data-es="Aptitud territorial para inhumación, paisajes de antes de la fosa">Territorial suitability for burial: landscapes before the grave</h3>
               <p class="bk-series-line" data-en="Interpreting Nature to Locate Those We Are Missing · Volume 2" data-es="Interpretar la naturaleza para encontrar a quienes nos faltan · Volumen 2">Interpreting Nature to Locate Those We Are Missing · Volume 2</p>
+              <p class="bk-coord" data-en="Coordinated by Víctor Hugo Ávila Barrientos, José Luis Silván Cárdenas, Miguel Moctezuma, Eduardo Santana Castellón and Tunuari Roberto Chávez González" data-es="Coordinación: Víctor Hugo Ávila Barrientos, José Luis Silván Cárdenas, Miguel Moctezuma, Eduardo Santana Castellón y Tunuari Roberto Chávez González">Coordinated by Víctor Hugo Ávila Barrientos, José Luis Silván Cárdenas, Miguel Moctezuma, Eduardo Santana Castellón and Tunuari Roberto Chávez González</p>
               <p class="pub-meta" data-en="2026 · ISBN: 978-607-59992-8-9" data-es="2026 · ISBN: 978-607-59992-8-9">2026 · ISBN: 978-607-59992-8-9</p>
               <p class="pub-desc" data-en="The second volume reads the land before the grave: landscapes, soils, relief and territorial suitability models that guide where to search, the cases where these methods helped find people, and what universities and public policy owe to the search." data-es="El segundo volumen lee el territorio antes de la fosa: paisajes, suelos, relieve y modelos de aptitud territorial que orientan dónde buscar, los casos en que estos métodos ayudaron a encontrar personas, y lo que la universidad y la política pública deben a la búsqueda.">The second volume reads the land before the grave: landscapes, soils, relief and territorial suitability models that guide where to search, the cases where these methods helped find people, and what universities and public policy owe to the search.</p>
             </div>
@@ -1151,7 +1157,7 @@ author_profile: false
           <span class="bk-bar-main">
             <span class="bk-bar-title" data-en="Chapter downloads" data-es="Descarga de capítulos">Chapter downloads</span>
             <span class="bk-bar-meta">
-              <span class="fxb">{</span><span class="bk-stats" data-en="Prologue, introduction and 15 chapters · free download" data-es="Prólogo, introducción y 15 capítulos · descarga gratuita">Prologue, introduction and 15 chapters · free download</span><span class="fxb">}</span>
+              <span class="bk-stats-group"><span class="fxb">{</span><span class="bk-stats" data-en="Prologue, introduction and 15 chapters · free download" data-es="Prólogo, introducción y 15 capítulos · descarga gratuita">Prologue, introduction and 15 chapters · free download</span><span class="fxb">}</span></span>
               <span class="bk-bar-cta" data-en="Click here" data-es="Haz clic aquí">Click here</span>
             </span>
             <svg class="bk-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1541,7 +1547,7 @@ author_profile: false
           <span class="bk-bar-main">
             <span class="bk-bar-title" data-en="Chapter downloads" data-es="Descarga de capítulos">Chapter downloads</span>
             <span class="bk-bar-meta">
-              <span class="fxb">{</span><span class="bk-stats" data-en="17 chapters · free download" data-es="17 capítulos · descarga gratuita">17 chapters · free download</span><span class="fxb">}</span>
+              <span class="bk-stats-group"><span class="fxb">{</span><span class="bk-stats" data-en="17 chapters · free download" data-es="17 capítulos · descarga gratuita">17 chapters · free download</span><span class="fxb">}</span></span>
               <span class="bk-bar-cta" data-en="Click here" data-es="Haz clic aquí">Click here</span>
             </span>
             <svg class="bk-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
