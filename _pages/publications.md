@@ -412,6 +412,9 @@ author_profile: false
     .bk-bar-main{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem}
     .bk-bar-title{color:var(--gold-accent);font-size:1.02rem;font-weight:800;letter-spacing:.01em}
     .bk-stats{color:#cfe3d6;font-size:.82rem;font-weight:600;letter-spacing:.02em}
+    .bk-stats-group{min-width:0;padding-left:1.2rem;text-indent:-1.2rem;text-wrap:balance}
+    .bk-stats-group>.fxb:first-child{display:inline-block;width:1.2rem;text-indent:0}
+    .bk-stats-group>.fxb:last-child{margin-left:.55rem}
     .bk-bar-chev{width:18px;height:18px;flex:0 0 18px;color:var(--gold-accent);margin-left:auto;
       transition:transform var(--transition-base)}
     .bk-wrap[open] .bk-bar-chev{transform:rotate(180deg)}
@@ -756,7 +759,7 @@ author_profile: false
           <span class="bk-bar-main">
             <span class="bk-bar-title" data-en="Chapter downloads" data-es="Descarga de capítulos">Chapter downloads</span>
             <span class="bk-bar-meta">
-              <span class="fxb">{</span><span class="bk-stats" data-en="Prologue and 17 chapters · free download" data-es="Prólogo y 17 capítulos · descarga gratuita">Prologue and 17 chapters · free download</span><span class="fxb">}</span>
+              <span class="bk-stats-group"><span class="fxb">{</span><span class="bk-stats" data-en="Prologue and 17 chapters · free download" data-es="Prólogo y 17 capítulos · descarga gratuita">Prologue and 17 chapters · free download</span><span class="fxb">}</span></span>
               <span class="bk-bar-cta" data-en="Click here" data-es="Haz clic aquí">Click here</span>
             </span>
             <svg class="bk-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1154,7 +1157,7 @@ author_profile: false
           <span class="bk-bar-main">
             <span class="bk-bar-title" data-en="Chapter downloads" data-es="Descarga de capítulos">Chapter downloads</span>
             <span class="bk-bar-meta">
-              <span class="fxb">{</span><span class="bk-stats" data-en="Prologue, introduction and 15 chapters · free download" data-es="Prólogo, introducción y 15 capítulos · descarga gratuita">Prologue, introduction and 15 chapters · free download</span><span class="fxb">}</span>
+              <span class="bk-stats-group"><span class="fxb">{</span><span class="bk-stats" data-en="Prologue, introduction and 15 chapters · free download" data-es="Prólogo, introducción y 15 capítulos · descarga gratuita">Prologue, introduction and 15 chapters · free download</span><span class="fxb">}</span></span>
               <span class="bk-bar-cta" data-en="Click here" data-es="Haz clic aquí">Click here</span>
             </span>
             <svg class="bk-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1544,7 +1547,7 @@ author_profile: false
           <span class="bk-bar-main">
             <span class="bk-bar-title" data-en="Chapter downloads" data-es="Descarga de capítulos">Chapter downloads</span>
             <span class="bk-bar-meta">
-              <span class="fxb">{</span><span class="bk-stats" data-en="17 chapters · free download" data-es="17 capítulos · descarga gratuita">17 chapters · free download</span><span class="fxb">}</span>
+              <span class="bk-stats-group"><span class="fxb">{</span><span class="bk-stats" data-en="17 chapters · free download" data-es="17 capítulos · descarga gratuita">17 chapters · free download</span><span class="fxb">}</span></span>
               <span class="bk-bar-cta" data-en="Click here" data-es="Haz clic aquí">Click here</span>
             </span>
             <svg class="bk-bar-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
