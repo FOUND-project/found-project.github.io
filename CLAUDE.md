@@ -174,6 +174,25 @@ Inside The Books, set by the owner: the **Highlights** block (`.hl-block#highlig
 a dark green band) and then the volumes **newest first: 3, 2, 1**
 (`.bk-vol#volume-3|2|1`).
 
+**Design refresh (Dec 2026, owner asked for clearer separation).** The styles are one
+block at the end of the page `<style>`, under `PUBLICATIONS REFRESH`. Each section head
+has the title plus a one-line `.pub-lede` (`data-en`/`data-es`), and a hairline
+separates the sections. The three volumes sit inside `.bk-shelf`, a light sage band
+labelled "The volumes" / "Los volúmenes", the light counterpart of the dark
+Highlights band. Each volume has a coloured left "spine" and a matching Volume pill,
+taken from its cover (`--vol`: vol. 1 earth `#7b5a3c`, vol. 2 sage `#4f7f4f`, vol. 3
+olive gold `#9a8a2c`). No emoji icons anywhere on the page. Articles are a
+two-column grid (`.pub-grid--articles`) with a coloured left edge by `data-kind`:
+interview gold, peer-reviewed green, chapter teal. Blogs (`.pub-grid--blogs`) are
+four across from 1200px, two below that, and rows with a square photo on phones, as
+on Media. On both, the whole card is the link (stretched `::after` on the title link)
+with a "Read ↗" / "Leer ↗" foot. Articles and Blogs are `.bk-scope` too, so their
+`data-en`/`data-es` strings switch with the books' script, while the older id
+dictionary still handles titles, badges and metas. The theme's 9em body padding is
+removed at every width on this page, so there is no blank band above the footer.
+At 360px the Highlights buttons drop their icons so the Spanish "Abrir en el
+navegador" fits inside the card.
+
 Highlights holds exactly two cards, side by side on laptops and tablets and
 stacked but both on one phone screen (check on iPhone 13 that the second card
 ends inside the 664px viewport): Luis Fondebrider's prologue to vol. 2 and the

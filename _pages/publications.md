@@ -631,6 +631,98 @@ author_profile: false
       .hl-card .bk-acts .bk-btn{flex:1 1 0;justify-content:center;padding:.48rem .4rem;font-size:.76rem}
       .hl-meta{margin-top:.35rem}
     }
+    /* ===== PUBLICATIONS REFRESH (Dec 2026): sections, the volumes shelf, articles and blogs ===== */
+    /* section heads: title, one-line lede; a hairline between sections */
+    .pub-section{margin-bottom:0;padding-top:2.25rem}
+    .pub-section:first-of-type{padding-top:.75rem}
+    .pub-section + .pub-section{margin-top:3.5rem;padding-top:3rem;border-top:1px solid var(--gray-200)}
+    .pub-section-header{display:block;margin-bottom:1.75rem}
+    .pub-section h2.pub-title{margin:0;padding-bottom:.7rem}
+    .pub-section p.pub-lede{margin:.9rem 0 0;max-width:68ch;font-size:1rem;line-height:1.55;color:#55635c}
+    /* the volumes: one light sage band, the counterpart of the dark Highlights band */
+    .bk-shelf{position:relative;padding:1.6rem 1.6rem 1.75rem;border-radius:24px;border:1px solid rgba(var(--primary-green-rgb),.10);
+      background:radial-gradient(circle at 100% 0%,rgba(212,175,55,.10) 0%,transparent 38%),
+        linear-gradient(180deg,#e6efe7 0%,#dde9df 100%)}
+    #books h3.bk-shelf-title{margin:0 0 1.1rem;padding:0;border:0;color:var(--primary-green);font-size:.78rem;font-weight:800;
+      letter-spacing:.16em;text-transform:uppercase;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .bk-shelf .bk-vol + .bk-vol{margin-top:1.75rem}
+    /* each volume: a coloured spine taken from its cover, and a pill to match */
+    #volume-1{--vol:#7b5a3c} #volume-2{--vol:#4f7f4f} #volume-3{--vol:#9a8a2c}
+    .bk-shelf .bk-pill{border:0;border-left:7px solid var(--vol);box-shadow:0 10px 28px rgba(15,41,31,.12)}
+    .bk-vol .pub-pill{color:var(--vol);border-color:var(--vol);background:#fff}
+    .bk-vol .pub-pill::before{background:var(--vol)}
+    /* cards: calmer hover, the whole card is the link */
+    .pub-card:hover{transform:translateY(-3px)}
+    .pub-card:hover .pub-badge{transform:none}
+    .pub-card--article .pub-item-title a::after,.pub-card--blog .pub-item-title a::after{content:'';position:absolute;inset:0;z-index:1}
+    .pub-card--article .pub-item-title a:focus-visible,.pub-card--blog .pub-item-title a:focus-visible{outline:none}
+    .pub-card--article:focus-within,.pub-card--blog:focus-within{outline:2px solid var(--secondary-green);outline-offset:3px}
+    .pub-card .pub-meta{margin:0;line-height:1.55}
+    .pub-go{margin-top:auto;padding-top:1.1rem;display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:800;
+      letter-spacing:.02em;color:var(--primary-green)}
+    .pub-go svg{width:15px;height:15px;transition:transform var(--transition-base)}
+    .pub-card:hover .pub-go svg{transform:translate(2px,-2px)}
+    .pub-card:hover .pub-item-title a{color:var(--primary-green)}
+    /* articles: two columns, a coloured edge by type */
+    .pub-grid--articles{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+    .pub-card--article{--kind:var(--secondary-green);padding:1.5rem 1.6rem 1.35rem;border-left:5px solid var(--kind);border-radius:16px}
+    .pub-card--article[data-kind="interview"]{--kind:var(--gold-accent)}
+    .pub-card--article[data-kind="chapter"]{--kind:#2f6f73}
+    .pub-card--article .pub-badge{color:var(--gray-900);background:#fff;border-color:var(--kind)}
+    .pub-card--article .pub-item-title{font-size:1.12rem;line-height:1.38}
+    /* blogs: four across on wide screens, the photo on top */
+    .pub-grid--blogs{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+    .pub-card--blog{padding:1.35rem 1.35rem 1.25rem;border-radius:16px}
+    .pub-card--blog .pub-thumb{margin:-1.35rem -1.35rem 1.1rem;height:auto;aspect-ratio:16/10}
+    .pub-card--blog .pub-item-title{font-size:1.02rem;line-height:1.38}
+    .pub-card--blog .pub-meta{font-size:.84rem}
+    /* the theme's bottom padding left a blank band above the footer */
+    body:has(.pub-shell){padding-bottom:0!important}
+    .pub-shell{margin-bottom:0;padding-bottom:4rem;min-height:0}
+    .archive:has(.pub-shell){margin-bottom:0}
+    body:has(.pub-shell) .page__footer{margin-top:0}
+    @media (max-width:1199px){
+      .pub-grid--blogs{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media (max-width:860px){
+      .pub-grid--articles{grid-template-columns:minmax(0,1fr)}
+    }
+    @media (max-width:760px){
+      .bk-shelf{padding:1rem .6rem .7rem;border-radius:18px}
+      #books h3.bk-shelf-title{margin-bottom:.75rem;padding-left:.35rem}
+      .bk-shelf .bk-vol + .bk-vol{margin-top:1rem}
+      .bk-shelf .bk-pill{border-left-width:5px}
+    }
+    @media (max-width:600px){
+      .pub-section{padding-top:1.5rem}
+      .pub-section:first-of-type{padding-top:.25rem}
+      .pub-section + .pub-section{margin-top:2.25rem;padding-top:2rem}
+      .pub-section-header{margin-bottom:1.1rem}
+      .pub-section p.pub-lede{margin-top:.65rem;font-size:.92rem}
+      .pub-shell{padding-bottom:2.5rem}
+      .pub-card--article{padding:1.1rem 1.1rem 1rem}
+      .pub-card--article .pub-item-title{font-size:1.02rem}
+      .pub-go{padding-top:.8rem}
+      /* blogs become rows: square photo left, text right, as on the Media page */
+      .pub-grid--blogs{grid-template-columns:minmax(0,1fr);gap:.75rem}
+      .pub-card--blog{display:grid;grid-template-columns:96px minmax(0,1fr);grid-auto-rows:auto;column-gap:.95rem;
+        align-content:start;padding:.8rem}
+      .pub-card--blog .pub-thumb{grid-row:1 / span 4;margin:0;aspect-ratio:1;height:auto;border-radius:10px;align-self:start}
+      .pub-card--blog .pub-thumb::after{display:none}
+      .pub-card--blog .pub-card-topline{margin-bottom:.4rem}
+      .pub-card--blog .pub-badge{font-size:.66rem;padding:.22rem .6rem}
+      .pub-card--blog .pub-item-title{font-size:.95rem;margin-bottom:.3rem}
+      .pub-card--blog .pub-meta{font-size:.78rem}
+      .pub-card--blog .pub-go{padding-top:.45rem;font-size:.76rem}
+      /* the volume pills stay on one line each */
+      .bk-vol .pub-card-topline{flex-wrap:wrap;gap:.45rem}
+      .bk-vol .pub-pill,.bk-vol .bk-new{white-space:nowrap;font-size:.66rem;letter-spacing:.06em;padding:.28rem .65rem}
+    }
+    /* very narrow phones (360px): the Spanish "Abrir en el navegador" button pushed past the card */
+    @media (max-width:380px){
+      .hl-card .bk-acts .bk-btn{min-width:0;gap:.3rem;padding:.48rem .3rem;font-size:.71rem}
+      .hl-card .bk-acts .bk-btn svg{display:none}
+    }
   </style>
 </head>
 
@@ -656,6 +748,7 @@ author_profile: false
     <section class="pub-section bk-scope" id="books">
       <div class="pub-section-header">
         <h2 class="pub-title" id="title-book">The Books</h2>
+        <p class="pub-lede" data-en="Interpreting Nature to Locate Those We Are Missing: three volumes, free to read and download chapter by chapter." data-es="Interpretar la naturaleza para encontrar a quienes nos faltan: tres volúmenes de lectura y descarga gratuitas, capítulo por capítulo.">Interpreting Nature to Locate Those We Are Missing: three volumes, free to read and download chapter by chapter.</p>
       </div>
 
       <!-- HIGHLIGHTS: Fondebrider's prologue and the introduction to volume 2 -->
@@ -732,6 +825,10 @@ author_profile: false
         </div>
       </div>
 
+      <!-- THE VOLUMES: one light band, newest first -->
+      <div class="bk-shelf">
+      <h3 class="bk-shelf-title" data-en="The volumes" data-es="Los volúmenes">The volumes</h3>
+
       <!-- VOLUME 3 -->
       <div class="bk-vol" id="volume-3" data-total="18">
       <div class="bk-pill">
@@ -739,7 +836,6 @@ author_profile: false
           <div class="pub-card-inner">
             <div class="pub-card-text">
               <div class="pub-card-topline">
-                <span class="pub-emoji">📘</span>
                 <span class="pub-pill" data-en="VOLUME 3" data-es="VOLUMEN 3">VOLUME 3</span>
                 <span class="bk-new" data-en="New · December 2026" data-es="Nuevo · diciembre de 2026">New · December 2026</span>
               </div>
@@ -1137,7 +1233,6 @@ author_profile: false
           <div class="pub-card-inner">
             <div class="pub-card-text">
               <div class="pub-card-topline">
-                <span class="pub-emoji">📘</span>
                 <span class="pub-pill" data-en="VOLUME 2" data-es="VOLUMEN 2">VOLUME 2</span>
                 <span class="bk-new" data-en="New · December 2026" data-es="Nuevo · diciembre de 2026">New · December 2026</span>
               </div>
@@ -1516,7 +1611,6 @@ author_profile: false
           <div class="pub-card-inner">
             <div class="pub-card-text">
               <div class="pub-card-topline">
-                <span class="pub-emoji">📘</span>
                 <span class="pub-pill" data-en="VOLUME 1" data-es="VOLUMEN 1">VOLUME 1</span>
               </div>
 
@@ -1905,19 +1999,20 @@ author_profile: false
       </details>
       </div>
       </div>
+      </div><!-- /bk-shelf -->
 
     </section>
 
     <!-- ARTICLES -->
-    <section class="pub-section">
+    <section class="pub-section bk-scope" id="articles">
       <div class="pub-section-header">
         <h2 class="pub-title" id="title-articles">Articles</h2>
+        <p class="pub-lede" data-en="Research papers, book chapters and interviews." data-es="Artículos de investigación, capítulos de libro y entrevistas.">Research papers, book chapters and interviews.</p>
       </div>
 
-<div class="pub-grid">
-        <article class="pub-card">
+<div class="pub-grid pub-grid--articles">
+        <article class="pub-card pub-card--article" data-kind="interview">
           <div class="pub-card-topline">
-            <span class="pub-emoji">📑</span>
             <span class="pub-badge" id="a0-badge">Interview</span>
           </div>
           <h3 class="pub-item-title">
@@ -1928,11 +2023,11 @@ author_profile: false
           <p class="pub-meta" id="a0-meta">
             Moctezuma, M. and Green, M. (2025) Aesthetics of the Unseen, 1(3). Florence: Istituto Fiorentino di Critica Culturale (IFCC). DOI: 10.17605/OSF.IO/75KV4
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
 
-        <article class="pub-card">
+        <article class="pub-card pub-card--article" data-kind="peer">
           <div class="pub-card-topline">
-            <span class="pub-emoji">📑</span>
             <span class="pub-badge" id="a1-badge">Peer-reviewed</span>
           </div>
           <h3 class="pub-item-title">
@@ -1943,11 +2038,11 @@ author_profile: false
           <p class="pub-meta" id="a1-meta">
             J.L. Silván-Cárdenas, A.J. Alegre-Mondragón, J.M. Madrigal-Gómez, C. Silva-Arias (2025)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
 
-        <article class="pub-card">
+        <article class="pub-card pub-card--article" data-kind="peer">
           <div class="pub-card-topline">
-            <span class="pub-emoji">📑</span>
             <span class="pub-badge" id="a2-badge">Peer-reviewed</span>
           </div>
           <h3 class="pub-item-title">
@@ -1958,11 +2053,11 @@ author_profile: false
           <p class="pub-meta" id="a2-meta">
             J.L. Silván-Cárdenas, A.J. Alegre-Mondragón, C. Silva-Arias (2024)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
 
-        <article class="pub-card">
+        <article class="pub-card pub-card--article" data-kind="chapter">
           <div class="pub-card-topline">
-            <span class="pub-emoji">📑</span>
             <span class="pub-badge" id="a3-badge">Book chapter</span>
           </div>
           <h3 class="pub-item-title">
@@ -1973,23 +2068,24 @@ author_profile: false
           <p class="pub-meta" id="a3-meta">
             J.L. Silván-Cárdenas, A.J. Alegre-Mondragón (2024)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
       </div>
     </section>
 
     <!-- BLOGS -->
-    <section class="pub-section">
+    <section class="pub-section bk-scope" id="blogs">
       <div class="pub-section-header">
         <h2 class="pub-title" id="title-blogs">Blogs and Insights</h2>
+        <p class="pub-lede" data-en="Essays and news stories about FOUND’s work." data-es="Ensayos y notas sobre el trabajo de FOUND.">Essays and news stories about FOUND’s work.</p>
       </div>
 
-      <div class="pub-grid">
-        <article class="pub-card">
+      <div class="pub-grid pub-grid--blogs">
+        <article class="pub-card pub-card--blog">
           <div class="pub-thumb">
             <img src="/images/pub-thumb-ethics.jpg" alt="A woman wrapped in flowers standing in a field of marigolds" loading="lazy">
           </div>
           <div class="pub-card-topline">
-            <span class="pub-emoji">📝</span>
             <span class="pub-badge" id="b0-badge">Blog</span>
           </div>
           <h3 class="pub-item-title">
@@ -2000,14 +2096,14 @@ author_profile: false
           <p class="pub-meta" id="b0-meta">
             Miguel Moctezuma, Daniele Rugo &amp; Brad Evans (2026)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
 
-        <article class="pub-card">
+        <article class="pub-card pub-card--blog">
           <div class="pub-thumb">
             <img src="/images/pub-thumb-peace.jpg" alt="Gloved hands holding bone fragments from which a seedling has grown" loading="lazy">
           </div>
           <div class="pub-card-topline">
-            <span class="pub-emoji">📝</span>
             <span class="pub-badge" id="b1-badge">Blog</span>
           </div>
           <h3 class="pub-item-title">
@@ -2018,14 +2114,14 @@ author_profile: false
           <p class="pub-meta" id="b1-meta">
             Mariela Garfias &amp; Frontier Tech Hub (2025)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
 
-        <article class="pub-card">
+        <article class="pub-card pub-card--blog">
           <div class="pub-thumb">
             <img src="/images/pub-thumb-uwe.jpg" alt="A drone controller showing a thermal image alongside an aerial view of an experimental site" loading="lazy">
           </div>
           <div class="pub-card-topline">
-            <span class="pub-emoji">📝</span>
             <span class="pub-badge" id="b2-badge">News story</span>
           </div>
           <h3 class="pub-item-title">
@@ -2036,14 +2132,14 @@ author_profile: false
           <p class="pub-meta" id="b2-meta">
             University of the West of England – Bristol (2025)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
 
-        <article class="pub-card">
+        <article class="pub-card pub-card--blog">
           <div class="pub-thumb">
             <img src="/images/pub-thumb-drones.jpg" alt="Painting of a mother holding a baby, flanked by drones against a background of roses" loading="lazy">
           </div>
           <div class="pub-card-topline">
-            <span class="pub-emoji">📝</span>
             <span class="pub-badge" id="b3-badge">Blog</span>
           </div>
           <h3 class="pub-item-title">
@@ -2054,6 +2150,7 @@ author_profile: false
           <p class="pub-meta" id="b3-meta">
             Karina García-Reyes &amp; Miguel Moctezuma (2024)
           </p>
+          <span class="pub-go"><span data-en="Read" data-es="Leer">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
         </article>
       </div>
     </section>
