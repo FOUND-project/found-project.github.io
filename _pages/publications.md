@@ -647,7 +647,7 @@ author_profile: false
       letter-spacing:.16em;text-transform:uppercase;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     .bk-shelf .bk-vol + .bk-vol{margin-top:1.75rem}
     /* each volume: a coloured spine taken from its cover, and a pill to match */
-    #volume-1{--vol:#7b5a3c} #volume-2{--vol:#4f7f4f} #volume-3{--vol:#9a8a2c}
+    #volume-1{--vol:#605d96} #volume-2{--vol:#4f7f4f} #volume-3{--vol:#9a8a2c}
     .bk-shelf .bk-pill{border:0;border-left:7px solid var(--vol);box-shadow:0 10px 28px rgba(15,41,31,.12)}
     .bk-vol .pub-pill{color:var(--vol);border-color:var(--vol);background:#fff}
     .bk-vol .pub-pill::before{background:var(--vol)}
@@ -1618,6 +1618,7 @@ author_profile: false
                 Biological, physical and earth sciences applied to the detection of clandestine burials
               </h3>
               <p class="bk-series-line" id="book-series">Interpreting Nature to Locate Those We Are Missing · Volume 1</p>
+              <p class="bk-coord" data-en="Coordinated by Víctor Hugo Ávila Barrientos, Tunuari Roberto Chávez González and José Luis Silván Cárdenas" data-es="Coordinación: Víctor Hugo Ávila Barrientos, Tunuari Roberto Chávez González y José Luis Silván Cárdenas">Coordinated by Víctor Hugo Ávila Barrientos, Tunuari Roberto Chávez González and José Luis Silván Cárdenas</p>
 
               <p class="pub-meta" id="book-meta">
                 2024 · ISBN: 978-607-59992-1-0

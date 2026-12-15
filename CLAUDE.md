@@ -180,7 +180,7 @@ has the title plus a one-line `.pub-lede` (`data-en`/`data-es`), and a hairline
 separates the sections. The three volumes sit inside `.bk-shelf`, a light sage band
 labelled "The volumes" / "Los volúmenes", the light counterpart of the dark
 Highlights band. Each volume has a coloured left "spine" and a matching Volume pill,
-taken from its cover (`--vol`: vol. 1 earth `#7b5a3c`, vol. 2 sage `#4f7f4f`, vol. 3
+taken from its cover (`--vol`: vol. 1 purple `#605d96`, a deeper shade of the cover's pale lavender `#b1afc5` so it stays legible, vol. 2 sage `#4f7f4f`, vol. 3
 olive gold `#9a8a2c`). No emoji icons anywhere on the page. Articles are a
 two-column grid (`.pub-grid--articles`) with a coloured left edge by `data-kind`:
 interview gold, peer-reviewed green, chapter teal. Blogs (`.pub-grid--blogs`) are
@@ -219,7 +219,9 @@ whose `data-en`/`data-es` the script swaps. Vol. 2's list opens with the
 prologue (P) and introduction (I), vol. 3's with its prologue (Graciela Gudiño
 Cabrera), as `.bk-ch-front` items under their own part heading.
 
-Each volume card's meta line is only the year and the **CentroGeo ISBN** (`2026 · ISBN: …`;
+Each volume card carries a `.bk-coord` line under the series title naming its coordinators as the
+cover lists them (vols 2 and 3: Ávila Barrientos, Silván Cárdenas, Moctezuma, Santana Castellón,
+Chávez González; vol. 1: Ávila Barrientos, Chávez González, Silván Cárdenas). Each volume card's meta line is only the year and the **CentroGeo ISBN** (`2026 · ISBN: …`;
 the owner dropped "Gobierno de Jalisco & CentroGeo" there in Dec 2026). The ISBNs: vol. 1 978-607-59992-1-0,
 vol. 2 978-607-59992-8-9, vol. 3 978-607-59992-9-6; the books also carry
 Gobierno de Jalisco ISBNs, which we do not show. Each card also shows the volume's own name as the
