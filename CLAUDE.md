@@ -36,8 +36,9 @@ Top to bottom: `.home-hero` (one dark band: brand lockup, `.hh-headline` with th
 rotating word, mission paragraph, one gold `.hh-btn` to `#buscadoras`; the two featured cards sit
 in `.hh-featured` on the right, below on screens under 1100px) → `.stats-ribbon` →
 timeline → `.gif-strip` ("Platforms", heading above the clips) → trailer → FOUND in
-Action → Buscadoras → coproduction → partnerships → `.social-section` ("In the
-media") → closing `.footer`. Bands alternate dark and light; keep that when adding
+Action → Buscadoras → coproduction → partnerships → closing `.footer`. (The
+`.social-section`, "FOUND{in the media}", was removed in Dec 2026 at the owner's
+request; coverage lives on the Media page.) Bands alternate dark and light; keep that when adding
 a section.
 
 The refresh styles are one block at the **end** of the page `<style>`, under the
@@ -78,8 +79,8 @@ of stuff, not dominating". Shared classes in `_includes/head/custom.html`: `.fx`
 markup and let JS swap only an inner span** — News, Team and the bio pages swap
 with `textContent`, which would wipe spans inside the swapped element. Used on:
 the header-card eyebrows of News, Media, Publications, Team and the bio pages
-(`FOUND{News · Impact · Media}` etc.); the homepage headings `FOUND{in Action}`
-and `FOUND{in the media}` and the hero `{Highlights}` label (green braces there,
+(`FOUND{News · Impact · Media}` etc.); the homepage heading `FOUND{in Action}`
+and the hero `{Highlights}` label (green braces there,
 `.fxb-hero`, since the label itself is gold); the Publications chapter bar
 (`{17 chapters · free download}`); and the site footer (`© FOUND{2026}`). The
 eyebrow is `inline-flex` with a `.5rem` gap, which would split `FOUND { Team }`
