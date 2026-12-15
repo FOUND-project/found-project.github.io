@@ -95,7 +95,7 @@ author_profile: false
       </div>
     </header>
   <div class="team-hero">
-    <p class="team-intro"><span class="ti-label" aria-hidden="true">FOUND<span class="ti-brace">{</span>Team<span class="ti-brace">}</span></span><span class="ti-divider" aria-hidden="true">&middot;</span><span id="team-intro-text">Our core team brings together search collectives of Mexico and Colombia, CentroGeo, the University of Oxford, Mexico’s National Search Commission, Jalisco’s Search Commission, Colombia’s Search Unit (UBPD), the British Embassy in Mexico City, the National Autonomous University of Mexico (UNAM), the Universidad de Guadalajara, and the National Polytechnic Institute (IPN).</span></p>
+    <p class="team-intro"><span class="ti-label" aria-hidden="true">FOUND<span class="ti-brace">{</span>Team<span class="ti-brace">}</span></span><span class="ti-divider" aria-hidden="true">&middot;</span><span id="team-intro-text">Our core team brings together search collectives of Mexico and Colombia, CentroGeo, the University of Oxford, Mexico’s National Search Commission, Jalisco’s Search Commission, Colombia’s Search Unit (UBPD), the British Embassy in Mexico City, the National Autonomous University of Mexico (UNAM), the Universidad de Guadalajara, UPZMG, and the National Polytechnic Institute (IPN).</span></p>
   </div>
 
   <div class="team-notice">
@@ -223,8 +223,8 @@ author_profile: false
   var T = {
     'team-title':        ['Our Team', 'Nuestro equipo'],
     'team-pill':         ['Team', 'Equipo'],
-    'team-intro-text':   ['Our core team brings together search collectives of Mexico and Colombia, CentroGeo, the University of Oxford, Mexico\u2019s National Search Commission, Jalisco\u2019s Search Commission, Colombia\u2019s Search Unit (UBPD), the British Embassy in Mexico City, the National Autonomous University of Mexico (UNAM), the Universidad de Guadalajara, and the National Polytechnic Institute (IPN).',
-                          'Nuestro equipo central re\u00fane a colectivos de b\u00fasqueda de M\u00e9xico y Colombia, CentroGeo, la Universidad de Oxford, la Comisi\u00f3n Nacional de B\u00fasqueda de M\u00e9xico, la Comisi\u00f3n de B\u00fasqueda de Jalisco, la Unidad de B\u00fasqueda de Colombia (UBPD), la Embajada Brit\u00e1nica en la Ciudad de M\u00e9xico, la Universidad Nacional Aut\u00f3noma de M\u00e9xico (UNAM), la Universidad de Guadalajara y el Instituto Polit\u00e9cnico Nacional (IPN).'],
+    'team-intro-text':   ['Our core team brings together search collectives of Mexico and Colombia, CentroGeo, the University of Oxford, Mexico\u2019s National Search Commission, Jalisco\u2019s Search Commission, Colombia\u2019s Search Unit (UBPD), the British Embassy in Mexico City, the National Autonomous University of Mexico (UNAM), the Universidad de Guadalajara, UPZMG, and the National Polytechnic Institute (IPN).',
+                          'Nuestro equipo central re\u00fane a colectivos de b\u00fasqueda de M\u00e9xico y Colombia, CentroGeo, la Universidad de Oxford, la Comisi\u00f3n Nacional de B\u00fasqueda de M\u00e9xico, la Comisi\u00f3n de B\u00fasqueda de Jalisco, la Unidad de B\u00fasqueda de Colombia (UBPD), la Embajada Brit\u00e1nica en la Ciudad de M\u00e9xico, la Universidad Nacional Aut\u00f3noma de M\u00e9xico (UNAM), la Universidad de Guadalajara, la UPZMG y el Instituto Polit\u00e9cnico Nacional (IPN).'],
     'team-notice-label': ['Under construction', 'En construcci\u00f3n'],
     'team-notice-text':  ['This section is a work in progress. For now, you can reach us at miguel.moctezuma[@]found-project.org',
                           'Esta secci\u00f3n est\u00e1 en desarrollo. Por ahora, puedes escribirnos a miguel.moctezuma[@]found-project.org'],
