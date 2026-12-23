@@ -440,6 +440,12 @@ h2::after{content:'';position:absolute;bottom:0;left:0;width:60px;height:3px;bac
 @media(max-width:1100px){.hh-inner{grid-template-columns:minmax(0,1fr);gap:2.25rem}.hh-copy{max-width:760px}}
 @media(max-width:768px){.home-hero{padding:3.9rem 0 2.25rem}.home-hero .project-logo{width:54px;border-radius:12px}.hh-brand{gap:.8rem}.home-hero p.hh-headline{font-size:clamp(2rem,9.4vw,2.6rem);margin-top:1.5rem}.hh-actions{margin-top:1.4rem}.hh-btn,.page__content a.hh-btn{flex:1 1 auto;justify-content:center;padding:.7rem 1rem}.home-hero .featured-pub-card{padding:.6rem .6rem 1rem;align-items:flex-start;text-align:left}}
 @media(max-width:700px){.home-hero .featured-row{grid-template-columns:minmax(0,1fr)}.home-hero .featured-pub-card{display:grid;grid-template-columns:116px minmax(0,1fr);column-gap:.6rem;row-gap:.25rem;align-content:start;padding:.6rem}.home-hero .featured-pub-img{grid-column:1;grid-row:1/span 4;align-self:start;margin:0}.home-hero .featured-pub-card>span:not(.featured-pub-img){grid-column:2}}
+/* --- timeline: a milestone with a news story is one big link --- */
+.page__content .tl-card a.tl-link{display:inline-block;margin-top:.45rem;font-family:var(--font-mono);font-size:.64rem;font-weight:700;letter-spacing:.1em;line-height:1.5;text-transform:uppercase;text-decoration:none;color:var(--gold-accent)}
+.page__content .tl-card a.tl-link::after{content:'';position:absolute;inset:0;border-radius:inherit}
+.page__content .tl-card:hover a.tl-link{color:#f3dd8e}
+.page__content .tl-card a.tl-link:focus-visible{outline:none}
+.page__content .tl-card a.tl-link:focus-visible::after{outline:2px solid var(--gold-accent);outline-offset:2px}
 /* --- stats ribbon, now directly under the hero --- */
 .stats-ribbon{padding:clamp(1.4rem,2.6vw,2rem) 0;background:#fff;border-bottom:1px solid var(--border-light)}
 .stats-ribbon-inner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;justify-content:stretch}
@@ -882,6 +888,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     research:['Research','Investigación']
   };
   var TL_SOON={en:'Upcoming',es:'Próximamente'};
+  var TL_MORE={en:'Read more',es:'Leer más'};
   var TL=[
     {y:'2023',m:['MAY','MAY'],k:'field',t:['First experimental site, University of Guadalajara','Primer sitio experimental, Universidad de Guadalajara']},
     {y:'2023',m:['AUG','AGO'],k:'field',t:['First studies in forensic entomology, botany, territorial analysis and soil science','Primeros estudios de entomología forense, botánica, análisis territorial y ciencia del suelo']},
@@ -892,28 +899,31 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     {y:'2024',m:['AUG','AGO'],k:'inst',t:['Funding secured from the FCDO’s Frontier Tech Hub','Financiamiento obtenido del Frontier Tech Hub de la FCDO']},
     {y:'2024',m:['NOV','NOV'],k:'research',t:['FOUND in Just Security','FOUND en Just Security']},
     {y:'2024',m:['DEC','DIC'],k:'inst',t:['Keynote at the British Association for Forensic Anthropology','Conferencia magistral en la British Association for Forensic Anthropology']},
-    {y:'2024',m:['DEC','DIC'],k:'research',t:['FOUND book, Volume 1, presented at the FIL, Guadalajara','Volumen 1 del libro de FOUND presentado en la FIL, Guadalajara']},
+    {y:'2024',m:['DEC','DIC'],k:'research',h:'fil-guadalajara-book-launch',t:['FOUND book, Volume 1, presented at the FIL, Guadalajara','Volumen 1 del libro de FOUND presentado en la FIL, Guadalajara']},
     {y:'2025',m:['MAR','MAR'],k:'field',t:['First electromagnetic conductivity (FDEM) studies: 27 findings','Primeros estudios de conductividad electromagnética (FDEM): 27 hallazgos']},
     {y:'2025',m:['MAR','MAR'],k:'field',t:['First seismic noise studies','Primeros estudios de ruido sísmico']},
-    {y:'2025',m:['JUN','JUN'],k:'research',t:['‘Disappearance of Worlds’ exhibition, Oxford — with buscadora Indira Navarro in person','Exposición ‘Disappearance of Worlds’, Oxford — con la buscadora Indira Navarro en persona']},
-    {y:'2025',m:['JUL','JUL'],k:'media',t:['FOUND in AP, The Independent, LA Times, VICE and NBC','FOUND en AP, The Independent, LA Times, VICE y NBC']},
+    {y:'2025',m:['JUN','JUN'],k:'research',h:'oxford-disappearance-of-worlds',t:['‘Disappearance of Worlds’ exhibition, Oxford — with buscadora Indira Navarro in person','Exposición ‘Disappearance of Worlds’, Oxford — con la buscadora Indira Navarro en persona']},
+    {y:'2025',m:['JUL','JUL'],k:'media',h:'international-media',t:['FOUND in AP, The Independent, LA Times, VICE and NBC','FOUND en AP, The Independent, LA Times, VICE y NBC']},
     {y:'2025',m:['AUG','AGO'],k:'field',t:['First hyperspectral flight for search purposes','Primer vuelo hiperespectral con fines de búsqueda']},
-    {y:'2025',m:['SEP','SEP'],k:'inst',t:['Colombia Search Unit (UBPD) visits the experimental sites','La Unidad de Búsqueda de Colombia (UBPD) visita los sitios experimentales']},
-    {y:'2025',m:['NOV','NOV'],k:'media',t:['FOUND in The Guardian','FOUND en The Guardian']},
-    {y:'2025',m:['DEC','DIC'],k:'award',t:['Sir Nicholas Browne Award by the FCDO to FOUND’s pioneer','Premio Sir Nicholas Browne de la FCDO a la pionera de FOUND']},
-    {y:'2026',m:['FEB','FEB'],k:'tech',t:['Platform integrated with the Colombia Search Unit (UBPD)','Plataforma integrada con la Unidad de Búsqueda de Colombia (UBPD)']},
+    {y:'2025',m:['SEP','SEP'],k:'inst',h:'ubpd-first-visit',t:['Colombia Search Unit (UBPD) visits the experimental sites','La Unidad de Búsqueda de Colombia (UBPD) visita los sitios experimentales']},
+    {y:'2025',m:['NOV','NOV'],k:'media',h:'guardian-article',t:['FOUND in The Guardian','FOUND en The Guardian']},
+    {y:'2025',m:['DEC','DIC'],k:'award',h:'mariela-award',t:['Sir Nicholas Browne Award by the FCDO to FOUND’s pioneer','Premio Sir Nicholas Browne de la FCDO a la pionera de FOUND']},
+    {y:'2026',m:['FEB','FEB'],k:'tech',h:'colombia-ubpd-integration',t:['Platform integrated with the Colombia Search Unit (UBPD)','Plataforma integrada con la Unidad de Búsqueda de Colombia (UBPD)']},
     {y:'2026',m:['FEB','FEB'],k:'inst',t:['FOUND invited by Colombia’s Search Unit (UBPD) as observer to the handover of the remains of Camilo Torres','FOUND invitado por la Unidad de Búsqueda de Colombia (UBPD) como observador a la entrega de los restos de Camilo Torres']},
-    {y:'2026',m:['MAR','MAR'],k:'inst',t:['Agreement signed with the Mexico National Search Commission (CNB)','Convenio firmado con la Comisión Nacional de Búsqueda (CNB) de México']},
+    {y:'2026',m:['MAR','MAR'],k:'inst',h:'cnb-agreement',t:['Agreement signed with the Mexico National Search Commission (CNB)','Convenio firmado con la Comisión Nacional de Búsqueda (CNB) de México']},
     {y:'2026',m:['APR','ABR'],k:'tech',t:['Platform integrated with the Mexico National Search Commission (CNB)','Plataforma integrada con la Comisión Nacional de Búsqueda (CNB)']},
-    {y:'2026',m:['JUN','JUN'],k:'inst',t:['Public event with identIA, University of Oxford','Evento público con identIA, Universidad de Oxford']},
+    {y:'2026',m:['JUN','JUN'],k:'inst',h:'found-identia-oxford-event',t:['Public event with identIA, University of Oxford','Evento público con identIA, Universidad de Oxford']},
     {y:'2026',m:['JUN','JUN'],k:'field',t:['Zacatecas: clandestine crematorium located','Zacatecas: crematorio clandestino localizado']},
     {y:'2026',m:['JUL','JUL'],k:'inst',t:['Luis Fondebrider joins as Forensic Advisor','Luis Fondebrider se suma como Asesor Forense']},
     {y:'2026',m:['JUL','JUL'],k:'inst',t:['Indira Navarro and Guillermina Camacho join the Advisory Board','Indira Navarro y Guillermina Camacho se suman al Consejo Asesor']},
-    {y:'2026',m:['JUL','JUL'],k:'inst',t:['AI for Good Global Summit, Geneva','Cumbre Global AI for Good, Ginebra']},
-    {y:'2026',m:['JUL','JUL'],k:'field',t:['Jalisco: recovery of persons located through machine learning','Jalisco: recuperación de personas localizadas mediante machine learning']},
+    {y:'2026',m:['JUL','JUL'],k:'inst',h:'aiforgood-itu-2026',t:['AI for Good Global Summit, Geneva','Cumbre Global AI for Good, Ginebra']},
+    {y:'2026',m:['JUL','JUL'],k:'field',h:'jalisco-ml-finding-2026',t:['Jalisco: recovery of persons located through machine learning','Jalisco: recuperación de personas localizadas mediante machine learning']},
     {y:'2026',m:['AUG','AGO'],k:'award',t:['Invited to the Routledge Handbook on Forensic Anthropology and Human Rights','Invitación al Routledge Handbook on Forensic Anthropology and Human Rights']},
-    {y:'2026',m:['NOV','NOV'],k:'inst',s:1,t:['State trainings in Colima, Zacatecas and Sonora','Capacitaciones estatales en Colima, Zacatecas y Sonora']},
-    {y:'2026',m:['DEC','DIC'],k:'research',s:1,t:['FOUND book, Volumes 2 & 3, presented at the FIL','Volúmenes 2 y 3 del libro de FOUND presentados en la FIL']},
+    {y:'2026',m:['NOV','NOV'],k:'inst',h:'when-words-become-search-2026',t:['Colombia’s Search Unit (UBPD) with FOUND at the University of Oxford: screening of ‘Cuando la palabra se hace búsqueda’','La Unidad de Búsqueda de Colombia (UBPD) con FOUND en la Universidad de Oxford: proyección de ‘Cuando la palabra se hace búsqueda’']},
+    {y:'2026',m:['DEC','DIC'],k:'research',h:'books-volumes-2-3-2026',t:['FOUND book, Volumes 2 & 3, presented at the FIL','Volúmenes 2 y 3 del libro de FOUND presentados en la FIL']},
+    {y:'2026',m:['DEC','DIC'],k:'inst',h:'story-of-the-missing-bath-2026',t:['Opening of ‘The Story of the Missing’, University of Bath: a T-shirt from Jalisco and a teddy bear from Zacatecas join a permanent exhibition in the UK','Inauguración de ‘The Story of the Missing’, Universidad de Bath: una playera de Jalisco y un osito de Zacatecas se suman a una exposición permanente en Reino Unido']},
+    {y:'2026',m:['DEC','DIC'],k:'media',h:'bbc-newshour-2026',t:['FOUND on BBC World Service: Indira Navarro and Miguel Moctezuma speak to Newshour','FOUND en BBC World Service: Indira Navarro y Miguel Moctezuma hablan en Newshour']},
+    {y:'2027',m:['FEB','FEB'],k:'inst',s:1,t:['State trainings in Colima, Zacatecas and Sonora','Capacitaciones estatales en Colima, Zacatecas y Sonora']},
     {y:'2027',m:['FEB','FEB'],k:'research',s:1,t:['Worldwide premiere of ‘The Pattern Hunters’, by Storyteller Films for CNA','Estreno mundial de ‘The Pattern Hunters’, de Storyteller Films para CNA']}
   ];
   var TL_LEAF='<svg class="tl-leaf" viewBox="0 0 22 26" aria-hidden="true" focusable="false">'
@@ -932,7 +942,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
   function buildHeroWords(lang){var dict=translations[lang]||translations.en;heroWords=['word-1','word-2','word-3','word-4','word-5'].map(function(k){return dict[k]}).filter(Boolean);wordIndex=0;var span=document.getElementById('hero-word');if(span&&heroWords.length)span.textContent=heroWords[0]}
   function startWordRotation(){var span=document.getElementById('hero-word');if(wordInterval)clearInterval(wordInterval);if(!span||heroWords.length<2)return;wordInterval=setInterval(function(){span.classList.add('fading-out');setTimeout(function(){wordIndex=(wordIndex+1)%heroWords.length;span.textContent=heroWords[wordIndex];span.classList.remove('fading-out');span.classList.add('fading-in');requestAnimationFrame(function(){requestAnimationFrame(function(){span.classList.remove('fading-in')})})},280)},1800)}
   /* ---------- TIMELINE ---------- */
-  var tlVp,tlTrack,tlBar,tlPrev,tlNext,tlObs=null,tlLang='en';
+  var tlVp,tlTrack,tlBar,tlPrev,tlNext,tlObs=null,tlLang='en',tlPlaced=false;
   function tlHorizontal(){return !!tlVp&&(tlVp.scrollWidth-tlVp.clientWidth)>8}
   function tlAccordion(){try{return window.matchMedia&&window.matchMedia('(max-width: 860px)').matches}catch(e){return false}}
   function tlRender(lang){
@@ -970,7 +980,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
       art.className='tl-item '+((flip%2===0)?'tl-up':'tl-down');
       art.setAttribute('data-year',it.y);
       if(it.s)art.setAttribute('data-soon','1');
-      art.setAttribute('tabindex','0');
+      if(!it.h)art.setAttribute('tabindex','0');
       var card=document.createElement('div');card.className='tl-card';
       var meta=document.createElement('div');meta.className='tl-meta';
       var mo=document.createElement('span');mo.className='tl-month';mo.textContent=it.m[i];meta.appendChild(mo);
@@ -978,6 +988,12 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
       if(it.s){var sn=document.createElement('span');sn.className='tl-soon';sn.textContent=TL_SOON[lang]||TL_SOON.en;meta.appendChild(sn)}
       var tx=document.createElement('p');tx.className='tl-text';tx.textContent=it.t[i];
       card.appendChild(meta);card.appendChild(tx);
+      if(it.h){
+        var more=document.createElement('a'),word=TL_MORE[lang]||TL_MORE.en;
+        more.className='tl-link';more.href='/news/#'+it.h;more.draggable=false;more.textContent=word+' \u2192';
+        more.setAttribute('aria-label',word+': '+it.t[i]);
+        card.appendChild(more);
+      }
       var stem=document.createElement('span');stem.className='tl-stem';
       var dot=document.createElement('span');dot.className='tl-dot';
       art.appendChild(card);art.appendChild(stem);art.appendChild(dot);
@@ -992,8 +1008,11 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     tlApplyMode();
     tlAnimate();
     if(tlVp&&ratio>0){var max=tlVp.scrollWidth-tlVp.clientWidth;if(max>0)tlVp.scrollLeft=ratio*max}
+    tlPlace();
     tlSync();
   }
+  /* first time the rail is horizontal, start at the newest end */
+  function tlPlace(){if(tlPlaced||!tlHorizontal())return;tlVp.scrollLeft=tlVp.scrollWidth-tlVp.clientWidth;tlPlaced=true}
   function tlApplyMode(){
     if(!tlTrack)return;
     var acc=tlAccordion();
@@ -1064,7 +1083,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     tlBar=document.getElementById('tl-bar');tlPrev=document.getElementById('tl-prev');tlNext=document.getElementById('tl-next');
     if(!tlVp||!tlTrack)return;
     tlVp.addEventListener('scroll',tlSync,{passive:true});
-    window.addEventListener('resize',function(){tlApplyMode();tlSync()});
+    window.addEventListener('resize',function(){tlApplyMode();tlPlace();tlSync()});
     window.addEventListener('scroll',function(){if(!tlHorizontal())tlSync()},{passive:true});
     if(tlPrev)tlPrev.addEventListener('click',function(){tlNudge(-1)});
     if(tlNext)tlNext.addEventListener('click',function(){tlNudge(1)});
@@ -1086,7 +1105,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     ['pointerup','pointercancel','pointerleave'].forEach(function(ev){
       tlVp.addEventListener(ev,function(){down=false;tlVp.classList.remove('is-dragging')});
     });
-    tlVp.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation()}},true);
+    tlVp.addEventListener('click',function(e){if(moved&&e.detail!==0){e.preventDefault();e.stopPropagation();moved=false}},true);
   }
   /* ---------- STAT COUNTERS ---------- */
   function setupCounters(){
