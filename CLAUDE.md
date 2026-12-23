@@ -41,6 +41,37 @@ Action → Buscadoras → coproduction → partnerships → closing `.footer`. (
 request; coverage lives on the Media page.) Bands alternate dark and light; keep that when adding
 a section.
 
+### Timeline (the `TL` array in `about.md`)
+
+One row per milestone: `{y, m:[EN,ES], k, s:1, h, t:[EN,ES]}`. Keep rows grouped by
+year and in date order. `s:1` marks it "Upcoming": remove it once the event has
+happened. `h` is a News card id and makes the whole card a "Read" link to
+`/news/#<id>`; add it whenever a story exists. Keep texts short: a long one is
+clipped by the rail, so check both languages from 861px to 1920px. On desktop the
+cards interleave above and below the rail and it opens at the newest end; on phones
+it is a year accordion (no year chips).
+
+### Design pass (Dec 2026, owner said the general design is Claude's too)
+
+One section heading (serif, same size, gold rule). FOUND in Action and Buscadoras
+are full-width bands (`.content-section.bands`), alternating white and pale sage
+with Coproduction and Partnerships. Technologies sit in three labelled groups
+(`tech-group-1..3` in both dictionaries). Styles are the `Dec 2026 design pass`
+block at the end of the homepage `<style>`.
+
+Partner logos: trim the margins off a new raster logo into
+`images/logos/partners/`, and give the `<img>` a `--h` box height, about
+`sqrt(7000 / (width/height))` clamped to 30-68px, so wide and square marks weigh
+the same. The wall is 4, 6 or 8 columns above 768px and 2 on phones. Serve images
+by site path, not `github.com/...?raw=true`; big originals get a copy in
+`images/web/`.
+
+When testing: a Playwright **full-page** screenshot resizes the window, which
+throws "Maximum call stack size exceeded" from the theme's menu script, can show
+the desktop menu as a hamburger and moves the timeline. It does not happen on
+normal loads; judge those with viewport screenshots. Let Google Fonts load, or
+text-fit measurements are wrong.
+
 The refresh styles are one block at the **end** of the page `<style>`, under the
 `HOME REFRESH` comment, so they win ties with the older rules above them. Put
 homepage polish there. The version before the refresh is kept on the branch
