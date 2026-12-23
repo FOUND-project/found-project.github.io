@@ -41,6 +41,23 @@ Action → Buscadoras → coproduction → partnerships → closing `.footer`. (
 request; coverage lives on the Media page.) Bands alternate dark and light; keep that when adding
 a section.
 
+The refresh styles sit under the `HOME REFRESH` comment near the end of the page
+`<style>`, so they win ties with the older rules above them. The `Dec 2026 design
+pass` block after them is the last one: put new homepage polish there. The version before the refresh is kept on the branch
+`backup/home-before-redesign-2026-11-10`.
+
+Theme rules that silently distort the homepage (all neutralised in that block —
+do not reintroduce):
+
+- `h1`–`h6` get `margin-top:2em`, and `.page__content h2` a `border-bottom`. That
+  was ~100px of dead space and a stray rule above every section title.
+- `.page__content p` sets margins and beats a bare class, so a `<p>` styled as a
+  headline or centred with `margin:auto` needs `.parent p.class`.
+- `body` has `padding-bottom:9em` and the empty `.page__meta` a top margin: a white
+  gap between the closing band and the site footer.
+- The fixed masthead is 70px tall: sections that are link targets need
+  `scroll-margin-top` of at least that.
+
 ### Timeline (the `TL` array in `about.md`)
 
 One row per milestone: `{y, m:[EN,ES], k, s:1, h, t:[EN,ES]}`. Keep rows grouped by
@@ -71,23 +88,6 @@ throws "Maximum call stack size exceeded" from the theme's menu script, can show
 the desktop menu as a hamburger and moves the timeline. It does not happen on
 normal loads; judge those with viewport screenshots. Let Google Fonts load, or
 text-fit measurements are wrong.
-
-The refresh styles are one block at the **end** of the page `<style>`, under the
-`HOME REFRESH` comment, so they win ties with the older rules above them. Put
-homepage polish there. The version before the refresh is kept on the branch
-`backup/home-before-redesign-2026-11-10`.
-
-Theme rules that silently distort the homepage (all neutralised in that block —
-do not reintroduce):
-
-- `h1`–`h6` get `margin-top:2em`, and `.page__content h2` a `border-bottom`. That
-  was ~100px of dead space and a stray rule above every section title.
-- `.page__content p` sets margins and beats a bare class, so a `<p>` styled as a
-  headline or centred with `margin:auto` needs `.parent p.class`.
-- `body` has `padding-bottom:9em` and the empty `.page__meta` a top margin: a white
-  gap between the closing band and the site footer.
-- The fixed masthead is 70px tall: sections that are link targets need
-  `scroll-margin-top` of at least that.
 
 ### Full-bleed: two things fight it
 
