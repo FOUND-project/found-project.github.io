@@ -33,7 +33,7 @@ review first.
 ### Homepage structure (Nov 2026 refresh)
 
 Top to bottom: `.home-hero` (one dark band: brand lockup, `.hh-headline` with the
-rotating word, mission paragraph, one gold `.hh-btn` to `#buscadoras`; the two featured cards sit
+rotating word, mission paragraph, one gold `.hh-btn` to `#buscadoras`; the three featured cards sit
 in `.hh-featured` on the right, below on screens under 1100px) → `.stats-ribbon` →
 timeline → `.gif-strip` ("Platforms", heading above the clips) → trailer → FOUND in
 Action → Buscadoras → coproduction → partnerships → closing `.footer`. (The
@@ -401,9 +401,12 @@ linkedin.com/post-inspector. The homepage hero's
 with ids `featured-pub-eyebrow|title|meta|link` in both dictionaries, linking to
 the News card (`/news/#<id>`); an event's image goes inside that card as
 `<span class="featured-pub-img">` (an image, or a looping `<video>` inside
-`.featured-pub-vid`). The row now holds **two** highlighted cards: the Oxford
-event and the Jalisco machine-learning finding (ids `featured2-*` in both
-dictionaries).
+`.featured-pub-vid`). The row holds **three** small highlighted cards, left
+to right: the books, volumes 2 and 3 (ids `featured3-*`), BBC Newshour
+(`featured-pub-*`) and the Jalisco machine-learning finding (`featured2-*`). The
+owner wants all three visible at once on a laptop: check that they end inside a
+1280x640 viewport in Spanish, the longest. At 700px and under each card is a
+compact row with its image on the left.
 
 The Tree of Hope video lives in **The Role of Buscadoras**, as the first tile of
 the photo strip: `.buscadoras-belt-row` holds a still `figure.belt-still` (never
