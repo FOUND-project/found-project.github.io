@@ -322,7 +322,7 @@ back.
   and Media keep their own header CSS in the page, which loads later and would
   otherwise win.
 - **Each page's phone rules** are one block at the end of that page's `<style>`.
-  News: the pop-up starts below the 70px masthead (the masthead sits above the
+  News: the pop-up starts below the 70px masthead at every width (the masthead sits above the
   overlay, so a centred pop-up hides its close button). Media: each card is a
   row, 104px thumbnail left. Publications: tighter cards, chevron pinned in the
   chapter bar. Team: one column, each card a row (avatar, text, collective logo).
