@@ -991,7 +991,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     {y:'2026',m:['DEC','DIC'],k:'media',h:'bbc-newshour-2026',t:['FOUND on BBC World Service: Indira Navarro and Miguel Moctezuma speak to Newshour','FOUND en BBC World Service: Indira Navarro y Miguel Moctezuma hablan en Newshour']},
     {y:'2027',m:['FEB','FEB'],k:'inst',s:1,t:['State trainings in Colima, Zacatecas and Sonora','Capacitaciones estatales en Colima, Zacatecas y Sonora']},
     {y:'2027',m:['FEB','FEB'],k:'research',s:1,t:['Worldwide premiere of ‘The Pattern Hunters’, by Storyteller Films for CNA','Estreno mundial de ‘The Pattern Hunters’, de Storyteller Films para CNA']},
-    {y:'2027',m:['JUN','JUN'],k:'inst',s:1,t:['FOUND International Hackathon','Hackathon Internacional de FOUND']}
+    {y:'2027',m:['JUN','JUN'],k:'inst',s:1,t:['FOUND International Hackathon, with Luis Fondebrider, Human Rights Watch, The Search Lab, Locate International and others','Hackathon Internacional de FOUND, con Luis Fondebrider, Human Rights Watch, The Search Lab, Locate International, entre otros']}
   ];
   /* the leaf of the FOUND logo, redrawn from images/logo_FOUND_leaf.png */
   var TL_LEAF='<svg class="tl-leaf" viewBox="-1.2 -1.2 24.4 34.2" aria-hidden="true" focusable="false">'
