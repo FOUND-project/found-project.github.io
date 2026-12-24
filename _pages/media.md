@@ -198,8 +198,8 @@ author_profile: false
     .media-card {
       background: var(--white);
       border-radius: var(--radius-lg);
-      border: 1px solid rgba(15,23,42,.055);
-      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--card-line);
+      box-shadow: var(--card-shadow);
       overflow: hidden;
       cursor: pointer;
       display: flex;
@@ -225,18 +225,24 @@ author_profile: false
     }
 
     .media-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-lg);
-      border-color: rgba(45,95,77,.22);
+      transform: translateY(-5px);
+      box-shadow: var(--card-shadow-hover);
+      border-color: rgba(30,64,52,.34);
     }
+    /* the theme underlines every link in .archive, hover included */
+    .archive a.media-card, .archive a.media-card:hover, .archive a.media-card:focus { text-decoration: none; }
+    /* a gold line under the picture draws itself in on hover and keyboard focus */
+    .media-card-inner { position: relative; }
+    .media-card-inner::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
+    .media-card:hover .media-card-inner::before, .media-card:focus-visible .media-card-inner::before { transform: scaleX(1); }
     .media-card:hover .card-img { transform: scale(1.05); }
 
     /* ── image area ── */
     .card-img-wrap {
       width: 100%;
-      height: 160px;
+      height: 176px;
       overflow: hidden;
-      background: linear-gradient(135deg, rgba(45,95,77,.07) 0%, rgba(198,226,216,.18) 100%);
+      background: linear-gradient(135deg, #1e4034 0%, #2d5f4d 100%);
       flex-shrink: 0;
       position: relative;
     }
@@ -252,6 +258,8 @@ author_profile: false
     /* Square artwork (BBC Newshour): show all of it, never crop the logo */
     .card-img-wrap.card-img-wrap--square { background: #0b1c16; }
     .card-img-wrap--square .card-img { object-fit: contain; }
+    /* The outlet's own small logo instead of a photo (VICE, TV Azteca): never stretched */
+    .card-img-wrap--logo .card-img { object-fit: scale-down; padding: 0 12px; }
     /* outlet-initial fallback shown when no image loads */
     .card-img-fallback {
       position: absolute;
@@ -264,30 +272,24 @@ author_profile: false
       pointer-events: none;
     }
     .card-img-fallback-initial {
-      width: 48px; height: 48px;
-      border-radius: 12px;
-      background: rgba(45,95,77,.10);
+      width: 60px; height: 60px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.28);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.1rem;
+      font-size: 1.25rem;
       font-weight: 900;
-      color: var(--green-700);
+      color: #fff;
       letter-spacing: -.02em;
-    }
-    .card-img-fallback-label {
-      font-size: .65rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--text-light);
     }
 
     /* hide fallback once real image loads */
     .card-img-wrap.has-image .card-img-fallback { display: none; }
     /* shimmer while loading */
     .card-img-wrap.loading {
-      background: linear-gradient(90deg, rgba(45,95,77,.05) 0%, rgba(45,95,77,.12) 50%, rgba(45,95,77,.05) 100%);
+      background: linear-gradient(90deg, #1e4034 0%, #2d5f4d 50%, #1e4034 100%);
       background-size: 200% 100%;
       animation: shimmer 1.4s infinite;
     }
@@ -331,6 +333,30 @@ author_profile: false
       letter-spacing: -.015em;
       flex: 1;
     }
+    .media-card .media-title { margin: 0; }
+    .media-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: .5rem;
+      padding-top: .9rem;
+      border-top: 1px solid rgba(30,64,52,.14);
+    }
+    .media-arrow {
+      width: 28px; height: 28px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--green-50);
+      border: 1px solid rgba(45,95,77,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s var(--ease), transform .2s var(--ease-spring);
+    }
+    .media-arrow svg { width: 13px; height: 13px; stroke: var(--green-700); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: stroke .2s; }
+    .media-card:hover .media-arrow { background: var(--green-800); transform: translate(2px,-2px); }
+    .media-card:hover .media-arrow--in { transform: translateX(3px); }
+    .media-card:hover .media-arrow svg { stroke: #fff; }
 
     .media-tag {
       font-size: .72rem;
@@ -341,10 +367,9 @@ author_profile: false
       border-radius: var(--radius-pill);
       display: inline-flex;
       width: fit-content;
-      background: rgba(45,95,77,.07);
+      background: #e3efe8;
       color: var(--green-800);
-      border: 1px solid rgba(45,95,77,.14);
-      margin-top: .6rem;
+      border: 1px solid #bfd6ca;
     }
 
     @media (max-width: 900px) {
@@ -369,16 +394,17 @@ author_profile: false
     /* Phones: each card is one compact row, thumbnail left and text right */
     @media (max-width: 600px) {
       .media-grid { gap: .7rem; margin-bottom: 1.5rem; }
-      .media-card, .archive a.media-card { flex-direction: row; align-items: stretch; border-radius: 16px; text-decoration: none; }
+      .media-card { flex-direction: row; align-items: stretch; border-radius: 16px; }
       .media-card:hover { transform: none; }
       .media-card .card-img-wrap { flex: 0 0 104px; width: 104px; height: auto; min-height: 104px; }
       .media-card .card-img { position: absolute; inset: 0; }
-      .card-img-fallback-label { display: none; }
       .card-img-fallback-initial { width: 44px; height: 44px; font-size: 1rem; }
       .media-card .media-card-inner { padding: .8rem .95rem .85rem; gap: .32rem; min-width: 0; justify-content: center; }
       .media-outlet { font-size: .62rem; letter-spacing: .12em; }
       .media-card .media-title { margin: 0; flex: 0 1 auto; font-size: .98rem; line-height: 1.35; overflow-wrap: anywhere; }
-      .media-card .media-tag { margin-top: .3rem; font-size: .62rem; padding: .1rem .55rem; }
+      .media-foot { margin-top: .3rem; padding-top: 0; border-top: 0; }
+      .media-arrow { display: none; }
+      .media-card .media-tag { font-size: .62rem; padding: .1rem .55rem; }
     }
   </style>
 </head>
@@ -414,106 +440,106 @@ author_profile: false
         <div class="media-card-inner">
           <div class="media-outlet">BBC World Service</div>
           <h3 class="media-title">Newshour: The Story of the Missing, an AI-assisted finding and technology built with searching families</h3>
-          <span class="media-tag" data-key="radio">Radio interview</span>
+          <div class="media-foot"><span class="media-tag" data-key="radio">Radio interview</span><span class="media-arrow media-arrow--in" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.museocasadelamemoria.gov.co/noticias/encontrar-a-las-personas-que-nos-hacen-falta-mision-de-alianza-entre-medellin-reino-unido-y-mexico/" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.museocasadelamemoria.gov.co/noticias/encontrar-a-las-personas-que-nos-hacen-falta-mision-de-alianza-entre-medellin-reino-unido-y-mexico/">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">MM</div><span class="card-img-fallback-label">Museo Medellín</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">MM</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Museo Medellín</div>
           <h3 class="media-title">Encontrar a las personas que nos hacen falta: misión de alianza entre Medellín, Reino Unido y México</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.theguardian.com/global-development/2025/nov/19/dead-pigs-grieving-mothers-missing-people-mexico-mexican-cartel-victims" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.theguardian.com/global-development/2025/nov/19/dead-pigs-grieving-mothers-missing-people-mexico-mexican-cartel-victims">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">GU</div><span class="card-img-fallback-label">The Guardian</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">GU</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">The Guardian</div>
           <h3 class="media-title">How dead pigs are helping in the search for missing victims of Mexico's drug wars</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.bbc.com/mundo/articles/c4gv9r1120mo" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.bbc.com/mundo/articles/c4gv9r1120mo">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">BB</div><span class="card-img-fallback-label">BBC Mundo</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">BB</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">BBC Mundo</div>
           <h3 class="media-title">Los cerdos y los insectos que están ayudando a encontrar a los desaparecidos en México</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://apnews.com/article/mexico-cartels-disappeared-technology-pigs-9e0fec063c7365c9b1dc4d2262313f86" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://apnews.com/article/mexico-cartels-disappeared-technology-pigs-9e0fec063c7365c9b1dc4d2262313f86">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">AP</div><span class="card-img-fallback-label">Associated Press</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">AP</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Associated Press</div>
           <h3 class="media-title">Why are scientists dressing pigs in clothes and burying them in Mexico?</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">AP</div><span class="card-img-fallback-label">Associated Press</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">AP</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Associated Press</div>
           <h3 class="media-title">Ciencia, tecnología y cerdos. México experimenta nuevas formas de buscar a los desaparecidos</h3>
-          <span class="media-tag" data-key="article">Artículo</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Artículo</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.independent.co.uk/news/world/americas/mexico-pigs-tools-drug-cartel-b2797915.html" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.independent.co.uk/news/world/americas/mexico-pigs-tools-drug-cartel-b2797915.html">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">IN</div><span class="card-img-fallback-label">The Independent</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">IN</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">The Independent</div>
           <h3 class="media-title">How pigs could help find missing Mexican drug cartel victims</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.vice.com/en/article/mexico-is-using-pigs-drones-and-lasers-to-find-drug-cartel-victims/" target="_blank" rel="noopener">
-        <div class="card-img-wrap" data-url="https://www.vice.com/en/article/mexico-is-using-pigs-drones-and-lasers-to-find-drug-cartel-victims/">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">VC</div><span class="card-img-fallback-label">VICE</span></div>
+        <div class="card-img-wrap card-img-wrap--logo" data-url="https://www.vice.com/en/article/mexico-is-using-pigs-drones-and-lasers-to-find-drug-cartel-victims/">
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">VC</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">VICE</div>
           <h3 class="media-title">Mexico Is Using Pigs, Drones, and Lasers to Find Drug Cartel Victims</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.latimes.com/science/story/2025-07-29/why-are-scientists-dressing-pigs-in-clothes-and-burying-them-in-mexico" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.latimes.com/science/story/2025-07-29/why-are-scientists-dressing-pigs-in-clothes-and-burying-them-in-mexico">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">LA</div><span class="card-img-fallback-label">Los Angeles Times</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">LA</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Los Angeles Times</div>
           <h3 class="media-title">Why are scientists dressing pigs in clothes and burying them in Mexico?</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.nbcnews.com/news/amp/rcna221791" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.nbcnews.com/news/amp/rcna221791">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">NB</div><span class="card-img-fallback-label">NBC News</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">NB</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">NBC News</div>
           <h3 class="media-title">Clothed pigs are buried in Mexico as scientists use them in search of missing</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
@@ -524,62 +550,62 @@ author_profile: false
         <div class="media-card-inner">
           <div class="media-outlet">Animal Político</div>
           <h3 class="media-title">Con tecnología y drones, investigadores y familias de desaparecidos encuentran fosas clandestinas en Jalisco</h3>
-          <span class="media-tag" data-key="article">Artículo</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Artículo</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.science.org/content/article/satellites-could-reveal-secret-burial-grounds-mexico-s-murder-victims" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.science.org/content/article/satellites-could-reveal-secret-burial-grounds-mexico-s-murder-victims">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">SC</div><span class="card-img-fallback-label">Science</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">SC</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Science</div>
           <h3 class="media-title">Satellites could reveal the secret burial grounds of Mexico's murder victims</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://es.wired.com/articulos/tecnologia-geoespacial-expone-el-horror-de-las-fosas-clandestinas-en-mexico" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://es.wired.com/articulos/tecnologia-geoespacial-expone-el-horror-de-las-fosas-clandestinas-en-mexico">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">WI</div><span class="card-img-fallback-label">WIRED</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">WI</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">WIRED</div>
           <h3 class="media-title">Cómo la tecnología geoespacial expone el horror de las fosas clandestinas en México</h3>
-          <span class="media-tag" data-key="article">Artículo</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Artículo</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://english.elpais.com/international/2025-03-28/mexicos-izaguirre-ranch-high-concentrations-of-ash-suggest-the-presence-of-clandestine-crematoriums.html" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://english.elpais.com/international/2025-03-28/mexicos-izaguirre-ranch-high-concentrations-of-ash-suggest-the-presence-of-clandestine-crematoriums.html">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">EP</div><span class="card-img-fallback-label">El País</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">EP</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">El País</div>
           <h3 class="media-title">Mexico's Izaguirre ranch: high concentrations of ash suggest clandestine crematoriums</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://elpais.com/mexico/2025-03-28/altas-concentraciones-de-ceniza-y-humo-de-gasolina-los-indicios-que-apuntan-a-que-en-el-rancho-de-teuchitlan-hubo-crematorios-clandestinos.html" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://elpais.com/mexico/2025-03-28/altas-concentraciones-de-ceniza-y-humo-de-gasolina-los-indicios-que-apuntan-a-que-en-el-rancho-de-teuchitlan-hubo-crematorios-clandestinos.html">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">EP</div><span class="card-img-fallback-label">El País</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">EP</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">El País</div>
           <h3 class="media-title">Altas concentraciones de ceniza y humo: indicios de crematorios clandestinos en Teuchitlán</h3>
-          <span class="media-tag" data-key="article">Artículo</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Artículo</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.tvazteca.com/aztecanoticias/tecnologia-drones-desapariciones-mexico-fosas-clandestinas" target="_blank" rel="noopener">
-        <div class="card-img-wrap" data-url="https://www.tvazteca.com/aztecanoticias/tecnologia-drones-desapariciones-mexico-fosas-clandestinas">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">TV</div><span class="card-img-fallback-label">TV Azteca</span></div>
+        <div class="card-img-wrap card-img-wrap--logo" data-url="https://www.tvazteca.com/aztecanoticias/tecnologia-drones-desapariciones-mexico-fosas-clandestinas">
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">TV</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">TV Azteca</div>
           <h3 class="media-title">Tecnología contra las desapariciones en México</h3>
-          <span class="media-tag" data-key="tv">TV Segment</span>
+          <div class="media-foot"><span class="media-tag" data-key="tv">TV Segment</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
@@ -590,18 +616,18 @@ author_profile: false
         <div class="media-card-inner">
           <div class="media-outlet">Animal Político</div>
           <h3 class="media-title">Interpretar la naturaleza para encontrar a quienes nos faltan</h3>
-          <span class="media-tag" data-key="opinion">Opinion</span>
+          <div class="media-foot"><span class="media-tag" data-key="opinion">Opinion</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.reuters.com/world/americas/mexico-mothers-missing-turn-drones-look-unmarked-graves-2024-01-26/" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.reuters.com/world/americas/mexico-mothers-missing-turn-drones-look-unmarked-graves-2024-01-26/">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">RE</div><span class="card-img-fallback-label">Reuters</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">RE</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Reuters</div>
           <h3 class="media-title">In Mexico, mothers of the missing turn to drones to look for unmarked graves</h3>
-          <span class="media-tag" data-key="article">Article</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Article</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
@@ -612,18 +638,18 @@ author_profile: false
         <div class="media-card-inner">
           <div class="media-outlet">CGTN America</div>
           <h3 class="media-title">Jalisco mothers search for hidden graves with drones</h3>
-          <span class="media-tag" data-key="tv-social">TV / Social</span>
+          <div class="media-foot"><span class="media-tag" data-key="tv-social">TV / Social</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
       <a class="media-card" href="https://www.sinembargo.mx/18-12-2023/4440515" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.sinembargo.mx/18-12-2023/4440515">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">SE</div><span class="card-img-fallback-label">SinEmbargo</span></div>
+          <div class="card-img-fallback"><div class="card-img-fallback-initial">SE</div></div>
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">SinEmbargo</div>
           <h3 class="media-title">Tecnología para hallarlos</h3>
-          <span class="media-tag" data-key="article">Artículo</span>
+          <div class="media-foot"><span class="media-tag" data-key="article">Artículo</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
 
@@ -656,9 +682,9 @@ author_profile: false
   /* AP Spanish – verified */
   'https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e':
     'https://dims.apnews.com/dims4/default/84d15a6/2147483647/strip/true/crop/6000x4000+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F8a%2F79%2F48ede3475408ac83e81f43fba2df%2Fc4afa1567a524012b687f4a20f823071',
-  /* NBC News – verified s-nbcnews.com CDN */
+  /* NBC News – the old media4 address is a 404 */
   'https://www.nbcnews.com/news/amp/rcna221791':
-    'https://media4.s-nbcnews.com/j/newscms/2025_31/8b3c7f/250729-mexico-pigs-ac-1148a.jpg',
+    'https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1000w,f_auto,q_auto:best/rockcms/2025-07/250729-Zapopan-ch-1409-5f806d.jpg',
   /* BBC Mundo – verified ichef.bbci.co.uk CDN */
   'https://www.bbc.com/mundo/articles/c4gv9r1120mo':
     'https://ichef.bbci.co.uk/ace/ws/960/cpsprodpb/b0cc/live/6dd78840-9ebb-11f0-85b6-27ff7e482819.jpg',
@@ -675,7 +701,7 @@ author_profile: false
     'https://www.museocasadelamemoria.gov.co/wp-content/uploads/2026/02/5.jpeg',
   /* The Independent – verified static.independent.co.uk */
   'https://www.independent.co.uk/news/world/americas/mexico-pigs-tools-drug-cartel-b2797915.html':
-    'https://static.independent.co.uk/2025/07/29/05/Mexico_Disappeared_Science_73653.jpg',
+    'https://static.independent.co.uk/2025/07/29/05/Mexico_Disappeared_Science_73653.jpg?width=1000&quality=75&auto=webp',
   /* The Guardian */
   'https://www.theguardian.com/global-development/2025/nov/19/dead-pigs-grieving-mothers-missing-people-mexico-mexican-cartel-victims':
     'https://i.guim.co.uk/img/media/a4f0273b6434132a9a64254814c782cf7ad4cc09/836_132_5157_3438/master/5157.jpg?width=1900&dpr=1&s=none&crop=none',
@@ -714,7 +740,8 @@ author_profile: false
     /* ── load image for one card ── */
     function loadCard(wrap) {
       const url = wrap.dataset.url;
-      if (!url) return;
+      /* a card with its own picture keeps it: never stack a remote one on top */
+      if (!url || wrap.classList.contains('has-image')) return;
 
       const cached = imageCache[url];
       if (cached) {

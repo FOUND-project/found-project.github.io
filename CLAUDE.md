@@ -134,6 +134,25 @@ eyebrow is `inline-flex` with a `.5rem` gap, which would split `FOUND { Team }`
 apart — `.found-header-eyebrow.fx` zeroes the gap and gives the dot a margin.
 Kept deliberately off The Role of Buscadoras, which stays free of code styling.
 
+## News and Media: the look (Dec 2026)
+
+The owner found "both the cards and the backgrounds are white". Both pages now sit on
+**one solid sage canvas** (`#cfdfd6`, set once in `_includes/head/custom.html` on `html`
+and `body`, with a slightly deeper footer) and the cards stay white. Keep it solid: a
+gradient fades to near-white down a long phone page. Team and Publications still have
+their own backgrounds.
+
+- Card border and shadow come from `--card-line` / `--card-shadow` there; do not go back
+  to a faint grey border. No permanent gold top line (nearly every News card was
+  `featured`, so it said nothing); a gold line under the picture draws in on hover.
+- News badges use FOUND greens and gold only, no blue, purple or red.
+- Media cards: outlet, title, then a foot with the type and an arrow (up-right leaves the
+  site, chevron stays on it). No underlines: the theme adds them to every `.archive a`.
+- Media photos are loaded from the outlets' own servers (`imageCache`). When one fails the
+  card keeps a dark green tile with the outlet's initials, so **check both states**. A card
+  with its own local picture (`has-image`) is never given a remote one as well. An outlet's
+  small logo in place of a photo gets `card-img-wrap--logo`.
+
 ## Navigation
 
 `_includes/masthead.html` carries the FOUND mark (`images/logo_FOUND_mark.png`)
