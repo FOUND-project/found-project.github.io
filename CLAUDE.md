@@ -511,6 +511,14 @@ the site green (an overlap hid vol. 2's title), and its pop-up ends with a
 with Miguel Moctezuma): a tall phone photo of her page in the book, kept narrow by
 `figure.fig-tall` (max 360px, centred); her own words on it stay untranslated. The owner wants news cards short.
 
+### Slides on News
+
+When the owner sends a finished set of social slides (4:5, 1080x1350), a News card can carry
+`slides: [paths]` plus `slideAlts: [...]` in both `en` and `es`: the pop-up opens on a swipeable row
+with arrows (`setupSlides()`). On phones the arrows sit in the dark strip above the slide so they
+never cover the words. `image` stays a clean 1200x630 photo for the grid and the link preview. The
+first one is `jorge-bear-2026` (Dec 2026), placed just before the books card at the owner's request.
+
 ### Instagram posts on News
 
 A News card can carry `instagram: '<post id>'` (the code in `instagram.com/p/<id>/`):
