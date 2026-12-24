@@ -87,6 +87,11 @@ Partner cards show **only the logo and the name**: the owner removed every descr
 bar), so never recolour one with a CSS filter. The owner sets the order. `--hm` is an
 optional phone height for logos with fine lettering (the collectives).
 
+**Search Collectives is the only partner card that opens on click** (owner, Dec
+2026), at every screen size: it carries `touch-zoomable` plus `data-zoom-always`.
+Never add `touch-zoomable` to a logo card; logo cards have no hover movement either,
+because movement reads as "this opens".
+
 Partner logos: trim the margins off a new raster logo into
 `images/logos/partners/`, and give the `<img>` a `--h` box height, about
 `sqrt(7000 / (width/height))` clamped to 30-68px, so wide and square marks weigh
