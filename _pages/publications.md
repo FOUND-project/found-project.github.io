@@ -748,7 +748,7 @@ author_profile: false
     <section class="pub-section bk-scope" id="books">
       <div class="pub-section-header">
         <h2 class="pub-title" id="title-book">The Books</h2>
-        <p class="pub-lede" data-en="Interpreting Nature to Locate Those We Are Missing: three volumes, free to read and download chapter by chapter." data-es="Interpretar la naturaleza para encontrar a quienes nos faltan: tres volúmenes de lectura y descarga gratuitas, capítulo por capítulo.">Interpreting Nature to Locate Those We Are Missing: three volumes, free to read and download chapter by chapter.</p>
+        <p class="pub-lede" data-en="Interpreting Nature to Locate Those We Are Missing: three volumes, free to read and download." data-es="Interpretar la naturaleza para encontrar a quienes nos faltan: tres volúmenes de lectura y descarga gratuitas.">Interpreting Nature to Locate Those We Are Missing: three volumes, free to read and download.</p>
       </div>
 
       <!-- HIGHLIGHTS: Fondebrider's prologue and the introduction to volume 2 -->
