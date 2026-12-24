@@ -51,21 +51,9 @@ author_profile: false
       margin: 0 auto 4rem;
       padding: 0 var(--shell-pad);
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
-      background: linear-gradient(135deg, var(--gray-50) 0%, var(--off-white) 100%);
       min-height: 100vh;
       position: relative;
       overflow-x: hidden;
-    }
-
-    .pub-shell::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(circle at 10% 20%, rgba(var(--primary-green-rgb), 0.04) 0%, transparent 50%),
-        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.03) 0%, transparent 50%);
-      pointer-events: none;
-      z-index: -1;
     }
 
     /* LANGUAGE TOGGLE */
@@ -175,8 +163,8 @@ author_profile: false
       background: var(--white);
       border-radius: 20px;
       padding: 1.75rem;
-      border: 1px solid var(--gray-200);
-      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--card-line);
+      box-shadow: var(--card-shadow);
       transition: all var(--transition-base);
       position: relative;
       overflow: hidden;
@@ -635,14 +623,12 @@ author_profile: false
     /* section heads: title, one-line lede; a hairline between sections */
     .pub-section{margin-bottom:0;padding-top:2.25rem}
     .pub-section:first-of-type{padding-top:.75rem}
-    .pub-section + .pub-section{margin-top:3.5rem;padding-top:3rem;border-top:1px solid var(--gray-200)}
+    .pub-section + .pub-section{margin-top:3.5rem;padding-top:3rem;border-top:1px solid rgba(30,64,52,.22)}
     .pub-section-header{display:block;margin-bottom:1.75rem}
     .pub-section h2.pub-title{margin:0;padding-bottom:.7rem}
-    .pub-section p.pub-lede{margin:.9rem 0 0;max-width:none;font-size:1rem;line-height:1.55;color:#55635c}
-    /* the volumes: one light sage band, the counterpart of the dark Highlights band */
-    .bk-shelf{position:relative;padding:1.6rem 1.6rem 1.75rem;border-radius:24px;border:1px solid rgba(var(--primary-green-rgb),.10);
-      background:radial-gradient(circle at 100% 0%,rgba(212,175,55,.10) 0%,transparent 38%),
-        linear-gradient(180deg,#e6efe7 0%,#dde9df 100%)}
+    .pub-section p.pub-lede{margin:.9rem 0 0;max-width:none;font-size:1rem;line-height:1.55;color:#3a4d44}
+    /* the volumes: one band a step deeper than the sage page, the counterpart of the dark Highlights band */
+    .bk-shelf{position:relative;padding:1.6rem 1.6rem 1.75rem;border-radius:24px;border:1px solid rgba(var(--primary-green-rgb),.16);background:#b4cbbe}
     #books h3.bk-shelf-title{margin:0 0 1.1rem;padding:0;border:0;color:var(--primary-green);font-size:.78rem;font-weight:800;
       letter-spacing:.16em;text-transform:uppercase;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     .bk-shelf .bk-vol + .bk-vol{margin-top:1.75rem}
