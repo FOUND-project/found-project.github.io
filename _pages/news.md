@@ -142,6 +142,17 @@ author_profile: false
     .modal-hero.full-image .modal-hero-img { max-height: 80vh; width: auto; max-width: 100%; object-fit: contain; margin: 0 auto; }
     .modal-hero.full-image::after { display: none; }
 .modal-hero.player .modal-player { display: block; margin: 0 auto; width: min(100%, 62vh); aspect-ratio: 1 / 1; background: #000; }
+    .modal-hero.slides { background: #0b1c16; }
+    .modal-hero.slides::after { display: none; }
+    .modal-slides { display: flex; margin: 0 auto; width: min(100%, 64vh, 620px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+    .modal-slides::-webkit-scrollbar { display: none; }
+    .modal-slides img { flex: 0 0 100%; width: 100%; aspect-ratio: 4 / 5; display: block; scroll-snap-align: start; scroll-snap-stop: always; }
+    .slide-btn { position: absolute; top: 50%; z-index: 3; width: 42px; height: 42px; margin-top: -21px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.94); color: var(--green-900); box-shadow: 0 4px 16px rgba(15,23,42,.28); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity .2s; }
+    .slide-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .slide-btn.prev { left: 1rem; }
+    .slide-btn.next { right: 1rem; }
+    .slide-btn:disabled { opacity: 0; pointer-events: none; }
+    @media (max-width: 700px) { .modal-hero.slides { padding-top: 58px; } .slide-btn { top: 10px; width: 38px; height: 38px; margin-top: 0; } .slide-btn.prev { left: 1rem; } .slide-btn.next { right: auto; left: calc(1rem + 48px); } .slide-btn:disabled { opacity: .35; } }
     .modal-hero-gradient { min-height: 160px; background: var(--hero-bg, linear-gradient(135deg, #1e4034 0%, #2d5f4d 60%, #4a8c73 100%)); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
     .modal-hero-gradient::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 15% -10%, rgba(212,175,55,.22) 0%, transparent 60%), radial-gradient(ellipse 60% 80% at 90% 110%, rgba(255,255,255,.07) 0%, transparent 60%); }
     .modal-hero-wm { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: .65rem; }
@@ -320,6 +331,27 @@ author_profile: false
     badge: 'Medios',
     title: 'FOUND en BBC Newshour | BBC World Service',
     body: '<p>La hermana buscadora <strong>Indira Navarro</strong> y el codirector de FOUND, <strong>Miguel Moctezuma</strong>, hablaron con el <strong>BBC World Service</strong> sobre <a href="#story-of-the-missing-bath-2026"><em>The Story of the Missing</em></a>, la nueva exposición permanente de la <strong>Universidad de Bath</strong>. La exposición muestra objetos que pertenecieron a personas desaparecidas en México, donados por sus familias.</p><p>También hablaron del hallazgo reciente de FOUND con inteligencia artificial y de cómo FOUND construye tecnología junto con las familias buscadoras para apoyar la búsqueda de personas desaparecidas en México.</p>'
+  }
+},
+{
+  id: 'jorge-bear-2026',
+  date: '2026-12-24',
+  image: '/images/jorge_bear_2026_card.jpg',
+  slides: ['/images/jorge_bear_2026/slide-1.jpg', '/images/jorge_bear_2026/slide-2.jpg', '/images/jorge_bear_2026/slide-3.jpg'],
+  logoBanner: false,
+  featured: true,
+  category: 'partnership',
+  en: {
+    badge: 'Memory',
+    title: '“The hug we need to give our sons and daughters”: the bear made from Jorge’s shirt',
+    slideAlts: ['Mtra. Guillermina Camacho embraces the gingham bear made from the shirt of her son Jorge. Text in Spanish: The hug we need to give our sons and daughters, the one their absence will not let us give.', 'The bear beside a photograph of Jorge wearing the same shirt, and a close-up of the bear. Text in Spanish: Jorge would be an oncologist. He disappeared on his 17th birthday.', 'The words of Mtra. Guille in Spanish, and the bear’s journey: Zacatecas; Oxford, August 2026; Bath, December 2026. Jorge, we are still searching for you. Until we find you!'],
+    body: '<p><strong>Mtra. Guillermina Camacho</strong>, of the collective <strong>Siguiendo tu Rastro con Amor</strong> in Zacatecas and a member of FOUND’s Advisory Board, donated this bear, made from the shirt of her son, <strong>Jorge Alberto Salinas Camacho</strong>.</p><p>Jorge disappeared in Zacatecas on 24 March 2017, the day he turned 17. He was still at school and loved world literature. He would be an oncologist. Almost ten years on, his mother is still searching for him.</p><blockquote><p>“The bears, made from clothing of our disappeared treasures, are the embrace we need to give our sons and daughters when we miss them, the one their absence will not let us give. It is a hug of love across the distance.”</p></blockquote><p>In August the bear was part of the <a href="#tree-of-hope-oxford-2026">Tree of Hope</a> at the University of Oxford. It is now in <a href="#story-of-the-missing-bath-2026"><em>The Story of the Missing</em></a>, a permanent exhibition at the University of Bath.</p><p><strong>Jorge, we are still searching for you. Until we find you!</strong></p>'
+  },
+  es: {
+    badge: 'Memoria',
+    title: '“El abrazo que necesitamos darles a nuestros hijos e hijas”: el osito hecho con la camisa de Jorge',
+    slideAlts: ['La Mtra. Guillermina Camacho abraza el osito de cuadros hecho con la camisa de su hijo Jorge. Texto: El abrazo que necesitamos darles a nuestros hijos e hijas. El que su ausencia no nos deja darles.', 'El osito junto a una foto de Jorge con la misma camisa, y el osito de cerca. Texto: Jorge sería oncólogo. Desapareció en Zacatecas el 24 de marzo de 2017, el día en que cumplía 17 años.', 'Palabras de la Mtra. Guille y el recorrido del osito: Zacatecas; Oxford, agosto de 2026; Bath, diciembre de 2026. Jorge, te seguimos buscando. ¡Hasta encontrarte!'],
+    body: '<p>La <strong>Mtra. Guillermina Camacho</strong>, del colectivo <strong>Siguiendo tu Rastro con Amor</strong>, en Zacatecas, e integrante del Consejo Asesor de FOUND, donó este osito, hecho con la camisa de su hijo, <strong>Jorge Alberto Salinas Camacho</strong>.</p><p>Jorge desapareció en Zacatecas el 24 de marzo de 2017, el día en que cumplía 17 años. Estudiaba la preparatoria y amaba la literatura universal. Sería oncólogo. Casi diez años después, su mamá lo sigue buscando.</p><blockquote><p>“Los osos, hechos con la ropa de nuestros tesoros desaparecidos, son el abrazo que necesitamos darles a nuestros hijos e hijas cuando los extrañamos, el que su ausencia no nos deja darles. Es un abrazo de amor a la distancia.”</p></blockquote><p>En agosto, el osito estuvo en el <a href="#tree-of-hope-oxford-2026">Árbol de la Esperanza</a>, en la Universidad de Oxford. Hoy está en <a href="#story-of-the-missing-bath-2026"><em>The Story of the Missing</em></a>, exposición permanente de la Universidad de Bath.</p><p><strong>Jorge, te seguimos buscando. ¡Hasta encontrarte!</strong></p>'
   }
 },
 {
@@ -648,8 +680,8 @@ author_profile: false
         }
       ];
       var UI = {
-        en: { pill: 'News · Impact · Media', title: 'FOUND — News &amp; Updates', readMore: 'Read more', share: 'Share' },
-        es: { pill: 'Noticias · Impacto · Medios', title: 'FOUND — Noticias y Actualizaciones', readMore: 'Leer más', share: 'Compartir' }
+        en: { pill: 'News · Impact · Media', title: 'FOUND — News &amp; Updates', readMore: 'Read more', share: 'Share', slides: 'Slides', prev: 'Previous slide', next: 'Next slide' },
+        es: { pill: 'Noticias · Impacto · Medios', title: 'FOUND — Noticias y Actualizaciones', readMore: 'Leer más', share: 'Compartir', slides: 'Láminas', prev: 'Lámina anterior', next: 'Lámina siguiente' }
       };
       var lang = 'en';
       var activeCardId = null;
@@ -694,6 +726,19 @@ author_profile: false
       }
       var overlay = document.getElementById('modal-overlay');
       var panel = document.getElementById('modal-panel');
+      /* A card with "slides" (4:5 images) opens on a swipeable row with arrows */
+      function setupSlides(hero) {
+        var row = hero.querySelector('.modal-slides'), prev = hero.querySelector('.prev'), next = hero.querySelector('.next');
+        var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function at() { return row.clientWidth ? Math.round(row.scrollLeft / row.clientWidth) : 0; }
+        function sync() { prev.disabled = at() === 0; next.disabled = at() >= row.children.length - 1; }
+        function go(step) { row.scrollTo({ left: (at() + step) * row.clientWidth, behavior: calm ? 'auto' : 'smooth' }); }
+        prev.addEventListener('click', function() { go(-1); });
+        next.addEventListener('click', function() { go(1); });
+        row.addEventListener('scroll', sync, { passive: true });
+        row.scrollLeft = 0;
+        sync();
+      }
       function openModal(id) {
         var card = cardById(id);
         if (!card) return;
@@ -704,6 +749,10 @@ author_profile: false
         if (card.image && card.logoBanner) {
           hero.className = 'modal-hero logo-contain ' + bannerClass(card.category);
           hero.innerHTML = '<img class="modal-hero-img" src="' + card.image + '" alt="' + t.title.replace(/<[^>]*>/g,'') + '">';
+        } else if (card.slides) {
+          hero.className = 'modal-hero slides';
+          hero.innerHTML = '<div class="modal-slides" tabindex="0" role="group" aria-label="' + ui.slides + '">' + card.slides.map(function(src, i) { return '<img src="' + src + '" width="1080" height="1350" alt="' + t.slideAlts[i] + '">'; }).join('') + '</div><button type="button" class="slide-btn prev" aria-label="' + ui.prev + '"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button><button type="button" class="slide-btn next" aria-label="' + ui.next + '"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>';
+          setupSlides(hero);
         } else if (card.player) {
           hero.className = 'modal-hero full-image player';
           hero.innerHTML = '<video class="modal-player" controls preload="none" playsinline poster="' + (card.playerPoster || card.image) + '" aria-label="' + t.title.replace(/<[^>]*>/g,'') + '"><source src="' + card.player + '" type="video/mp4"></video>';
