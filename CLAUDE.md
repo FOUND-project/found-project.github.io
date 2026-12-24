@@ -134,19 +134,15 @@ eyebrow is `inline-flex` with a `.5rem` gap, which would split `FOUND { Team }`
 apart — `.found-header-eyebrow.fx` zeroes the gap and gives the dot a margin.
 Kept deliberately off The Role of Buscadoras, which stays free of code styling.
 
-## Section pages: the look (Dec 2026)
+## News and Media: the look (Dec 2026)
 
-The owner found "both the cards and the backgrounds are white" on News and Media, then
-asked for the same on Publications and Team. All four, and the Team bio pages, now sit on
-**one solid sage canvas** (`#cfdfd6`, set once in `_includes/head/custom.html` on `html`
-and `body`, with a slightly deeper footer) and the cards stay white. Keep it solid: a
-gradient fades to near-white down a long phone page. A new section page joins by adding
-its wrapper class to those `:has()` lists. On Publications "The volumes" band is one step
-deeper (`#b4cbbe`) so it still reads as a panel.
+**News, Media, Publications and Team have white backgrounds. Do not tint them.** The
+owner first found "both the cards and the backgrounds are white", saw a sage background
+on all four pages live, and went back to white.
 
-- Card border and shadow come from `--card-line` / `--card-shadow` there; do not go back
-  to a faint grey border. No permanent gold top line (nearly every News card was
-  `featured`, so it said nothing); a gold line under the picture draws in on hover.
+- News and Media cards stand out through `--card-line` / `--card-shadow` (in
+  `_includes/head/custom.html`) and a small gold tick where the picture meets the text,
+  which runs the full width on hover. Keep that shadow; the old faint grey one vanished.
 - News badges use FOUND greens and gold only, no blue, purple or red.
 - Media cards: outlet, title, then a foot with the type and an arrow (up-right leaves the
   site, chevron stays on it). No underlines: the theme adds them to every `.archive a`.

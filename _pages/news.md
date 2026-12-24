@@ -95,10 +95,10 @@ author_profile: false
     .news-card:nth-child(6) { animation-delay: calc(6 * var(--stagger)); }
     @keyframes cardIn { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
     .news-card:hover { transform: translateY(-5px); box-shadow: var(--card-shadow-hover); border-color: rgba(30,64,52,.34); }
-    /* a gold line under the picture draws itself in on hover and keyboard focus */
+    /* a small gold tick under the picture; it runs the full width on hover and keyboard focus */
     .news-card .card-body { position: relative; }
-    .news-card .card-body::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
-    .news-card:hover .card-body::before, .news-card:focus-visible .card-body::before { transform: scaleX(1); }
+    .news-card .card-body::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: var(--tick); background: var(--gold); transition: width .35s var(--ease); }
+    .news-card:hover .card-body::before, .news-card:focus-visible .card-body::before { width: 100%; }
     .card-banner { width: 100%; height: 176px; position: relative; overflow: hidden; flex-shrink: 0; }
     .card-banner img, .card-banner video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .55s var(--ease); }
     .news-card:hover .card-banner img, .news-card:hover .card-banner video { transform: scale(1.05); }

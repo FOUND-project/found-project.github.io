@@ -231,10 +231,10 @@ author_profile: false
     }
     /* the theme underlines every link in .archive, hover included */
     .archive a.media-card, .archive a.media-card:hover, .archive a.media-card:focus { text-decoration: none; }
-    /* a gold line under the picture draws itself in on hover and keyboard focus */
+    /* a small gold tick under the picture; it runs the full width on hover and keyboard focus */
     .media-card-inner { position: relative; }
-    .media-card-inner::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
-    .media-card:hover .media-card-inner::before, .media-card:focus-visible .media-card-inner::before { transform: scaleX(1); }
+    .media-card-inner::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: var(--tick); background: var(--gold); transition: width .35s var(--ease); }
+    .media-card:hover .media-card-inner::before, .media-card:focus-visible .media-card-inner::before { width: 100%; }
     .media-card:hover .card-img { transform: scale(1.05); }
 
     /* ── image area ── */
@@ -402,6 +402,8 @@ author_profile: false
       .media-card .media-card-inner { padding: .8rem .95rem .85rem; gap: .32rem; min-width: 0; justify-content: center; }
       .media-outlet { font-size: .62rem; letter-spacing: .12em; }
       .media-card .media-title { margin: 0; flex: 0 1 auto; font-size: .98rem; line-height: 1.35; overflow-wrap: anywhere; }
+      /* picture on the left here, so the tick runs down its edge */
+      .media-card .media-card-inner::before { width: 3px; height: var(--tick); }
       .media-foot { margin-top: .3rem; padding-top: 0; border-top: 0; }
       .media-arrow { display: none; }
       .media-card .media-tag { font-size: .62rem; padding: .1rem .55rem; }
