@@ -36,6 +36,8 @@ comes up twice: the owner asked for the tools to grow as we work.
 - The theme's sample content (fake CV, papers, talks, posts, generators) was removed in
   Dec 2026, along with MathJax and polyfill, which no page used. Do not bring them back.
   `tools/` and `generate-card-pages.py` are kept out of the published site by `exclude:`.
+- The 77 images no page used were erased in Dec 2026 at the owner's request; they are in the
+  history before that merge if one is needed again.
 - Before calling an image unused, search for its name **without** the extension: News
   loads videos that way (`video: '/images/jalisco_finding_2026'`).
 
@@ -105,6 +107,10 @@ Partner cards show **only the logo and the name**: the owner removed every descr
 (Dec 2026). Logos keep their real colours (Frontier Tech Hub's symbol, LABCO's green
 bar), so never recolour one with a CSS filter. The owner sets the order. `--hm` is an
 optional phone height for logos with fine lettering (the collectives).
+
+Order set by the owner: Search Collectives, then the collectives (Guerreros Buscadores,
+Siguiendo tu Rastro, Manos Buscadoras, Corazones Robados), then institutions; UNAM sits
+right before UNAM Geophysics.
 
 **Search Collectives is the only partner card that opens on click** (owner, Dec
 2026), at every screen size: it carries `touch-zoomable` plus `data-zoom-always`.
