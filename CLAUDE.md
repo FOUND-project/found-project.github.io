@@ -20,6 +20,25 @@ review first.
 
 `master` is the live site: merging deploys it.
 
+## Tools and safety (Dec 2026)
+
+`tools/found.py` edits photos and videos and checks files before they are published; the
+`found-media` skill (`.claude/skills/found-media/SKILL.md`) says which command to use and
+the rules for faces and locations. Prefer it to one-off scripts, and extend it when a job
+comes up twice: the owner asked for the tools to grow as we work.
+
+- **Every new photo, video or PDF goes through `python3 tools/found.py privacy <file>`
+  before it is committed.** This repository is public, history included.
+- **Before merging, run `python3 tools/found.py check`** (needs `tools/setup.sh --site`).
+  It builds the site, runs `node --check` on every inline script, finds missing local
+  files and refresh tags on share pages, and scans for hidden locations.
+- This file is public too. Never write private or security-sensitive details here.
+- The theme's sample content (fake CV, papers, talks, posts, generators) was removed in
+  Dec 2026, along with MathJax and polyfill, which no page used. Do not bring them back.
+  `tools/` and `generate-card-pages.py` are kept out of the published site by `exclude:`.
+- Before calling an image unused, search for its name **without** the extension: News
+  loads videos that way (`video: '/images/jalisco_finding_2026'`).
+
 ## Layout
 
 - **Homepage is `_pages/about.md`** (`permalink: /`), not an `index.*`. It is

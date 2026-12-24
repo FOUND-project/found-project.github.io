@@ -155,7 +155,6 @@ exclude:
   - images/360.gif
   - images/ClandestineSpace.gif
   - "images/GIF rancho.gif"
-  - "_pages/GIF rancho.gif"
   - "images/tree of hope.gif"
   - "images/flowers graves.gif"
   - images/NDAI5.gif
@@ -164,6 +163,8 @@ exclude:
   - "*.sublime-workspace"
   - .asset-cache
   - CLAUDE.md
+  - tools
+  - generate-card-pages.py
   - .bundle
   - .jekyll-assets-cache
   - .sass-cache
