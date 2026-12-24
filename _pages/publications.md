@@ -638,7 +638,7 @@ author_profile: false
     .pub-section + .pub-section{margin-top:3.5rem;padding-top:3rem;border-top:1px solid var(--gray-200)}
     .pub-section-header{display:block;margin-bottom:1.75rem}
     .pub-section h2.pub-title{margin:0;padding-bottom:.7rem}
-    .pub-section p.pub-lede{margin:.9rem 0 0;max-width:68ch;font-size:1rem;line-height:1.55;color:#55635c}
+    .pub-section p.pub-lede{margin:.9rem 0 0;max-width:none;font-size:1rem;line-height:1.55;color:#55635c}
     /* the volumes: one light sage band, the counterpart of the dark Highlights band */
     .bk-shelf{position:relative;padding:1.6rem 1.6rem 1.75rem;border-radius:24px;border:1px solid rgba(var(--primary-green-rgb),.10);
       background:radial-gradient(circle at 100% 0%,rgba(212,175,55,.10) 0%,transparent 38%),
