@@ -68,6 +68,12 @@ clipped by the rail, so check both languages from 861px to 1920px. On desktop th
 cards interleave above and below the rail and it opens at the newest end; on phones
 it is a year accordion (no year chips).
 
+The dots are joined by **circuit traces** taken from the logo, at the owner's idea:
+`tlWire()` draws one SVG from the real dot positions on render and resize (gold main
+trace with 45 degree steps, small green side traces, dashed for upcoming). Dots sit
+14px above or below the centre line, so change the CSS and `off` together. The year
+pills carry the logo's leaf (`TL_LEAF`); phones get a short trace between pills.
+
 ### Design pass (Dec 2026, owner said the general design is Claude's too)
 
 One section heading (serif, same size, gold rule). FOUND in Action and Buscadoras
@@ -75,6 +81,11 @@ are full-width bands (`.content-section.bands`), alternating white and pale sage
 with Coproduction and Partnerships. Technologies sit in three labelled groups
 (`tech-group-1..3` in both dictionaries). Styles are the `Dec 2026 design pass`
 block at the end of the homepage `<style>`.
+
+Partner cards show **only the logo and the name**: the owner removed every description
+(Dec 2026). Logos keep their real colours (Frontier Tech Hub's symbol, LABCO's green
+bar), so never recolour one with a CSS filter. The owner sets the order. `--hm` is an
+optional phone height for logos with fine lettering (the collectives).
 
 Partner logos: trim the margins off a new raster logo into
 `images/logos/partners/`, and give the `<img>` a `--h` box height, about
@@ -432,18 +443,18 @@ linkedin.com/post-inspector. The homepage hero's
 with ids `featured-pub-eyebrow|title|meta|link` in both dictionaries, linking to
 the News card (`/news/#<id>`); an event's image goes inside that card as
 `<span class="featured-pub-img">` (an image, or a looping `<video>` inside
-`.featured-pub-vid`). The row holds **three** small highlighted cards, left
+`.featured-pub-vid`). The cards carry no dates (owner, Dec 2026), and the Spanish label is
+`{Destacadas}`. The row holds **three** small highlighted cards, left
 to right: the books, volumes 2 and 3 (ids `featured3-*`), BBC Newshour
 (`featured-pub-*`) and the Jalisco machine-learning finding (`featured2-*`). The
 owner wants all three visible at once on a laptop: check that they end inside a
 1280x640 viewport in Spanish, the longest. At 700px and under each card is a
 compact row with its image on the left.
 
-The Tree of Hope video lives in **The Role of Buscadoras**, as the first tile of
-the photo strip: `.buscadoras-belt-row` holds a still `figure.belt-still` (never
-cropped: `object-fit:contain`, `aspect-ratio:400/224`, height matched to the
-belt's 4:3 tiles) followed by the moving `data-belt` strip, whose left edge
-fades under it. On phones the video stacks full-width above the strip.
+The Tree of Hope video lives in **The Role of Buscadoras**, fixed beside the heading
+and text (`.buscadoras-intro`, text left, `figure.belt-still` right); the moving photo
+strip runs full width below it. The owner dislikes any blurred or faded edge on the
+strip. On phones the order is text, video, strip.
 
 The books card (`books-volumes-2-3-2026`, Dec 2026) announces volumes 2 and 3: its
 image `images/news_books_vol2_vol3_2026.jpg` sets both covers side by side on
