@@ -130,17 +130,12 @@ body{padding-left:0!important;padding-right:0!important;padding-top:70px!importa
    FOUND { Team } apart: zero the gap and give the dot its margin back */
 .found-header-eyebrow.fx{gap:0}
 .found-header-eyebrow.fx::before{margin-right:.5rem}
-/* ---- Section pages canvas: News, Media, Publications, Team, bios (owner, Dec 2026:
-   "both the cards and the backgrounds are white"). One solid sage behind white cards, on html as well as body: the
-   strip under the content is html showing through. Solid, not a gradient, so it
-   stays the same down a long phone page. */
-html:has(.news-shell,.media-shell,.pub-shell,.team-page),body:has(.news-shell,.media-shell,.pub-shell,.team-page){background:#cfdfd6}
-body:has(.news-shell,.media-shell,.pub-shell,.team-page) .page__footer{background:#c3d6cb;border-top:1px solid rgba(30,64,52,.18)}
-body:has(.news-shell,.media-shell,.pub-shell,.team-page) .page__footer footer{border-top:0}
-body:has(.news-shell,.media-shell,.pub-shell,.team-page) .page__footer-copyright,body:has(.news-shell,.media-shell,.pub-shell,.team-page) .page__footer-copyright *{color:#2b4a3d}
-body:has(.news-shell,.media-shell,.pub-shell,.team-page) .page__footer-copyright .fxb{color:#7a5d00}
-.news-shell,.media-shell,.pub-shell,.team-page{--card-line:rgba(30,64,52,.16);--card-shadow:0 1px 2px rgba(15,45,34,.10),0 8px 22px rgba(15,45,34,.12);--card-shadow-hover:0 2px 4px rgba(15,45,34,.12),0 20px 44px rgba(15,45,34,.24)}
-body .news-header,body .media-header,body .found-header{border-color:var(--card-line);box-shadow:var(--card-shadow)}
+/* ---- News and Media: plain white page (owner, Dec 2026, after trying a sage one).
+   The cards stand out through a green-tinted edge, a darker shadow and a small gold
+   tick (--tick) where the picture meets the text, not through a page colour. */
+html:has(.news-shell,.media-shell),body:has(.news-shell,.media-shell){background:#fff}
+.news-shell,.media-shell{--tick:38px;--card-line:rgba(30,64,52,.2);--card-shadow:0 1px 3px rgba(15,45,34,.16),0 10px 26px rgba(15,45,34,.17);--card-shadow-hover:0 2px 5px rgba(15,45,34,.18),0 22px 46px rgba(15,45,34,.28)}
+body .news-header,body .media-header{border-color:var(--card-line);box-shadow:var(--card-shadow)}
 /* ---- Phones: News, Media, Publications, Team and the bio pages --------
    These pages used to pin a 1200px viewport; they now have a real phone
    layout, and the header card becomes one compact row. The `body` prefix is
