@@ -28,7 +28,7 @@ author_profile: false
     margin: 0 auto;
     line-height: 1.6;
   }
-  .team-hero .team-intro { max-width: none; margin: 0; padding: 1.1rem 1.5rem; border-radius: 14px; background: rgba(9,24,19,.94); color: rgba(232,245,240,.85); line-height: 1.7; font-size: 1.02rem; text-align: left; }
+  .team-hero .team-intro { max-width: none; margin: 0; padding: 1.1rem 1.5rem; border-radius: 14px; background: #13211c; color: rgba(232,245,240,.85); line-height: 1.7; font-size: 1.02rem; text-align: left; }
   .team-intro .ti-label { color: #d4af37; font-weight: 700; letter-spacing: .04em; white-space: nowrap; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92rem; }
   .team-intro .ti-brace { color: rgba(74,140,115,.9); font-weight: 400; }
   .team-intro .ti-divider { color: rgba(74,140,115,.6); margin: 0 .6rem; }
@@ -36,16 +36,16 @@ author_profile: false
   .team-notice strong { flex: none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; color: #7a5f00; background: rgba(212,175,55,.16); border: 1px solid rgba(212,175,55,.5); border-radius: 999px; padding: .3rem .8rem; }
   .team-group { margin-bottom: 3.5rem; }
   .archive h2.team-group-title, .page__content h2.team-group-title { display: flex; align-items: center; gap: 1rem; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 1.9rem; letter-spacing: 0; text-transform: none; color: #1e4034; margin: 0 0 1.5rem; padding: 0; border: 0; opacity: 1; }
-  .team-group-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(212,175,55,.75), rgba(212,175,55,0)); }
+  .team-group-title::after { content: ''; flex: 1; height: 1px; background: rgba(30,64,52,.24); }
   .team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 1.25rem; }
   .team-group--lead .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .team-member { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .2rem; padding: 1.4rem 1.35rem 1.3rem; background: #fff; border: 1px solid rgba(45,95,77,.14); border-radius: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.06); overflow: hidden; line-height: 1.4; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .team-member { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .2rem; padding: 1.4rem 1.35rem 1.3rem; background: #fff; border: 1px solid var(--card-line); border-radius: 18px; box-shadow: var(--card-shadow); overflow: hidden; line-height: 1.4; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
   .team-member::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, #d4af37, rgba(212,175,55,.2)); }
-  .team-member:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(15,23,42,.12); border-color: rgba(212,175,55,.6); }
+  .team-member:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover); border-color: rgba(212,175,55,.6); }
   .team-avatar { flex: none; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: .85rem; background: linear-gradient(135deg, #123126, #2d5f4d); color: #f1d98a; font-family: 'DM Serif Display', Georgia, serif; font-size: 1.3rem; letter-spacing: .03em; box-shadow: 0 0 0 3px #fff, 0 0 0 4px rgba(212,175,55,.55); overflow: hidden; }
   .team-member .team-logo { position: absolute; top: 1.15rem; right: 1.1rem; height: 66px; width: auto; max-width: 42%; object-fit: contain; margin: 0; border-radius: 6px; }
   .team-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0; }
-  .team-group--lead .team-member { padding: 1.7rem 1.6rem 1.55rem; background: linear-gradient(135deg, #fff 0%, #f5fbf8 100%); }
+  .team-group--lead .team-member { padding: 1.7rem 1.6rem 1.55rem; }
   .team-group--lead .team-avatar { width: 72px; height: 72px; font-size: 1.55rem; }
   .team-member .name { font-size: 1.14rem; font-weight: 700; color: #1e4034; margin: 0; letter-spacing: 0; }
   .team-group--lead .team-member .name { font-size: 1.3rem; }

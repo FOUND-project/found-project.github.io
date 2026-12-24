@@ -9,7 +9,7 @@ excerpt: "Argentine forensic anthropologist, co-founder of the EAAF and FOUND's 
   .bio-back{display:inline-flex;align-items:center;gap:.4rem;margin:0 0 1.6rem;font-size:.85rem;font-weight:700;letter-spacing:.04em;color:#1b4d3e}
   .archive a.bio-back,.page__content a.bio-back{text-decoration:none}
   .bio-back:hover{text-decoration:underline}
-  .bio-card{background:#fff;border:1px solid rgba(27,77,62,.15);border-left:4px solid #d4af37;border-radius:14px;padding:2rem 2.25rem;max-width:1100px;display:grid;grid-template-columns:240px 1fr;gap:2.25rem;align-items:start}
+  .bio-card{background:#fff;box-shadow:var(--card-shadow);border:1px solid var(--card-line);border-left:4px solid #d4af37;border-radius:14px;padding:2rem 2.25rem;max-width:1100px;display:grid;grid-template-columns:240px 1fr;gap:2.25rem;align-items:start}
   .bio-photo{width:240px;height:240px;border-radius:12px;object-fit:cover;display:block;background:#f3f4f6;box-shadow:0 6px 18px rgba(0,0,0,.08)}
   .bio-body{min-width:0;max-width:760px}
   .bio-role{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#1b4d3e;font-weight:700;margin:0 0 1.2rem}

@@ -134,13 +134,15 @@ eyebrow is `inline-flex` with a `.5rem` gap, which would split `FOUND { Team }`
 apart — `.found-header-eyebrow.fx` zeroes the gap and gives the dot a margin.
 Kept deliberately off The Role of Buscadoras, which stays free of code styling.
 
-## News and Media: the look (Dec 2026)
+## Section pages: the look (Dec 2026)
 
-The owner found "both the cards and the backgrounds are white". Both pages now sit on
+The owner found "both the cards and the backgrounds are white" on News and Media, then
+asked for the same on Publications and Team. All four, and the Team bio pages, now sit on
 **one solid sage canvas** (`#cfdfd6`, set once in `_includes/head/custom.html` on `html`
 and `body`, with a slightly deeper footer) and the cards stay white. Keep it solid: a
-gradient fades to near-white down a long phone page. Team and Publications still have
-their own backgrounds.
+gradient fades to near-white down a long phone page. A new section page joins by adding
+its wrapper class to those `:has()` lists. On Publications "The volumes" band is one step
+deeper (`#b4cbbe`) so it still reads as a panel.
 
 - Card border and shadow come from `--card-line` / `--card-shadow` there; do not go back
   to a faint grey border. No permanent gold top line (nearly every News card was
