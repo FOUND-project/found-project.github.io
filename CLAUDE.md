@@ -503,6 +503,11 @@ and text (`.buscadoras-intro`, text left, `figure.belt-still` right); the moving
 strip runs full width below it. The owner dislikes any blurred or faded edge on the
 strip. On phones the order is text, video, strip.
 
+The "Ethics in their own words (videos)" box there shows a still of both speakers while it is
+closed (`.ethics-peek`, `images/web/ethics_buscadoras_oxford_2026.jpg`); it gives way to the videos
+when the box opens. The owner likes seeing parts of the videos before opening. The News card
+`ethics-buscadoras-oxford-2026` uses the same picture, so change both together.
+
 The books card (`books-volumes-2-3-2026`, Dec 2026) announces volumes 2 and 3: its
 image `images/news_books_vol2_vol3_2026.jpg` sets both covers side by side on
 the site green (an overlap hid vol. 2's title), and its pop-up ends with a

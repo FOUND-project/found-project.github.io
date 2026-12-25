@@ -549,6 +549,15 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
 .fwos-figure{max-width:1100px}
 /* the ethics videos box lines up with the card above it; no empty strip under the closing photo */
 .bands .buscadoras-knowledge{max-width:none}
+/* a still from both ethics videos shows while the box is closed; the videos replace it when it opens */
+.ethics-peek{position:relative;flex:0 0 clamp(230px,27%,360px);border-radius:12px;overflow:hidden;background:#0b1c16;box-shadow:var(--shadow-md)}
+.ethics-peek img{display:block;width:100%;height:auto;margin:0;border-radius:0;transition:transform .5s ease}
+.ethics-peek .trailer-play{transform:scale(.56)}
+.buscadoras-ethics .copro-lead:hover .ethics-peek img{transform:scale(1.03)}
+.buscadoras-ethics:not([open]) .copro-lead{gap:clamp(1rem,2vw,1.6rem);padding:1rem 1.1rem 1rem 1rem}
+.buscadoras-ethics[open] .ethics-peek{display:none}
+@media(max-width:600px){.buscadoras-ethics:not([open]) .copro-lead{flex-wrap:wrap;gap:.9rem .7rem;padding:.8rem .8rem 1rem}.ethics-peek{flex:0 0 100%}.ethics-heads{flex:1 1 0;padding-left:.2rem}}
+@media(prefers-reduced-motion:reduce){.ethics-peek img{transition:none}.buscadoras-ethics .copro-lead:hover .ethics-peek img{transform:none}}
 .footer .footer-figure img{margin:0}
 /* partners: a compact wall, with each logo sized by its shape (--h) */
 #collaborations{background:linear-gradient(180deg,#f1f7f4 0%,#f7faf8 100%);border-top:1px solid rgba(45,95,77,.1);border-bottom:0}
@@ -778,7 +787,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
             <p class="bk-always-body" id="copro-body">For years, searching mothers have walked hills, ranches, abandoned houses and countless roads across Mexico. They learned to read the earth with a precision no book or scientist taught them: that disturbed soil looks different, that certain flowers bloom where or when they shouldn't, that vegetation changes colour where the ground holds extra nutrients as a result of the presence of buried bodies. This is, in effect, forensic knowledge; a practice of citizen science. FOUND begins by listening, learning, and building the place where this knowledge can sit at the same table as science, context analysis, and the institutions responsible for the search.</p>
           </details>
           <details class="buscadoras-knowledge buscadoras-ethics">
-            <summary class="copro-lead buscadoras-lead"><span class="ethics-heads"><strong id="ethics-sum">Ethics in their own words (videos)</strong><span class="ethics-sub" id="ethics-sub">Care as a research topic, a methodology and a practice, and what makes an encounter with a searching family feel like care rather than extraction.</span></span><span class="bk-chev" aria-hidden="true"></span></summary>
+            <summary class="copro-lead buscadoras-lead"><span class="ethics-peek" aria-hidden="true"><img src="/images/web/ethics_buscadoras_oxford_2026.jpg" width="800" height="420" alt="" loading="lazy"><span class="trailer-play"></span></span><span class="ethics-heads"><strong id="ethics-sum">Ethics in their own words (videos)</strong><span class="ethics-sub" id="ethics-sub">Care as a research topic, a methodology and a practice, and what makes an encounter with a searching family feel like care rather than extraction.</span></span><span class="bk-chev" aria-hidden="true"></span></summary>
             <p class="copro-body buscadoras-body" id="ethics-intro">These videos were part of a keynote at the Schwarzman Centre for the Humanities, University of Oxford, at the invitation of FOUND and the Oxford Latin American Graduate Network. June 2026.</p>
             <div class="bk-videos">
               <figure class="bk-video">
