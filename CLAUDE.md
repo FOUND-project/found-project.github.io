@@ -522,6 +522,9 @@ the site green (an overlap hid vol. 2's title), and its pop-up ends with a
 (María del Carmen Meza Ponce, Manos Buscadoras de Jalisco, co-author of vol. 2 ch. 5
 with Miguel Moctezuma): a tall phone photo of her page in the book, kept narrow by
 `figure.fig-tall` (max 360px, centred); her own words on it stay untranslated. The owner wants news cards short.
+It also carries the press coverage of the FIL presentation ("In the press": the outlets, then CentroGeo as
+co-publisher). The owner wants **one card per story, shown in both places**: the News card holds everything and a
+Media card links to it (`/news/#<id>`), as with BBC Newshour. Do not make a second News card for coverage.
 
 ### Slides on News
 
