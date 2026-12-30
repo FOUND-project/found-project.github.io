@@ -184,7 +184,7 @@ on all four pages live, and went back to white.
   small logo in place of a photo gets `card-img-wrap--logo`.
 - Both Associated Press cards use FOUND's own photos (`media-thumb-ap-pigs.jpg`, `media-thumb-ap-drone-fog.jpg`):
   AP's server withdrew the old ones and sent a grey "Image" tile instead (Dec 2026). When an outlet's photo
-  breaks, use one of ours the same way. An outlet can answer with a placeholder, so look at the page itself.
+  breaks, use one of ours the same way (done for the LA Times and Science too). An outlet can answer with a placeholder, so look at the page itself.
 
 ## Navigation
 
