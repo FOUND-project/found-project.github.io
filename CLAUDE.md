@@ -182,6 +182,9 @@ on all four pages live, and went back to white.
   card keeps a dark green tile with the outlet's initials, so **check both states**. A card
   with its own local picture (`has-image`) is never given a remote one as well. An outlet's
   small logo in place of a photo gets `card-img-wrap--logo`.
+- Both Associated Press cards use FOUND's own photos (`media-thumb-ap-pigs.jpg`, `media-thumb-ap-drone-fog.jpg`):
+  AP's server withdrew the old ones and sent a grey "Image" tile instead (Dec 2026). When an outlet's photo
+  breaks, use one of ours the same way. An outlet can answer with a placeholder, so look at the page itself.
 
 ## Navigation
 

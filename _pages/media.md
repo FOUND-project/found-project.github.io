@@ -491,8 +491,8 @@ author_profile: false
       </a>
 
       <a class="media-card" href="https://apnews.com/article/mexico-cartels-disappeared-technology-pigs-9e0fec063c7365c9b1dc4d2262313f86" target="_blank" rel="noopener">
-        <div class="card-img-wrap" data-url="https://apnews.com/article/mexico-cartels-disappeared-technology-pigs-9e0fec063c7365c9b1dc4d2262313f86">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">AP</div></div>
+        <div class="card-img-wrap has-image" data-url="https://apnews.com/article/mexico-cartels-disappeared-technology-pigs-9e0fec063c7365c9b1dc4d2262313f86">
+          <img class="card-img" src="/images/media-thumb-ap-pigs.jpg" alt="A drone controller showing thermal and aerial views of pigs at an experimental site" loading="lazy">
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Associated Press</div>
@@ -502,8 +502,8 @@ author_profile: false
       </a>
 
       <a class="media-card" href="https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e" target="_blank" rel="noopener">
-        <div class="card-img-wrap" data-url="https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">AP</div></div>
+        <div class="card-img-wrap has-image" data-url="https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e">
+          <img class="card-img" src="/images/media-thumb-ap-drone-fog.jpg" alt="Survey drone flying low over a field site in the fog" loading="lazy">
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Associated Press</div>
@@ -689,12 +689,6 @@ author_profile: false
        To add more: open the article, right-click the hero image → Copy image address.
     ────────────────────────────────────────────────────────────────────── */
   const imageCache = {
-  /* AP English – verified dims.apnews.com CDN */
-  'https://apnews.com/article/mexico-cartels-disappeared-technology-pigs-9e0fec063c7365c9b1dc4d2262313f86':
-    'https://dims.apnews.com/dims4/default/1339f24/2147483647/strip/true/crop/5787x3858+0+0/resize/800x533!/format/webp/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F28%2Fd6%2F16de093c02d8eca2c4e72728ee15%2Ff711d05e15a441539dd2a5c5c0d96024',
-  /* AP Spanish – verified */
-  'https://apnews.com/article/mexico-desaparecidos-busqueda-ciencia-tecnologia-dron-92f74132a9a5035b73795181a1023d1e':
-    'https://dims.apnews.com/dims4/default/84d15a6/2147483647/strip/true/crop/6000x4000+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F8a%2F79%2F48ede3475408ac83e81f43fba2df%2Fc4afa1567a524012b687f4a20f823071',
   /* NBC News – the old media4 address is a 404 */
   'https://www.nbcnews.com/news/amp/rcna221791':
     'https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1000w,f_auto,q_auto:best/rockcms/2025-07/250729-Zapopan-ch-1409-5f806d.jpg',
