@@ -317,7 +317,7 @@ author_profile: false
       gap: .35rem;
       width: fit-content;
     }
-    .media-outlet::before {
+    .media-outlet::before { flex: none;
       content: '';
       width: 5px; height: 5px;
       border-radius: 50%;
@@ -443,6 +443,17 @@ author_profile: false
           <div class="media-outlet">BBC World Service</div>
           <h3 class="media-title">Newshour: The Story of the Missing, an AI-assisted finding and technology built with searching families</h3>
           <div class="media-foot"><span class="media-tag" data-key="radio">Radio interview</span><span class="media-arrow media-arrow--in" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span></div>
+        </div>
+      </a>
+
+      <a class="media-card" href="/news/#books-volumes-2-3-2026">
+        <div class="card-img-wrap has-image">
+          <img class="card-img" src="/images/media-thumb-books-fil.jpg" alt="The panel presenting volumes 2 and 3 at the Guadalajara International Book Fair, with photographs of missing people on the table" loading="lazy">
+        </div>
+        <div class="media-card-inner">
+          <div class="media-outlet">Crónica · Meridiano · Jalisco&nbsp;TV · Tercera&nbsp;Vía</div>
+          <h3 class="media-title" id="media-books-title">FOUND book, Volumes 2 and 3, presented at the Guadalajara International Book Fair (FIL)</h3>
+          <div class="media-foot"><span class="media-tag" data-key="press">Press coverage</span><span class="media-arrow media-arrow--in" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span></div>
         </div>
       </a>
 
@@ -664,12 +675,12 @@ author_profile: false
 
     /* ── translations ── */
     const translations = {
-      en:{ 'media-pill':'Media · Coverage','media-title':'Media Coverage' },
-      es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios' }
+      en:{ 'media-pill':'Media · Coverage','media-title':'Media Coverage','media-books-title':'FOUND book, Volumes 2 and 3, presented at the Guadalajara International Book Fair (FIL)' },
+      es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios','media-books-title':'Volúmenes 2 y 3 del libro de FOUND, presentados en la FIL Guadalajara' }
     };
     const tagLabels = {
-      en:{ article:'Article', radio:'Radio interview', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion' },
-      es:{ article:'Artículo', radio:'Entrevista de radio', tv:'Segmento TV', 'tv-social':'TV / Redes', opinion:'Opinión' }
+      en:{ article:'Article', radio:'Radio interview', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion', press:'Press coverage' },
+      es:{ article:'Artículo', radio:'Entrevista de radio', tv:'Segmento TV', 'tv-social':'TV / Redes', opinion:'Opinión', press:'Cobertura de prensa' }
     };
 
     /* ── verified OG image cache ──────────────────────────────────────────
