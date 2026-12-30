@@ -87,7 +87,7 @@ author_profile: false
         <button type="button" class="lang-btn active" data-lang="en">EN</button>
         <button type="button" class="lang-btn" data-lang="es">ES</button>
       </div>
-      <div class="found-header-logo"><img class="found-logo-tile" src="/images/logo_FOUND_leaf.png" alt="FOUND"></div>
+      <div class="found-header-logo"><a class="found-logo-home" href="/" aria-label="FOUND, home"><img class="found-logo-tile" src="/images/logo_FOUND_leaf.png" alt=""></a></div>
       <div class="found-header-divider"></div>
       <div class="found-header-body">
         <div class="found-header-eyebrow fx">FOUND<span class="fxb">{</span><span id="team-pill">Team</span><span class="fxb">}</span></div>
