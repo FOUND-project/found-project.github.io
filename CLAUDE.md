@@ -527,7 +527,8 @@ with Miguel Moctezuma): a tall phone photo of her page in the book, kept narrow 
 `figure.fig-tall` (max 360px, centred); her own words on it stay untranslated. The owner wants news cards short.
 It also carries the press coverage of the FIL presentation ("In the press": the outlets, then CentroGeo as
 co-publisher). The owner wants **one card per story, shown in both places**: the News card holds everything and a
-Media card links to it (`/news/#<id>`), as with BBC Newshour. Do not make a second News card for coverage.
+Media card links to it (`/news/#<id>`), as with BBC Newshour. Do not make a second News card for coverage. The one
+exception, at the owner's request: CentroGeo's announcement also has its own Media card, between the books and Museo Medellín.
 
 ### Slides on News
 

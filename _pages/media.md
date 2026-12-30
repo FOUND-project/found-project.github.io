@@ -457,6 +457,17 @@ author_profile: false
         </div>
       </a>
 
+      <a class="media-card" href="https://editorial.centrogeo.edu.mx/libros/news/3/" target="_blank" rel="noopener">
+        <div class="card-img-wrap has-image card-img-wrap--square">
+          <img class="card-img" src="/images/media-thumb-books-covers.jpg" alt="Covers of volumes 2 and 3 of Interpretar la naturaleza para encontrar a quienes nos faltan" loading="lazy">
+        </div>
+        <div class="media-card-inner">
+          <div class="media-outlet">CentroGeo</div>
+          <h3 class="media-title" id="media-centrogeo-title">Volumes 2 and 3, co-published by the Government of Jalisco and CentroGeo, presented at the FIL Guadalajara</h3>
+          <div class="media-foot"><span class="media-tag" data-key="announcement">Announcement</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
+        </div>
+      </a>
+
       <a class="media-card" href="https://www.museocasadelamemoria.gov.co/noticias/encontrar-a-las-personas-que-nos-hacen-falta-mision-de-alianza-entre-medellin-reino-unido-y-mexico/" target="_blank" rel="noopener">
         <div class="card-img-wrap" data-url="https://www.museocasadelamemoria.gov.co/noticias/encontrar-a-las-personas-que-nos-hacen-falta-mision-de-alianza-entre-medellin-reino-unido-y-mexico/">
           <div class="card-img-fallback"><div class="card-img-fallback-initial">MM</div></div>
@@ -675,12 +686,12 @@ author_profile: false
 
     /* ── translations ── */
     const translations = {
-      en:{ 'media-pill':'Media · Coverage','media-title':'Media Coverage','media-books-title':'FOUND book, Volumes 2 and 3, presented at the Guadalajara International Book Fair (FIL)' },
-      es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios','media-books-title':'Volúmenes 2 y 3 del libro de FOUND, presentados en la FIL Guadalajara' }
+      en:{ 'media-pill':'Media · Coverage','media-title':'Media Coverage','media-centrogeo-title':'Volumes 2 and 3, co-published by the Government of Jalisco and CentroGeo, presented at the FIL Guadalajara','media-books-title':'FOUND book, Volumes 2 and 3, presented at the Guadalajara International Book Fair (FIL)' },
+      es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios','media-centrogeo-title':'Los volúmenes 2 y 3, coeditados por el Gobierno de Jalisco y CentroGeo, presentados en la FIL Guadalajara','media-books-title':'Volúmenes 2 y 3 del libro de FOUND, presentados en la FIL Guadalajara' }
     };
     const tagLabels = {
-      en:{ article:'Article', radio:'Radio interview', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion', press:'Press coverage' },
-      es:{ article:'Artículo', radio:'Entrevista de radio', tv:'Segmento TV', 'tv-social':'TV / Redes', opinion:'Opinión', press:'Cobertura de prensa' }
+      en:{ article:'Article', radio:'Radio interview', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion', press:'Press coverage', announcement:'Announcement' },
+      es:{ article:'Artículo', radio:'Entrevista de radio', tv:'Segmento TV', 'tv-social':'TV / Redes', opinion:'Opinión', press:'Cobertura de prensa', announcement:'Anuncio' }
     };
 
     /* ── verified OG image cache ──────────────────────────────────────────
