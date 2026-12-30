@@ -512,7 +512,7 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
 .tl-up .tl-stem{bottom:calc(50% + 14px);height:26px}
 .tl-down .tl-stem{top:calc(50% + 14px);height:26px}
 .tl-item::before,.tl-year::before{display:none}
-.tl-track{min-height:500px}
+.tl-track{min-height:540px}
 .tl-item{flex-basis:340px;margin-right:-164px;pointer-events:none}
 .tl-year{align-self:center}
 .tl-card,.tl-dot{pointer-events:auto}
