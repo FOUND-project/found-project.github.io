@@ -463,7 +463,7 @@ author_profile: false
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">CentroGeo</div>
-          <h3 class="media-title" id="media-centrogeo-title">Volumes 2 and 3, co-published by the Government of Jalisco and CentroGeo, presented at the FIL Guadalajara</h3>
+          <h3 class="media-title" id="media-centrogeo-title">Volumes 2 and 3, co-published by CentroGeo, presented at the FIL Guadalajara</h3>
           <div class="media-foot"><span class="media-tag" data-key="announcement">Announcement</span><span class="media-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></span></div>
         </div>
       </a>
@@ -546,8 +546,8 @@ author_profile: false
       </a>
 
       <a class="media-card" href="https://www.latimes.com/science/story/2025-07-29/why-are-scientists-dressing-pigs-in-clothes-and-burying-them-in-mexico" target="_blank" rel="noopener">
-        <div class="card-img-wrap" data-url="https://www.latimes.com/science/story/2025-07-29/why-are-scientists-dressing-pigs-in-clothes-and-burying-them-in-mexico">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">LA</div></div>
+        <div class="card-img-wrap has-image" data-url="https://www.latimes.com/science/story/2025-07-29/why-are-scientists-dressing-pigs-in-clothes-and-burying-them-in-mexico">
+          <img class="card-img" src="/images/media-thumb-lat-site.jpg" alt="Aerial view of an experimental burial site, with rows of excavated pits" loading="lazy">
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Los Angeles Times</div>
@@ -579,8 +579,8 @@ author_profile: false
       </a>
 
       <a class="media-card" href="https://www.science.org/content/article/satellites-could-reveal-secret-burial-grounds-mexico-s-murder-victims" target="_blank" rel="noopener">
-        <div class="card-img-wrap" data-url="https://www.science.org/content/article/satellites-could-reveal-secret-burial-grounds-mexico-s-murder-victims">
-          <div class="card-img-fallback"><div class="card-img-fallback-initial">SC</div></div>
+        <div class="card-img-wrap has-image" data-url="https://www.science.org/content/article/satellites-could-reveal-secret-burial-grounds-mexico-s-murder-victims">
+          <img class="card-img" src="/images/media-thumb-science-satellite.jpg" style="object-position:12% 50%" alt="Satellite index map in green, with two points standing out in red and yellow" loading="lazy">
         </div>
         <div class="media-card-inner">
           <div class="media-outlet">Science</div>
@@ -686,8 +686,8 @@ author_profile: false
 
     /* ── translations ── */
     const translations = {
-      en:{ 'media-pill':'Media · Coverage','media-title':'Media Coverage','media-centrogeo-title':'Volumes 2 and 3, co-published by the Government of Jalisco and CentroGeo, presented at the FIL Guadalajara','media-books-title':'FOUND book, Volumes 2 and 3, presented at the Guadalajara International Book Fair (FIL)' },
-      es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios','media-centrogeo-title':'Los volúmenes 2 y 3, coeditados por el Gobierno de Jalisco y CentroGeo, presentados en la FIL Guadalajara','media-books-title':'Volúmenes 2 y 3 del libro de FOUND, presentados en la FIL Guadalajara' }
+      en:{ 'media-pill':'Media · Coverage','media-title':'Media Coverage','media-centrogeo-title':'Volumes 2 and 3, co-published by CentroGeo, presented at the FIL Guadalajara','media-books-title':'FOUND book, Volumes 2 and 3, presented at the Guadalajara International Book Fair (FIL)' },
+      es:{ 'media-pill':'Medios · Cobertura','media-title':'Cobertura en medios','media-centrogeo-title':'Los volúmenes 2 y 3, coeditados por CentroGeo, presentados en la FIL Guadalajara','media-books-title':'Volúmenes 2 y 3 del libro de FOUND, presentados en la FIL Guadalajara' }
     };
     const tagLabels = {
       en:{ article:'Article', radio:'Radio interview', tv:'TV Segment', 'tv-social':'TV / Social', opinion:'Opinion', press:'Press coverage', announcement:'Announcement' },
@@ -726,18 +726,12 @@ author_profile: false
   /* Vice */
   'https://www.vice.com/en/article/mexico-is-using-pigs-drones-and-lasers-to-find-drug-cartel-victims/':
     'https://www.vice.com/wp-content/uploads/sites/2/2024/06/vice-logo_white@2x.png?resize=150,48',
-  /* Los Angeles Times */
-  'https://www.latimes.com/science/story/2025-07-29/why-are-scientists-dressing-pigs-in-clothes-and-burying-them-in-mexico':
-    'https://ca-times.brightspotcdn.com/dims4/default/90e3690/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fc8%2F73%2Fd34a1997355bc3ef47a5b6d7295f%2F73062f68829c4f328744e1d92862bfcb',
   /* NBC News */
   'https://www.nbcnews.com/news/latino/mexico-pigs-buried-help-find-missing-rcna221791':
     'https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1000w,f_auto,q_auto:best/rockcms/2025-07/250729-Zapopan-ch-1409-5f806d.jpg',
   /* Animal Politico */
   'https://www.animalpolitico.com/sociedad/familias-desaparecidos-fosas-clandestinas-jalisco-tecnologia':
     'https://grupoanimal.mx/api/image-proxy?url=https%3A%2F%2Fap-cdn.sfo3.cdn.digitaloceanspaces.com%2Fuploads%2F2024%2F11%2Fmadres-buscadoras-ia.jpg',
-  /* Science */
-  'https://www.science.org/content/article/satellites-could-reveal-secret-burial-grounds-mexico-s-murder-victims':
-    'https://www.science.org/do/10.1126/science.z3qry0t/full/_20250825_on_drug_war_graves.jpg',
   /* Wired */
   'https://es.wired.com/articulos/tecnologia-geoespacial-expone-el-horror-de-las-fosas-clandestinas-en-mexico':
     'https://media.es.wired.com/photos/6524b15390bca1e6dd148cb7/master/w_1600,c_limit/%20Familiares%20de%20vi%CC%81ctimas%20desaparecidas%20y%20miembros%20de%20la%20Comisio%CC%81n%20Nacional%20de%20Bu%CC%81squeda%20y%20Guardias%20Nacionales%20buscan%20personas%20desaparecidas%20en%20Morelos,%202022..jpg',
