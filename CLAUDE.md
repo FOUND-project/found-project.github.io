@@ -59,8 +59,8 @@ comes up twice: the owner asked for the tools to grow as we work.
 Top to bottom: `.home-hero` (one dark band: brand lockup, `.hh-headline` with the
 rotating word, mission paragraph, one gold `.hh-btn` to `#buscadoras`; the three featured cards sit
 in `.hh-featured` on the right, below on screens under 1100px) → `.stats-ribbon` →
-timeline → `.gif-strip` ("Platforms", heading above the clips) → trailer → FOUND in
-Action → Buscadoras → coproduction → partnerships → closing `.footer`. (The
+timeline → `.gif-strip` ("Platforms", heading above the clips) → FOUND in Action →
+Buscadoras → coproduction → partnerships → trailer (moved to the end by the owner, Dec 2026) → closing `.footer`. (The
 `.social-section`, "FOUND{in the media}", was removed in Dec 2026 at the owner's
 request; coverage lives on the Media page.) Bands alternate dark and light; keep that when adding
 a section.

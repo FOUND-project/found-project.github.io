@@ -688,25 +688,6 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
     <div class="gs-panel gs-panel-side touch-zoomable" data-label="3D model of site of finding"><video poster="/images/final_finding_july_2026.jpg" autoplay muted loop playsinline aria-label="3D model of site of finding"><source src="/images/final_finding_july_2026.webm" type="video/webm"><source src="/images/final_finding_july_2026.mp4" type="video/mp4"></video></div>
   </div>
 </section>
-<!-- ===== DOCUMENTARY TRAILER ===== -->
-<section class="trailer-section reveal" id="documentary" aria-label="FOUND documentary trailer">
-  <div class="trailer-container">
-    <div class="trailer-eyebrow" id="trailer-eyebrow">Documentary</div>
-    <h2 class="trailer-title" id="trailer-title" style="color:#fff;padding-bottom:0;margin-bottom:.6rem">Watch the Trailer</h2>
-    <p class="trailer-subtitle" id="trailer-subtitle">The story of families, science, and the search for those who are missing.</p>
-    <div class="trailer-embed-wrapper">
-      <div class="trailer-embed-responsive">
-        <button type="button" class="trailer-facade" data-yt="hbo9H4yj1VQ" aria-label="Play the FOUND documentary trailer"><img src="https://i.ytimg.com/vi/hbo9H4yj1VQ/hqdefault.jpg" alt="" loading="lazy"><span class="trailer-play" aria-hidden="true"></span></button>
-        <noscript><iframe src="https://www.youtube-nocookie.com/embed/hbo9H4yj1VQ?playsinline=1&amp;rel=0" title="FOUND Documentary Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></noscript>
-      </div>
-    </div>
-    <div class="trailer-caption">
-      <span class="trailer-caption-text" id="trailer-caption-text">FOUND Documentary</span>
-      <span class="trailer-caption-divider"></span>
-      <span class="trailer-caption-text">2026</span>
-    </div>
-  </div>
-</section>
 <!-- TECHNOLOGIES + BUSCADORAS -->
 <section class="content-section bands">
   <div class="section-container dual-sections-grid">
@@ -939,6 +920,25 @@ details.bk-always[open] p.bk-always-body{margin-top:1rem;animation:bkOpen .3s ea
   </div>
 </section>
 <!-- FOOTER -->
+<!-- ===== DOCUMENTARY TRAILER ===== -->
+<section class="trailer-section reveal" id="documentary" aria-label="FOUND documentary trailer">
+  <div class="trailer-container">
+    <div class="trailer-eyebrow" id="trailer-eyebrow">Documentary</div>
+    <h2 class="trailer-title" id="trailer-title" style="color:#fff;padding-bottom:0;margin-bottom:.6rem">Watch the Trailer</h2>
+    <p class="trailer-subtitle" id="trailer-subtitle">The story of families, science, and the search for those who are missing.</p>
+    <div class="trailer-embed-wrapper">
+      <div class="trailer-embed-responsive">
+        <button type="button" class="trailer-facade" data-yt="hbo9H4yj1VQ" aria-label="Play the FOUND documentary trailer"><img src="https://i.ytimg.com/vi/hbo9H4yj1VQ/hqdefault.jpg" alt="" loading="lazy"><span class="trailer-play" aria-hidden="true"></span></button>
+        <noscript><iframe src="https://www.youtube-nocookie.com/embed/hbo9H4yj1VQ?playsinline=1&amp;rel=0" title="FOUND Documentary Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></noscript>
+      </div>
+    </div>
+    <div class="trailer-caption">
+      <span class="trailer-caption-text" id="trailer-caption-text">FOUND Documentary</span>
+      <span class="trailer-caption-divider"></span>
+      <span class="trailer-caption-text">2026</span>
+    </div>
+  </div>
+</section>
 <footer class="footer">
   <div class="footer-content">
     <em id="footer-text">FOUND: Interpreting Nature to Locate Those Who We Are Missing.</em>
