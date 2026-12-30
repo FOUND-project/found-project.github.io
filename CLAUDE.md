@@ -20,6 +20,9 @@ review first.
 
 `master` is the live site: merging deploys it.
 
+**Work on this site in cloud sessions, never in a local copy** (owner, Dec 2026): a local
+session once left timeline changes stranded on their computer.
+
 ## Tools and safety (Dec 2026)
 
 `tools/found.py` edits photos and videos and checks files before they are published; the
@@ -94,6 +97,10 @@ The dots are joined by **circuit traces** taken from the logo, at the owner's id
 trace with 45 degree steps, small green side traces, dashed for upcoming). Dots sit
 14px above or below the centre line, so change the CSS and `off` together. The year
 pills carry the logo's leaf (`TL_LEAF`); phones get a short trace between pills.
+The owner found the traces too strong and had them halved (Dec 2026): keep `.tc-main`,
+`.tc-next`, `.tc-side` and the phone trace faint; dots and pills stay full strength.
+The "Read" link is a pill filled with `--halo-white`, the same translucent white as the
+pulsing dot in Platforms, with dark text.
 
 ### Design pass (Dec 2026, owner said the general design is Claude's too)
 
