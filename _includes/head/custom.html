@@ -110,6 +110,11 @@ body{padding-left:0!important;padding-right:0!important;padding-top:70px!importa
 @media(max-width:900px){.found-header{flex-direction:column}.found-header-logo{padding:1.6rem 1.6rem 0}.found-header-divider{display:none}.found-header-body{padding:1rem 1.6rem 1.8rem}.found-header h1{font-size:1.65rem}}
 /* The FOUND logo tile used in every header card */
 .found-logo-tile{width:88px;height:88px;padding:5px;box-sizing:border-box;border-radius:20px;object-fit:contain;background:#fff;box-shadow:0 12px 32px rgba(15,23,42,.18);border:1px solid rgba(15,23,42,.06)}
+/* The header logo goes home and grows a little on hover, like the masthead mark */
+a.found-logo-home{display:block;line-height:0;border:0;border-radius:20px;text-decoration:none;transition:transform .3s cubic-bezier(.4,0,.2,1)}
+a.found-logo-home:hover{transform:translateY(-1px) scale(1.05)}
+a.found-logo-home:focus-visible{outline:3px solid #d4af37;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){a.found-logo-home{transition:none}a.found-logo-home:hover{transform:none}}
 /* EN/ES live inside the header card, top right, on every page */
 .found-header .lang-toggle,.news-header .lang-toggle,.media-header .lang-toggle{position:absolute!important;top:1rem!important;right:1.1rem!important;left:auto!important;margin:0!important;padding:0!important;display:inline-flex!important;justify-content:flex-end;gap:.4rem;z-index:5}
 .found-header .lang-btn,.news-header .lang-btn,.media-header .lang-btn{border:1px solid rgba(15,23,42,.09);background:rgba(255,255,255,.88);color:#1e4034;padding:.28rem .75rem;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;cursor:pointer;line-height:1.5;box-shadow:none;transition:background .2s ease,transform .2s ease,box-shadow .2s ease}

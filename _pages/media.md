@@ -421,7 +421,7 @@ author_profile: false
       </div>
 
       <div class="media-header-logo">
-        <img class="found-logo-tile" src="/images/logo_FOUND_leaf.png" alt="FOUND">
+        <a class="found-logo-home" href="/" aria-label="FOUND, home"><img class="found-logo-tile" src="/images/logo_FOUND_leaf.png" alt=""></a>
       </div>
       <div class="media-header-divider"></div>
       <div class="media-header-body">

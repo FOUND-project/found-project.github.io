@@ -441,6 +441,8 @@ whose CSS there mirrors News's own `.news-header` copy; keep the two in step.
 Page shells use `padding:0 var(--shell-pad)` so every header lands at the same
 x and width (32px/1377px at 1440, 14px/363px at 390). Do not reintroduce the
 cream `Found_logo.jpg` there.
+The logo tile is a link home (`a.found-logo-home`) that grows slightly on hover, like the masthead mark
+(owner, Dec 2026); keep that on any new page.
 
 ## Team page cards
 
