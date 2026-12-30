@@ -374,6 +374,25 @@ author_profile: false
   }
 },
 {
+  id: 'books-press-fil-2026',
+  date: '2026-12-05',
+  image: '/images/news_books_press_fil_2026.jpg',
+  logoBanner: false,
+  fullImage: true,
+  featured: true,
+  category: 'coverage',
+  en: {
+    badge: 'Coverage',
+    title: 'Volumes 2 and 3 in the press: the presentation at the Guadalajara book fair',
+    body: '<p>On 3 December 2026, volumes 2 and 3 of <em>Interpreting Nature to Locate Those We Are Missing</em> were presented at the <strong>Guadalajara International Book Fair (FIL)</strong>. Mexican media covered the presentation:</p><ul><li><strong>La Crónica de Hoy:</strong> <a href="https://www.cronica.com.mx/jalisco/guadalajara/2026/12/04/utilizan-ciencia-y-tecnologia-para-fortalecer-la-busqueda-de-personas-desaparecidas-en-jalisco/" target="_blank" rel="noopener noreferrer" lang="es">Utilizan ciencia y tecnología para fortalecer la búsqueda de personas desaparecidas en Jalisco</a></li><li><strong>Meridiano Vallarta:</strong> <a href="https://vallarta.meridiano.mx/2026/12/05/presenta-cobupej-dos-libros-en-la-fil/" target="_blank" rel="noopener noreferrer" lang="es">Presenta COBUPEJ dos libros en la FIL</a></li><li><strong>Jalisco TV:</strong> <a href="https://jaliscotv.com/fil-dos-libros-cobupej/" target="_blank" rel="noopener noreferrer" lang="es">Presentan en la FIL dos libros con herramientas científicas para la búsqueda de personas desaparecidas</a></li><li><strong>Tercera Vía:</strong> <a href="https://terceravia.mx/2026/12/presenta-cobupej-en-la-fil-dos-libros-que-aportan-herramientas-cientificas-para-la-busqueda-de-personas/" target="_blank" rel="noopener noreferrer" lang="es">Presenta COBUPEJ, en la FIL, dos libros que aportan herramientas científicas para la búsqueda de personas</a></li></ul><p><strong>From the co-publisher:</strong> <a href="https://editorial.centrogeo.edu.mx/libros/news/3/" target="_blank" rel="noopener noreferrer">CentroGeo’s announcement</a></p><p><a class="register-btn" href="/publications/#books">Read the books →</a></p><p><small>Photo: espaciotelevision.</small></p>'
+  },
+  es: {
+    badge: 'Cobertura',
+    title: 'Los volúmenes 2 y 3 en la prensa: la presentación en la FIL Guadalajara',
+    body: '<p>El 3 de diciembre de 2026 se presentaron los volúmenes 2 y 3 de <em>Interpretar la naturaleza para encontrar a quienes nos faltan</em> en la <strong>Feria Internacional del Libro de Guadalajara (FIL)</strong>. Medios mexicanos cubrieron la presentación:</p><ul><li><strong>La Crónica de Hoy:</strong> <a href="https://www.cronica.com.mx/jalisco/guadalajara/2026/12/04/utilizan-ciencia-y-tecnologia-para-fortalecer-la-busqueda-de-personas-desaparecidas-en-jalisco/" target="_blank" rel="noopener noreferrer" lang="es">Utilizan ciencia y tecnología para fortalecer la búsqueda de personas desaparecidas en Jalisco</a></li><li><strong>Meridiano Vallarta:</strong> <a href="https://vallarta.meridiano.mx/2026/12/05/presenta-cobupej-dos-libros-en-la-fil/" target="_blank" rel="noopener noreferrer" lang="es">Presenta COBUPEJ dos libros en la FIL</a></li><li><strong>Jalisco TV:</strong> <a href="https://jaliscotv.com/fil-dos-libros-cobupej/" target="_blank" rel="noopener noreferrer" lang="es">Presentan en la FIL dos libros con herramientas científicas para la búsqueda de personas desaparecidas</a></li><li><strong>Tercera Vía:</strong> <a href="https://terceravia.mx/2026/12/presenta-cobupej-en-la-fil-dos-libros-que-aportan-herramientas-cientificas-para-la-busqueda-de-personas/" target="_blank" rel="noopener noreferrer" lang="es">Presenta COBUPEJ, en la FIL, dos libros que aportan herramientas científicas para la búsqueda de personas</a></li></ul><p><strong>De la institución coeditora:</strong> <a href="https://editorial.centrogeo.edu.mx/libros/news/3/" target="_blank" rel="noopener noreferrer">anuncio de CentroGeo</a></p><p><a class="register-btn" href="/publications/#books">Leer los libros →</a></p><p><small>Foto: espaciotelevision.</small></p>'
+  }
+},
+{
   "id": "story-of-the-missing-bath-2026",
   "date": "2026-12-07",
   "image": "/images/story_missing_bath_2026_card.jpg",
